@@ -3,7 +3,8 @@ What we will we deliver for March 2014. March 2014 represents the date of the Di
 
 #MVP
 For DML we want to issue DML badges and this is how we want to do it:
-1. We want to visually design the badges and define the criteria for earning them in "Badge Studio". 
+
+##Visually design individual badges and define the criteria for earning them in "Badge Studio". 
 
     Example - design the DML Selfie Badge)
 
