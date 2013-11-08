@@ -42,6 +42,20 @@ As a result of this we will be developing the following tools for BadgeKit:
 * [Branding:](https://github.com/mozilla/openbadges-badgekit/issues?labels=Branding&page=1&state=open)UI and visual design of BadgeKit will be applied to all the tools.
 
 
+##Roadmap:
+
+While we are going to be working on a detailed roadmap, we will definitely have a few milestones to reach this goal. The milestones:
+
+* Nov 11 - Project kickoff
+* December 15th- badg.us code swap
+* Jan 30 badg.us relaunch
+* Feb - badgekit.ob.org push
+* March 4 - release 
+* March 4 - 6: SXSWEdu
+* March 6-8 : DML
+
+
+
 ##Notes:
 * Discovery and pathways will be a parallel effort led by [Chloe](https://twitter.com/varelidi), keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
 
