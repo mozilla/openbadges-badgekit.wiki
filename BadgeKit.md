@@ -1,11 +1,8 @@
-BadgeKit:  Aggregated List for MVP's - March 2014
-=====================================================================
-prod req list: https://openbadges.etherpad.mozilla.org/sunny-badgekit-list
-Design list: https://openbadges.etherpad.mozilla.org/badgekit-designmtg
-engineering list https://openbadges.etherpad.mozilla.org/badgekit-engmtg
-=====================================================================
-P1 - What we want to deliver by March:
+BadgeKit: 
+MVP: What we will we deliver for March 2014
+
 For DML we want to issue DML badges and this is how we want to do it:
+
 1. We want to visually design the badges and define the criteria for earning them in "Badge Studio". 
 
     Example - design the DML Selfie Badge)
