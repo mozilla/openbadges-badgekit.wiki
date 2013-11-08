@@ -1,29 +1,29 @@
 # Overview
-What we will we deliver for March 2014. March 2014 represents the date of the Digital Media and Learning conference and will mark our final release for the MVP of BadgeKit. The concept here is that we will develop an unified user experience from the point of designing the badge - to the point of a user posting that badge to their social media profiles. To do this, we will use the DML deliverables as a use case to help us contextualize the tools that we will build out for BadgeKit.
+March 2014 represents the date of the Digital Media and Learning conference and will mark the release for the MVP of BadgeKit. The concept here is that we will develop an unified user experience from the point of designing the badge - to the point of a user posting that badge to their social media profiles. To do this, we will use the DML deliverables as a use case to help us contextualize the tools that we will build out for BadgeKit.
 
-#MVP
+##MVP
 For DML we want to issue DML badges and this is how we want to do it:
 
 1. Visually design individual badges and define the criteria for earning them in "Badge Studio". 
 
-_Example - I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = yo, i was here.... see ... im at this photobooth all in Badgestudio that will be hosted on Badg.us_
+_Example:_ I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = yo, i was here.... see ... im at this photobooth all in Badgestudio that will be hosted on Badg.us
 
 2. Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML
 
-_Example : Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review._
+_Example :_ Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review.
 
 3. Mentors or peers can review the badge applications against the criteria. 
 Once criteria is met, the badge will be issued to them via email.
 
-_Example: Nichole's application is in the queue and a designated mentor or peer with appropriate privileges can log in the assessment tool and review the applicaiton against a rubric. After evaluation against the rubric, mentor determines to award badge or not along with feedback. Nichole is sent an email with review results. _
+__Example:_ Nichole's application is in the queue and a designated mentor or peer with appropriate privileges can log in the assessment tool and review the applicaiton against a rubric. After evaluation against the rubric, mentor determines to award badge or not along with feedback. Nichole is sent an email with review results.
 
 4. Recipient accepts the badge and send it to their backpack - badge acceptance flow from email
 
-_Example: If mentor issues Nichole a badge, Nichole receives email and clicks button to push to her backpack. She is taken through a claim flow and the badge gets into her backpack. _
+__Example: _If mentor issues Nichole a badge, Nichole receives email and clicks button to push to her backpack. She is taken through a claim flow and the badge gets into her backpack.
 
 5. They share their badge on their social media profile.
 
-_Example: Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata. _
+__Example:_ Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata.
 
 6. At DML we will also release a refreshed badgekit.openbadges.org that shows these verbs as offerings on the site as templatized, forkable, and documented.
 
@@ -40,7 +40,7 @@ As a result of this we will be developing the following tools for BadgeKit:
 * Branding - UI and visual design of BadgeKit will be applied to all the tools.
 
 
-#Notes:
+##Notes:
 Discovery and pathways will be a parallel effort led by Chloe, keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
 
 Badg.us will become our nightly
