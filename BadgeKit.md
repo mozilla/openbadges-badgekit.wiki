@@ -4,56 +4,42 @@ What we will we deliver for March 2014. March 2014 represents the date of the Di
 #MVP
 For DML we want to issue DML badges and this is how we want to do it:
 
-##Visually design individual badges and define the criteria for earning them in "Badge Studio". 
+1. Visually design individual badges and define the criteria for earning them in "Badge Studio". 
 
-    Example - design the DML Selfie Badge)
-
-    Visual = polaroid icon
-
-    Meta data def/ criteria = yo, i was here.... see ... im at this photobooth. 
-
-    Badge Studio on badg.us
+_Example - I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = yo, i was here.... see ... im at this photobooth all in Badgestudio that will be hosted on Badg.us_
 
 2. Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML
 
-    Example : Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review.
+_Example : Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review._
 
 3. Mentors or peers can review the badge applications against the criteria. 
 Once criteria is met, the badge will be issued to them via email.
 
-    Example: Nichole's application is in the queue and a designated mentor or peer with appropriate privileges can log in the assessment tool and review the applicaiton against a rubric. After evaluation against the rubric, mentor determines to award badge or not along with feedback. Nichole is sent an email with review results. 
+_Example: Nichole's application is in the queue and a designated mentor or peer with appropriate privileges can log in the assessment tool and review the applicaiton against a rubric. After evaluation against the rubric, mentor determines to award badge or not along with feedback. Nichole is sent an email with review results. _
 
 4. Recipient accepts the badge and send it to their backpack - badge acceptance flow from email
 
-    Example: If mentor issues Nichole a badge, Nichole receives email and clicks button to push to her backpack. She is taken through a claim flow and the badge gets into her backpack. 
+_Example: If mentor issues Nichole a badge, Nichole receives email and clicks button to push to her backpack. She is taken through a claim flow and the badge gets into her backpack. _
 
-5. They share their badge on their [Facebook or even LinkedIn hey!+1] profile.
+5. They share their badge on their social media profile.
 
-    Example: Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata. 
+_Example: Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata. _
+
+## How this helps us to build for BadgeKit
 
 As a result of this we will be developing the following tools for BadgeKit:
 
-    Build: Create 1 tool that helps anyone design the visual look of a badge,develop its criteria and define its metadata. (but not a badge system - focusing on single badges) I think so for MVP - correct.
-
-    Issue: Revised UX flow for claim code issuance + acceptance
-
-    Collect : a UI that allows users to search, display and [group] badges
-
-    Share :  share  an individual +/or group of badges through an embed code.  multiple  opportunities to share the news of a badge (with or w/o the  badge itself).
-
-    Assess :   Implement Aestemia UI for assessors to review evidence against  criteria  for evidence-based assessment and develop/Design plugin for  applicants  to submit evidence 
-
-    Branding - UI and visual design of BadgeKit will be applied to all the tools.
+* Build: Create 1 tool that helps anyone design the visual look of a badge,develop its criteria and define its metadata.
+* Issue: Revised UX flow for claim code issuance + acceptance
+* Collect : a UI that allows users to search, display and [group] badges
+* Share :  share  an individual +/or group of badges through an embed code.  multiple  opportunities to share the news of a badge (with or w/o the  badge itself).
+* Assess :   Implement Aestemia UI for assessors to review evidence against  criteria  for evidence-based assessment and develop/Design plugin for  applicants  to submit evidence 
+* Branding - UI and visual design of BadgeKit will be applied to all the tools.
 
 6. At DML we will also release a refreshed badgekit.openbadges.org that shows these verbs as offerings on the site as templatized, forkable, and documented.
-----------------------------------------------------------------
-Notes:
 
-    Discovery and pathways will be a parallel effort led by Chloe, keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
 
-    Badg.us will become our nightly
+#Notes:
+Discovery and pathways will be a parallel effort led by Chloe, keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
 
-Next steps:
-
-    Create github issues for each step 1 through 6. 
-
+Badg.us will become our nightly
