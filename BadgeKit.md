@@ -4,28 +4,28 @@ March 2014 represents the date of the Digital Media and Learning conference and 
 ##MVP
 For DML we want to issue DML badges and this is how we want to do it:
 
-1. Visually design individual badges and define the criteria for earning them in "Badge Studio". 
+* Visually design individual badges and define the criteria for earning them in "Badge Studio". 
 
 _Example:_ I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = yo, i was here.... see ... im at this photobooth all in Badgestudio that will be hosted on Badg.us
 
-2. Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML
+* Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML
 
 _Example:_ Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review.
 
-3. Mentors or peers can review the badge applications against the criteria. 
+* Mentors or peers can review the badge applications against the criteria. 
 Once criteria is met, the badge will be issued to them via email.
 
 _Example:_ Nichole's application is in the queue and a designated mentor or peer with appropriate privileges can log in the assessment tool and review the applicaiton against a rubric. After evaluation against the rubric, mentor determines to award badge or not along with feedback. Nichole is sent an email with review results.
 
-4. Recipient accepts the badge and send it to their backpack - badge acceptance flow from email
+* Recipient accepts the badge and send it to their backpack - badge acceptance flow from email
 
 _Example:_ If mentor issues Nichole a badge, Nichole receives email and clicks button to push to her backpack. She is taken through a claim flow and the badge gets into her backpack.
 
-5. They share their badge on their social media profile.
+* They share their badge on their social media profile.
 
 _Example:_ Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata.
 
-6. At DML we will also release a refreshed badgekit.openbadges.org that shows these verbs as offerings on the site as templatized, forkable, and documented.
+* At DML we will also release a refreshed [BadgeKit site](http://badgekit.openbadges.org/) that shows these verbs as offerings on the site as templatized, forkable, and documented.
 
 
 ## How this helps us to build for BadgeKit
