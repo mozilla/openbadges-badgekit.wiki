@@ -1,7 +1,9 @@
 BadgeKit: 
-MVP: What we will we deliver for March 2014
 
-For DML we want to issue DML badges and this is how we want to do it:
+# MVP
+What we will we deliver for March 2014. March 2014 represents the date of the Digital Media and Learning conference and will mark our final release for the MVP of BadgeKit. The concept here is that we will develop an unified user experience from the point of designing the badge - to the point of a user posting that badge to their social media profiles. To do this, we will use the DML deliverables as a use case to help us contextualize the tools that we will build out for BadgeKit.
+
+#For DML we want to issue DML badges and this is how we want to do it:
 
 1. We want to visually design the badges and define the criteria for earning them in "Badge Studio". 
 
