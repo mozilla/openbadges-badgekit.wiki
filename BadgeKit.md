@@ -25,6 +25,9 @@ _Example: If mentor issues Nichole a badge, Nichole receives email and clicks bu
 
 _Example: Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata. _
 
+6. At DML we will also release a refreshed badgekit.openbadges.org that shows these verbs as offerings on the site as templatized, forkable, and documented.
+
+
 ## How this helps us to build for BadgeKit
 
 As a result of this we will be developing the following tools for BadgeKit:
@@ -35,8 +38,6 @@ As a result of this we will be developing the following tools for BadgeKit:
 * Share :  share  an individual +/or group of badges through an embed code.  multiple  opportunities to share the news of a badge (with or w/o the  badge itself).
 * Assess :   Implement Aestemia UI for assessors to review evidence against  criteria  for evidence-based assessment and develop/Design plugin for  applicants  to submit evidence 
 * Branding - UI and visual design of BadgeKit will be applied to all the tools.
-
-6. At DML we will also release a refreshed badgekit.openbadges.org that shows these verbs as offerings on the site as templatized, forkable, and documented.
 
 
 #Notes:
