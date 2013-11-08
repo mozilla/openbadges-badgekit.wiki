@@ -4,7 +4,7 @@ March 2014 represents the date of the Digital Media and Learning conference and 
 ##MVP
 For DML we want to issue DML badges and this is how we want to do it:
 
-* **Visually design individual badges and define the criteria for earning them in "Badge Studio". **
+* **Visually design individual badges and define the criteria for earning them in "Badge Studio".**
 
 _Example:_ I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = yo, i was here.... see ... im at this photobooth all in Badgestudio that will be hosted on Badg.us
 
@@ -12,7 +12,7 @@ _Example:_ I can design the DML Selfie Badge visual using a polaroid icon and th
 
 _Example:_ Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review.
 
-* **Mentors or peers can review the badge applications against the criteria. **
+* **Mentors or peers can review the badge applications against the criteria.**
 Once criteria is met, the badge will be issued to them via email.
 
 _Example:_ Nichole's application is in the queue and a designated mentor or peer with appropriate privileges can log in the assessment tool and review the applicaiton against a rubric. After evaluation against the rubric, mentor determines to award badge or not along with feedback. Nichole is sent an email with review results.
@@ -25,7 +25,7 @@ _Example:_ If mentor issues Nichole a badge, Nichole receives email and clicks b
 
 _Example:_ Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata.
 
-*** At DML we will also release a refreshed [BadgeKit site]**(http://badgekit.openbadges.org/) 
+* **At DML we will also release a refreshed [BadgeKit site]**(http://badgekit.openbadges.org/)** 
 The site will show the verbs as offerings on the site as templatized, forkable, and documented.This will also be the moment to launch the new brand. 
 
 
