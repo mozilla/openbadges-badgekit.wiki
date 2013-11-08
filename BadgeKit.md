@@ -26,6 +26,7 @@ _Example:_ If mentor issues Nichole a badge, Nichole receives email and clicks b
 _Example:_ Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata.
 
 * **At DML we will also release a refreshed [BadgeKit site](http://badgekit.openbadges.org/)** 
+
 The site will show the verbs as offerings on the site as templatized, forkable, and documented.This will also be the moment to launch the new brand. 
 
 
