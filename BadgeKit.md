@@ -43,6 +43,6 @@ As a result of this we will be developing the following tools for BadgeKit:
 
 
 ##Notes:
-Discovery and pathways will be a parallel effort led by [Chloe](https://twitter.com/varelidi), keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
+* Discovery and pathways will be a parallel effort led by [Chloe](https://twitter.com/varelidi), keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
 
-[badg.us](http://badg.us/en-US/) will become our nightly
+* [badg.us](http://badg.us/en-US/) will become our nightly build.
