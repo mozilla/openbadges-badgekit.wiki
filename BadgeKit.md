@@ -8,7 +8,7 @@ For DML we want to issue DML badges and this is how we want to do it:
 
 _Example:_ I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = "you must take a picture of yourself with DML signage indicating you're at the DML conference 2014" in Badgestudio that will be hosted on Badg.us
 
-Badge designing can be done on a number of existing platforms including Makebadges, Achievery, openbadges.me, and many more.  
+Badge designing can be done on a number of existing platforms including [Makebadges](http://www.makebadg.es/badge.html#), [Achievery](http://www.achievery.com/), [openbadges.me](https://www.openbadges.me/), and many more.  
 
 ####Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML
 
