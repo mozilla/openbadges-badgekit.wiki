@@ -1,16 +1,20 @@
 # Overview
-March 2014 represents the date of the Digital Media and Learning conference and will mark the release for the MVP of BadgeKit. The concept here is that we will develop an unified user experience from the point of designing the badge - to the point of a user posting that badge to their social media profiles. To do this, we will use the DML deliverables as a use case to help us contextualize the tools that we will build out for BadgeKit.
+March 2014 represents the date of the Digital Media and Learning conference and will mark the release of BadgeKit beta. The concept here is that we will develop a unified user experience from the point of designing the badge - to the point of a user posting that badge to their social media profiles. Critical to this is also building out all the necessary touch points for tools in the ecosystem to be able to plug in or build on top of the BadgeKit foundation. We will use the DML deliverables as a use case to help us contextualize the tools that we will build out for BadgeKit.
 
 ##MVP
 For DML we want to issue DML badges and this is how we want to do it:
 
 * **Visually design individual badges and define the criteria for earning them in "Badge Studio".**
 
-_Example:_ I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = yo, i was here.... see ... im at this photobooth all in Badgestudio that will be hosted on Badg.us
+_Example:_ I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = "you must take a picture of yourself with DML signage indicating you're at the DML conference 2014" in Badgestudio that will be hosted on Badg.us
+
+Badge designing can be done on a number of existing platforms including Makebadges, Achievery, openbadges.me, and many more.  
 
 * **Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML**
 
 _Example:_ Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review.
+
+Badges built on other badge issuing platforms should be easily importable and made available to earn. 
 
 * **Mentors or peers can review the badge applications against the criteria.**
 Once criteria is met, the badge will be issued to them via email.
