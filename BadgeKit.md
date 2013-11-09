@@ -36,7 +36,7 @@ As a result of this we will be developing the following tools for BadgeKit:
 
 * [Build:](https://github.com/mozilla/openbadges-badgekit/issues?labels=Build&page=1&state=open)Create 1 tool that helps anyone design the visual look of a badge,develop its criteria and define its metadata.
 * [Issue:](https://github.com/mozilla/openbadges-badgekit/issues?labels=Issue&page=1&state=open)Revised UX flow for claim code issuance + acceptance
-* [Collect](https://github.com/mozilla/openbadges-badgekit/issues?labels=Collect&page=1&state=open)a UI that allows users to search, display and [group] badges
+* [Collect:](https://github.com/mozilla/openbadges-badgekit/issues?labels=Collect&page=1&state=open)a UI that allows users to search, display and [group] badges
 * [Share:](https://github.com/mozilla/openbadges-badgekit/issues?labels=Share&page=1&state=open)share  an individual +/or group of badges through an embed code.  multiple  opportunities to share the news of a badge (with or w/o the  badge itself).
 * [Assess:](https://github.com/mozilla/openbadges-badgekit/issues?labels=Assess&page=1&state=open)Implement Aestemia UI for assessors to review evidence against  criteria  for evidence-based assessment and develop/Design plugin for  applicants  to submit evidence 
 * [Branding:](https://github.com/mozilla/openbadges-badgekit/issues?labels=Branding&page=1&state=open)UI and visual design of BadgeKit will be applied to all the tools.
