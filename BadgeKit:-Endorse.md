@@ -24,9 +24,5 @@
 * prototype for p2p endorsement system
 * comments/ratings/etc in badge directory
 * something exploring validation
-* something exploring endorsement
-** peer endorsement 
-** mentor endorsement
-** org / community endorsement
-** self-endorsement
+* something exploring endorsement (peer endorsement, mentor endorsement, org / community endorsement, self-endorsement)
 * recommendation letter-like descriptions
