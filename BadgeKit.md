@@ -10,26 +10,26 @@ _Example:_ I can design the DML Selfie Badge visual using a polaroid icon and th
 
 Badge designing can be done on a number of existing platforms including Makebadges, Achievery, openbadges.me, and many more.  
 
-* **Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML**
+####Learners can then apply for the badge by submitting evidence and their e-mail address  - on a splash site for DML
 
 _Example:_ Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review.
 
 Badges built on other badge issuing platforms should be easily importable and made available to earn. 
 
-* **Mentors or peers can review the badge applications against the criteria.**
+####Mentors or peers can review the badge applications against the criteria.
 Once criteria is met, the badge will be issued to them via email.
 
 _Example:_ Nichole's application is in the queue and a designated mentor or peer with appropriate privileges can log in the assessment tool and review the applicaiton against a rubric. After evaluation against the rubric, mentor determines to award badge or not along with feedback. Nichole is sent an email with review results.
 
-* **Recipient accepts the badge and send it to their backpack - badge acceptance flow from email**
+####Recipient accepts the badge and send it to their backpack - badge acceptance flow from email
 
 _Example:_ If mentor issues Nichole a badge, Nichole receives email and clicks button to push to her backpack. She is taken through a claim flow and the badge gets into her backpack.
 
-* **They share their badge on their social media profile.**
+####They share their badge on their social media profile.
 
 _Example:_ Nichole goes into her backpack and clicks share button which gets her badge posted on her profile with all the embedded metadata.
 
-* **At DML we will also release a refreshed [BadgeKit site](http://badgekit.openbadges.org/)** 
+####At DML we will also release a refreshed [BadgeKit site](http://badgekit.openbadges.org/)
 
 The site will show the verbs as offerings on the site as templatized, forkable, and documented.This will also be the moment to launch the new brand. 
 
