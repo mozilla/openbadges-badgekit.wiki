@@ -4,7 +4,7 @@ Create distinct tools that will help anyone plan the  learning/badge experience,
 
 These could potential be three separate tools that address: 1) visual design 2) system design and 3) content design.
 
- ## Subverbs
+## Subverbs
 
 * strategize (content, visual,tech )
 * create
