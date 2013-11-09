@@ -14,7 +14,7 @@ Badge designing can be done on a number of existing platforms including [Makebad
 
 _Example:_ Nichole goes to badges.dml.org and she click on the selfie badge "apply" button, reviews the criteria, submits her selfie photo that she takes at the DML photobooth along with her session #, she then types in her email address and hits submit. As a result of this she gets a confirmation message and email and her submission goes to the queue for review.
 
-Badges built on other badge issuing platforms should be easily importable and made available to earn. 
+Badges built on other badge design platforms should be easily importable and made available to earn. 
 
 ####Mentors or peers can review the badge applications against the criteria.
 Once criteria is met, the badge will be issued to them via email.
