@@ -4,7 +4,7 @@ March 2014 represents the date of the Digital Media and Learning conference and 
 ##MVP
 For DML we want to issue DML badges and this is how we want to do it:
 
-* **Visually design individual badges and define the criteria for earning them in "Badge Studio".**
+####Visually design individual badges and define the criteria for earning them in "Badge Studio".
 
 _Example:_ I can design the DML Selfie Badge visual using a polaroid icon and then define the meta data def/ criteria = "you must take a picture of yourself with DML signage indicating you're at the DML conference 2014" in Badgestudio that will be hosted on Badg.us
 
