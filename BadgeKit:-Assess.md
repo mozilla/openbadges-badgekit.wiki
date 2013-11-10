@@ -26,7 +26,12 @@ Implement Aestemia UI for assessors to review evidence against  criteria  for ev
 
 ### MVP Requirements 
 
-
+* Submitted badge applications need to be reviewed and assessed based on defined criteria. 
+* Designated mentors with permissions or peers, aka assessors, should be able to go to some site, and see all the badge applications that they are allowed to assess. 
+* Assessor should be able to click on a badge application and review it against the provided rubric. 
+* Assessor should be able to provide feedback to the badge applicant. 
+* Assessor should be able to grant or deny a badge. 
+* Badge applicant should be notified that they have earned a badge or not earned a badge. 
 
 ## Cupcakes
 
