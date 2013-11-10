@@ -32,10 +32,6 @@ Implement Aestemia UI for assessors to review evidence against  criteria  for ev
 * Assessor should be able to provide feedback to the badge applicant. 
 * Assessor should be able to grant or deny a badge. 
 * Badge applicant should be notified that they have earned a badge or not earned a badge. 
-* Badge applicant, when provided with notification about the badge status, should be able to act on the information provided in that email. 
-* Badge applicant, when notified, should have access to the feedback provided by the assessor. 
-* Badge applicant, when awarded a badge, should be able to send the badge to their backpack. 
-* Badge applicant, when denied a badge, should be able to reapply for the badge.  
 
 ## Cupcakes
 
