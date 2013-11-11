@@ -51,11 +51,9 @@ As a result of this we will be developing the following tools for BadgeKit:
 While we are going to be working on a detailed roadmap, we will definitely have a few milestones to reach this goal. The milestones:
 
 * Nov 11 - Project kickoff
-* December 15th- badg.us code swap
-* Jan 30 badg.us relaunch
-* Feb - badgekit.ob.org push
-* March 4 - release 
-* March 4 - 6: SXSWEdu
+* Jan 30 - badg.us relaunch
+* Feb 15 - badgekit.ob.org push
+* March 4 - release in conjunction with SXSW Edu
 * March 6-8 : DML
 
 
