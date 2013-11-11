@@ -59,7 +59,7 @@ While we are going to be working on a detailed roadmap, we will definitely have 
 
 
 ##Notes:
-* Discovery and pathways will be a parallel effort led by [Chloe](https://twitter.com/varelidi), keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
+* Discovery and pathways will be a parallel effort led by [Chloe](https://twitter.com/varelidi), keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work) but we are developing it in the meantime in a parallel effort so that the work is able to be incubated without the constraints of the DML MVP.
 
 * [badg.us](http://badg.us/en-US/) will become our [nightly](http://nightly.mozilla.org/) build.
 
