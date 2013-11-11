@@ -38,12 +38,12 @@ The site will show the verbs as offerings on the site as templatized, forkable, 
 
 As a result of this we will be developing the following tools for BadgeKit:
 
-* [Build: ](https://github.com/mozilla/openbadges-badgekit/issues?labels=Build&page=1&state=open)Create 1 tool that helps anyone design the visual look of a badge,develop its criteria and define its metadata.
-* [Issue: ](https://github.com/mozilla/openbadges-badgekit/issues?labels=Issue&page=1&state=open)Revised UX flow for claim code issuance + acceptance
-* [Collect: ](https://github.com/mozilla/openbadges-badgekit/issues?labels=Collect&page=1&state=open)a UI that allows users to search, display and [group] badges
-* [Share: ](https://github.com/mozilla/openbadges-badgekit/issues?labels=Share&page=1&state=open)share  an individual +/or group of badges through an embed code.  multiple  opportunities to share the news of a badge (with or w/o the  badge itself).
-* [Assess: ](https://github.com/mozilla/openbadges-badgekit/issues?labels=Assess&page=1&state=open)Implement Aestemia UI for assessors to review evidence against  criteria  for evidence-based assessment and develop/Design plugin for  applicants  to submit evidence 
-* [Branding: ](https://github.com/mozilla/openbadges-badgekit/issues?labels=Branding&page=1&state=open)UI and visual design of BadgeKit will be applied to all the tools.
+* [Build: ](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit:-Build)Create 1 tool that helps anyone design the visual look of a badge,develop its criteria and define its metadata.
+* [Issue: ](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit:-Issue)Revised UX flow for claim code issuance + acceptance
+* [Collect: ](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit:-Collect)a UI that allows users to search, display and [group] badges
+* [Share: ](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit:-Share)share  an individual +/or group of badges through an embed code.  multiple  opportunities to share the news of a badge (with or w/o the  badge itself).
+* [Assess: ](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit:-Assess)Implement Aestemia UI for assessors to review evidence against  criteria  for evidence-based assessment and develop/Design plugin for  applicants  to submit evidence 
+* [Branding: ](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit:-Branding)UI and visual design of BadgeKit will be applied to all the tools.
 
 
 ##Roadmap:
@@ -64,3 +64,5 @@ While we are going to be working on a detailed roadmap, we will definitely have 
 * Discovery and pathways will be a parallel effort led by [Chloe](https://twitter.com/varelidi), keeping in mind that - the pathways work will eventually be incorporated into the core BadgeKit offerings (so the team will be kept in the loop and provide support and feedback on that work)
 
 * [badg.us](http://badg.us/en-US/) will become our [nightly](http://nightly.mozilla.org/) build.
+
+* A [glossary](https://github.com/mozilla/openbadges-badgekit/wiki/glossary) of commonly used terms is being developed.
