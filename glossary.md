@@ -16,6 +16,6 @@ Common words and jargon-bombs.
 
 **Rubric** - A tool to help different people consistently check _evidence_ to see if it meets a badge's _criteria_. 
 
-**System** - A collection of badges, criteria, rubrics, etcetera, connected by a plan that yields a sum greater than the parts.
+**System** - A collection of badges, _criteria_, _rubrics_, etcetera, connected by a plan that yields a sum greater than its parts.
 
 **Validate** - 
