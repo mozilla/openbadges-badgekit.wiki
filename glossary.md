@@ -18,4 +18,4 @@ Common words and jargon-bombs.
 
 **System** - A collection of badges, _criteria_, _rubrics_, etcetera, connected by a plan that yields a sum greater than its parts.
 
-**Validate** - 
+**Validate** - Confirmation that a specific badge was issued to a specific person. 
