@@ -4,6 +4,13 @@ Common words and jargon-bombs.
 
 **Backpack** - A tool used to collect, organize, and show earned badges. 
 
+**Badge Status**
+ - **Active** - A published badge available for earning
+ - **Archive(d)** - A badge no longer Active or available to earn
+ - **Draft** - A saved badge that's not yet Active
+ - **Template** - A generic badge used to initiate a new Draft badge
+ - **Publish** - The act of making a Draft badge into an Active badge
+
 **Criteria** - A list of things a person must show as _evidence_ to earn a badge. 
 
 **Earner** - A person who shows _evidence_ to earn a badge. 
@@ -19,3 +26,4 @@ Common words and jargon-bombs.
 **System** - A collection of badges, _criteria_, _rubrics_, etcetera, connected by a plan that yields a sum greater than its parts.
 
 **Validate** - Confirmation that a specific badge was issued to a specific person. 
+
