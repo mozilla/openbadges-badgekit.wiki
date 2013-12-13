@@ -1,4 +1,4 @@
-Here are the proposed account settings (note where I have indicated that something is MVP):
+Here are the proposed account settings:
 
 Account Permissions:
 * An admin can give other users different kinds of editing, viewing and sharing privledges.
