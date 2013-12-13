@@ -1,5 +1,3 @@
-# BadgeKit OnBoarding:
-
 What is the onboarding experience for BadgeKit for Cities for Summer 2014?
 
 onboarding material GOALS:
