@@ -12,13 +12,13 @@ Promotional Tools that we would need to sell BadgeKit to cities
 
 P2: actual implementation/document creation
 
-## P1 Promotional Materials (required to explain it and get people onboard):
+### P1 Promotional Materials (required to explain it and get people onboard):
 
 * Pricing plan
 * One pager 
 * Slide deck 
 
-## P2 Onboarding kit 
+### P2 Onboarding kit 
 
 
 * Summer initiative 101: overview of summer of learning for cities
