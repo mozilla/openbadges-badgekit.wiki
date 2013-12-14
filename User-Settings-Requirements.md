@@ -1,7 +1,7 @@
 Here are the proposed account settings:
 
-Account Permissions:
-* An admin can give other users different kinds of editing, viewing and sharing privledges.
+###Account Permissions:
+* An admin can give other users different kinds of editing, viewing, assessing and sharing privileges.
 * Add user, then click on which permissions to give them:
   * edit badge content
   * publish badge content
@@ -15,16 +15,16 @@ Account Permissions:
      * define acceptable media for badge evidence
   * issue
 
-Sharing settings: (this is ilke in dropbox having shared folders/shared files)
-* BadgeKit shared programs let you collaborate on a set of programs. When  someone  joins a shared program, the program appears inside their dashboard.
+###Sharing settings: (this is like in dropbox having shared folders/shared files)
+* BadgeKit shared programs let you collaborate on a set of programs. When someone joins a shared program, the program appears inside their dashboard.
   *Program name 
     *invite user to shared program
-*MVP suggestion= give users overall access to all the programs
+*MVP suggestion: give users overall access to all the programs
   * BadgeKit shared Badges: not copy, but share permission to issue same exact instance
 
-Account Settings:
+###Account Settings:
 * An individual user (admin or user) can adjust their personal settings and preferences
-*As a user, I can define:
+* As a user, I can define:
   * Name:
   * Username (?)
   * E-mail:
@@ -34,20 +34,20 @@ Account Settings:
   * Login Notifications: Enabled
   * Trusted Contacts:
 
-Privacy Settings: - not in MVP?
+###Privacy Settings: - not in MVP?
 * Who can see my stuff?
 * Who can contact me?
 * Who can look me up?
 * Who can access and use my data?
 
-Notification Settings:
+###Notification Settings:
 * How you get notifications:
   * E-mail
   * Push notifications
   * Text 
 * Daily digests: Enabled
 
-Program & Badge Settings
+###Program & Badge Settings
 * Name
 * Postal Address
 * Web Address
