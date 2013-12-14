@@ -17,4 +17,25 @@
    * Alternatives include Present, Confer, Grant
 * **Claim Code**: a code created by an issuer and given to an earner when the earner earns the badge. The earner can take the code and claim the open badge associated with that code. 
    * Claim codes can be unique to the earner or general so that many different earners can use to claim the badge. 
+
+###Getting a badge
+
+* **Apply**: When a person submits evidence to demonstrate they have earned a badge 
+* **Review**: When a mentor considers whether the evidence in the badge application meets the criteria for the badge, frequently based on a rubric.
+* **Approve / Re-apply**: when someone has earned a badge based on the assessment criteria / when someone has failed to earn a badge based on the assessment criteria
 * **Claim**: When an earner receives a claim code from the issuer, they must go through several step in order to connect the earned badge to their identity. Going through this process is claiming the badge. 
+
+###People & Things
+
+* **Assessor / Reviewer**: A person/or software who checks a person's evidence to see if it meets a badge's criteria. They sometimes use a rubric.
+   * Can be Expert / Peer / Self / Algorithmic
+* **Backpack**: A tool used to collect, organize, and show earned badges.
+* **Criteria**: The requirements for earning a badge. 
+* **Earner**: A person who performs the necessary requirements to earn a badge. 
+* **Evidence**: Links, text, images, and other media used by a person to show that they meet the criteria for a Badge.
+* **Issuer**: Person or organization who offers badges and issues them to earners. Sometimes the issuer is also the assessor.
+* **Metadata**: Information contained within a badge that defines it, e.g., name, describtion, and links to other important details like the badge's criteria and issuer.
+* **Rubric**: A tool used to assess badge criteria in a standardized way; to aid consistency in review. Can also be used to check evidence to see if it meets a badge's criteria, if the badge requires evidence.
+* **System**: A collection of different items, e.g., badges, criteria, rubrics, etc., connected by a plan/goal/idea that often yields a sum greater than its parts.
+* **Verify**: Confirmation that a specific badge was issued to a specific person.
+
