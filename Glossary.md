@@ -1,10 +1,8 @@
-##Badge States
+###Badge States
 
-####Active 
-A published badge available for earning
+* **Active**: A published badge available for earning
 
-Archive(d)
-A badge no longer Active or available to earn
+* **Archive(d)**: A badge no longer Active or available to earn
 
 Draft
 A saved badge that's not yet Active
