@@ -12,6 +12,8 @@ Create a new draft
 
 ![badgekit-flow_add info-05](https://f.cloud.github.com/assets/53411/1767178/5e56d8b2-6750-11e3-9600-66a493442f8b.png)
 
+
+
 ## Act 2
 Define and Publish
 (note: details within studio will be clarified in another set of wireframes)
@@ -21,4 +23,19 @@ Define and Publish
 ![badgekit-flow_add info-08](https://f.cloud.github.com/assets/53411/1767194/a54beb72-6750-11e3-8fea-112b94225fe0.png)
 ![badgekit-flow_finish badge](https://f.cloud.github.com/assets/53411/1767195/a54d2cb2-6750-11e3-8880-cc2d176dedff.png)
 ![badgekit-flow_publish](https://f.cloud.github.com/assets/53411/1767198/a54fb20c-6750-11e3-9425-8ca8419d7ffb.png)
+
+
+
+## Act 3
+Monitor badge activity in directory
+
+![badgekit-flow_updted in directory](https://f.cloud.github.com/assets/53411/1767255/4ddbce10-6751-11e3-8901-086886c9c1a2.png)
+
+![badgekit-flow_meanwhile](https://f.cloud.github.com/assets/53411/1767252/4dcc6542-6751-11e3-8e25-d66ca7fc6867.png)
+![badgekit-flow_status](https://f.cloud.github.com/assets/53411/1767254/4dcf20c0-6751-11e3-8456-f0dfa676fc48.png)
+
+whoops on the numbering
+
+![badgekit-flow_review](https://f.cloud.github.com/assets/53411/1767253/4dcd46e2-6751-11e3-9568-07331097acb1.png)
+
 
