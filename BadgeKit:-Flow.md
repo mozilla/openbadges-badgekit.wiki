@@ -1,3 +1,4 @@
+##Act 1
 Create a new draft
 
 ![badgekit-flow_directory](https://f.cloud.github.com/assets/53411/1767170/4fc66466-6750-11e3-8f6f-09989692a19a.png)
@@ -10,3 +11,14 @@ Create a new draft
 ![badgekit-flow_name it](https://f.cloud.github.com/assets/53411/1767179/5e57e18a-6750-11e3-927f-4d459ee072bf.png)
 
 ![badgekit-flow_add info-05](https://f.cloud.github.com/assets/53411/1767178/5e56d8b2-6750-11e3-9600-66a493442f8b.png)
+
+## Act 2
+Define and Publish
+(note: details within studio will be clarified in another set of wireframes)
+
+![badgekit-flow_enter studio](https://f.cloud.github.com/assets/53411/1767193/a54b8d76-6750-11e3-910b-da70ad1a5ed6.png)
+![badgekit-flow_nav studio](https://f.cloud.github.com/assets/53411/1767197/a54d9d0a-6750-11e3-800e-5c30fbf1f6f4.png)
+![badgekit-flow_add info-08](https://f.cloud.github.com/assets/53411/1767194/a54beb72-6750-11e3-8fea-112b94225fe0.png)
+![badgekit-flow_finish badge](https://f.cloud.github.com/assets/53411/1767195/a54d2cb2-6750-11e3-8880-cc2d176dedff.png)
+![badgekit-flow_publish](https://f.cloud.github.com/assets/53411/1767198/a54fb20c-6750-11e3-9425-8ca8419d7ffb.png)
+
