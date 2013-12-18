@@ -5,14 +5,14 @@
   * all ux for MVP wireframed
   * plan for UI
   * plan for implementation 
-  * plan for Mozilla backpack clean up 
 
 ###[Preparing for Flight: January 15](https://github.com/mozilla/openbadges-badgekit/issues?milestone=5&state=open)            
 * Goal: **Pull together an instance suitable for user testing**
   * working app
+    * mockups / stubbed functionality for anything that isn't ready
   * user testing sessions identified
   * user tests planned 
-  * federated backpack requirements defined and wireframed
+  * federated city backpack requirements defined and wireframed
 
 ###[Take Off: February 5](https://github.com/mozilla/openbadges-badgekit/issues?milestone=6&state=open)
 * Goal: **soft launch BadgeKit**
@@ -25,11 +25,12 @@
 ###[Flying: February 19](https://github.com/mozilla/openbadges-badgekit/issues?milestone=7&state=open)
 * Goal: **Put in the hands of real users (outside of the research cohort)**
   * Branding finalized
-  * Functionality and usability tweaks identified in testing, reconcilled
+  * Functionality and usability tweaks identified in testing, reconciled
   * Documentation available on site
   * Glossary and tool tips implemented
   * Third round of user testing 
   * Marketing site content refreshed and designed
+  * Plan demo of badges.openbadges.org integration of BadgeKit
 
 ###[Soaring: March 6](https://github.com/mozilla/openbadges-badgekit/issues?milestone=8&state=open)
 * Goal: **A (beta) release**
@@ -39,3 +40,18 @@
   * A developer can download the APIs codes
   * Language on marketing site is tweaked to reflect a release 
   * Marketing site (badgekit.openbadges.org) implemented 
+  * Demo of badges.openbadges.org integration of BadgeKit launched
+
+###Jetpack: March 27 
+* Goal: Federated city backpack release
+  * Deployed on CCOL
+  * federated
+  * seamless/fully integrated ux from BadgeKit to backpack
+
+###Orbit: May 14
+* Goal: Federated Mozilla backpack release
+  * seamless/fully integrated ux from BadgeKit to Mozilla Backpack
+  * federated
+  * UX refined 
+  * UI to match the Open Badges look and feel applied 
+
