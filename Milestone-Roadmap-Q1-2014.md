@@ -6,7 +6,7 @@
   * plan for UI
   * plan for implementation 
 
-###[Preparing for Flight: January 15](https://github.com/mozilla/openbadges-badgekit/issues?milestone=5&state=open)            
+###[Preparing for Flight: January 22](https://github.com/mozilla/openbadges-badgekit/issues?milestone=5&state=open)            
 * Goal: **Pull together an instance suitable for user testing**
   * working app
     * mockups / stubbed functionality for anything that isn't ready
