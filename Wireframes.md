@@ -71,6 +71,7 @@ Here is the most up-to-date wireframes for Badgekit.org. As we make modification
 
 ### <a name="head4">Account Settings</a>
 
+![badgekit-settings_2](https://f.cloud.github.com/assets/535012/1745555/d4621d92-642f-11e3-9215-cd3752fd3fbe.png)
 
 ### <a name="head5">Build</a>
 
