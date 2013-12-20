@@ -129,3 +129,11 @@ Provides a non-linear approach to building a badge.
 ### <a name="head6">Assess</a>
 
 Learn more about Assess [here](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit:-Assess)
+## Get to know the applicants
+
+![badgeassess-wireframes_by applicant](https://f.cloud.github.com/assets/53411/1778667/ae0100a8-6837-11e3-8a33-c32d6840e284.png)
+
+## Focus on oldest items
+
+![badgeassess-wireframes_by date](https://f.cloud.github.com/assets/53411/1778665/a7fb5aa0-6837-11e3-9a0c-199aa2195272.png)
+
