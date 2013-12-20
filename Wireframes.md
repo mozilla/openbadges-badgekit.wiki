@@ -24,7 +24,6 @@ Here is the most up-to-date wireframes for Badgekit.org. As we make modification
 
 ![badgedirectory-wireframes_drafts](https://f.cloud.github.com/assets/53411/1745551/b9279f98-642f-11e3-8bd5-2007ae32807f.png)
 
-
 ## Published
  - Includes metrics and all the actions
  - Share would offer embed code and link to share with potential earners. 
