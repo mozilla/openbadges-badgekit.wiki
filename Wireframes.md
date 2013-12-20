@@ -10,9 +10,66 @@
 ### <a name="head1">Overview</a>
 Here is the most up-to-date wireframes for Badgekit.org. As we make modifications, edits and iterations we will edit this wiki so that it reflects the most recent thinking. 
 
-### <a name="head2">Landing and Sign On</a>
+### <a name="head2">Sign On</a>
+![badgekit-login](https://f.cloud.github.com/assets/535012/1729184/d0dedc98-62bb-11e3-9646-19cdefb44d5f.png)
 
 ### <a name="head3">Directory</a>
+## Templates (First Use)
+ - Would be great to have groups. "Moz spring collection" ... "Our orgs"
+
+![badgedirectory-wireframes_1st view](https://f.cloud.github.com/assets/53411/1745549/b1695d00-642f-11e3-9a86-884a8a7a2968.png)
+
+## Drafts
+ - Includes Create New Button
+
+![badgedirectory-wireframes_drafts](https://f.cloud.github.com/assets/53411/1745551/b9279f98-642f-11e3-8bd5-2007ae32807f.png)
+
+
+## Published
+ - Includes metrics and all the actions
+ - Share would offer embed code and link to share with potential earners. 
+ - Top of view includes link to info on how to share the whole bunch of badges.
+
+![badgedirectory-wireframes_published](https://f.cloud.github.com/assets/53411/1745554/d1178c44-642f-11e3-9628-ea055f8d7bc1.png)
+
+## Sort
+ - Sort list of badges below
+
+![badgedirectory-wireframes_sort](https://f.cloud.github.com/assets/53411/1745563/eb5b190e-642f-11e3-841d-b7b7b4bb6054.png)
+
+## Actions
+ - Summary of all actions available on badges
+
+![badgedirectory-wireframes_actions](https://f.cloud.github.com/assets/53411/1745565/f2cb5956-642f-11e3-9513-3a207938e1ec.png)
+
+## Mini Metrics
+ - Stats and sparklines. maybe revealed on menu:hover
+
+![badgedirectory-wireframes_mini metrics](https://f.cloud.github.com/assets/53411/1745567/f99a9d6e-642f-11e3-9270-24bf62d0e36e.png)
+
+## Preview
+ - preview of a draft, template, or published badge. 
+ - permalink would be nice to share a draft for a viewer among collaborators. 
+
+![badgedirectory-wireframes_preview](https://f.cloud.github.com/assets/53411/1745575/0df311b0-6430-11e3-8afe-3d94785d6a29.png)
+
+## Applications
+ - queue of applications. 
+
+![badgedirectory-wireframes_applications](https://f.cloud.github.com/assets/53411/1745581/13c4a0d6-6430-11e3-88e3-54615217370c.png)
+
+## Awarded
+ - list of awardees
+
+![badgedirectory-wireframes_awarded](https://f.cloud.github.com/assets/53411/1745583/193e8d92-6430-11e3-897c-00bf6ee8f800.png)
+
+## Archived 
+ - much like published, but fewer actions on badges
+
+
+![badgedirectory-wireframes_archived](https://f.cloud.github.com/assets/53411/1745586/1ecb642e-6430-11e3-9c6c-49639f948ece.png)
+
+
 ### <a name="head4">Account Settings</a>
 
 
