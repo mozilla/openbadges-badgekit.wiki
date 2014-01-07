@@ -39,3 +39,7 @@
 * **System**: A collection of different items, e.g., badges, criteria, rubrics, etc., connected by a plan/goal/idea that often yields a sum greater than its parts.
 * **Verify**: Confirmation that a specific badge was issued to a specific person.
 
+
+###Misc
+
+* **Earn & Learn URL & Link**: A URL or link that points to an Issuers webpage, the first stop for a learner looking to earn a badge. This URL is used when displaying an available badge somewhere other than the issuer's directory, such as social media.
