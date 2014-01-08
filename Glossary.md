@@ -7,9 +7,8 @@
    * a template, like a draft, can be saved in any state of completion. 
 * **Publish**: The act of making a Draft badge into an Active badge
    * Published - a badge that has been made available for applying/earning. When a badge is in this state some attributes might not be editable. 
-
-* **Badge Class**: A badge published by the issuer. 
-* **Badge Instance**: A badge unique to the badge earner.
+   * **Badge Class**: A badge published by the issuer. 
+   * **Badge Instance**: An issued badge unique to the badge earner.
 
 
 ###Issue
