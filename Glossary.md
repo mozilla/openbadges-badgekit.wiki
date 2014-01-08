@@ -6,7 +6,11 @@
 * **Template**: A generic badge used to initiate a new Draft badge
    * a template, like a draft, can be saved in any state of completion. 
 * **Publish**: The act of making a Draft badge into an Active badge
-   * Published - a badge that has been made available for applying/earning. When a badge is in this state it is uneditable. 
+   * Published - a badge that has been made available for applying/earning. When a badge is in this state some attributes might not be editable. 
+
+* **Badge Class**: A badge published by the issuer. 
+* **Badge Instance**: A badge unique to the badge earner.
+
 
 ###Issue
 
