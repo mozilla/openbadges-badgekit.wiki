@@ -87,7 +87,7 @@ next in this flow would be [Assess below](https://github.com/mozilla/openbadges-
 ## Applications
  - queue of applications. 
 
-![badgedirectory-wireframes_applications](https://f.cloud.github.com/assets/53411/1745581/13c4a0d6-6430-11e3-88e3-54615217370c.png)
+See [Assess wireframes below](#wiki-head6)
 
 ## Awarded
  - list of awardees
