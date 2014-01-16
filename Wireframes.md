@@ -146,14 +146,8 @@ Provides a non-linear approach to building a badge.
 
 ## Visual / / / 
  - Visual side of things still needs more exploration
- - Capacity of left and right menus are probably on target
+ - Wireframes coming sooon...
 
-![badgestudio-wireframes-v3_visual-shape](https://f.cloud.github.com/assets/53411/1769541/0ab8d12c-6775-11e3-9caf-9473809ac2ac.png)
-
-## Visual text / / / 
- - Example of details to be worked out 
-
-![badgestudio-wireframes-v3_visual-text](https://f.cloud.github.com/assets/53411/1769542/0abdc7d6-6775-11e3-832a-9d2af276369a.png)
 
 ## Publish / / / 
  - Final preview
