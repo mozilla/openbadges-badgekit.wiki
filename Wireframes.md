@@ -38,10 +38,7 @@ These first wireframes give a brief overview of the entire flow, from badge crea
 ![badgekit-flow_meanwhile](https://f.cloud.github.com/assets/53411/1767252/4dcc6542-6751-11e3-8e25-d66ca7fc6867.png)
 ![badgekit-flow_status](https://f.cloud.github.com/assets/53411/1767254/4dcf20c0-6751-11e3-8456-f0dfa676fc48.png)
 
- - (whoops on the numbering)
-
-![badgekit-flow_review](https://f.cloud.github.com/assets/53411/1767253/4dcd46e2-6751-11e3-9568-07331097acb1.png)
-
+next in this flow would be [Assess below](https://github.com/mozilla/openbadges-badgekit/wiki/Wireframes#wiki-head6)
 
 
 # <a name="head2">Sign On</a>
