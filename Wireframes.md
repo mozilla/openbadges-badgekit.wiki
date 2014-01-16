@@ -4,7 +4,7 @@
 * [Account Settings](#head4)
 * [Build](#head5)
 * [Assess](#head6)
-* [Levels](#head7)
+* [Levels / Milestones](#head7)
  
 
 
@@ -168,6 +168,8 @@ Learn more about Assess [here](https://github.com/mozilla/openbadges-badgekit/wi
 ![badgeassess-wireframes_by date](https://f.cloud.github.com/assets/53411/1778665/a7fb5aa0-6837-11e3-9a0c-199aa2195272.png)
 
 # <a name="head7">Levels</a>
+
+* **This system is still TBD**
 
 There are two sides to a Level:
 * Level Badge - a meta badge of sorts, automatically queued or issued after someone earns points associated with support badges
