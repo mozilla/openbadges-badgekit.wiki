@@ -17,11 +17,21 @@
 ###[Take Off: February 5](https://github.com/mozilla/openbadges-badgekit/issues?milestone=6&state=open)
 * Goal: **soft launch BadgeKit**
   * user interface applied to the site
-  * iterations based on user testing feedback incorporated 
-  * functionality tweaked
+    * design UI
+    * branding
+  * continuous iterations based on user testing feedback incorporated 
+  * Complete flow of badge lifecycle
+    * tying everything together with new API 
+  * Studio
+    * milestone badges
+    * basic visual design functionality
+  * Application review (formerly called assessment)
+    * ux application review
+    * implement basic aestimia integration
   * ready for 2nd round of user testing 
   * documentation docs drafted
-
+  * Backpack planning (Specs, UX)
+    
 ###[Flying: February 19](https://github.com/mozilla/openbadges-badgekit/issues?milestone=7&state=open)
 * Goal: **Put in the hands of real users (outside of the research cohort)**
   * Branding finalized
