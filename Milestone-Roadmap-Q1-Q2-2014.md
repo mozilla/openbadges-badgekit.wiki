@@ -34,12 +34,12 @@
     
 ###[Flying: February 19](https://github.com/mozilla/openbadges-badgekit/issues?milestone=7&state=open)
 * Goal: **Put in the hands of real users (outside of the research cohort)**
-  * Branding finalized
+  * Branding finalized and applied
   * Functionality and usability tweaks identified in testing, reconciled
   * Documentation available on site
   * Glossary and tool tips implemented
   * Third round of user testing 
-  * Marketing site content refreshed and designed
+  * Backpack implemented (ui, dev)
   * Plan demo of badges.openbadges.org integration of BadgeKit
 
 ###[Soaring: March 6](https://github.com/mozilla/openbadges-badgekit/issues?milestone=8&state=open)
