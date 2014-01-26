@@ -12,7 +12,9 @@
     * mockups / stubbed functionality for anything that isn't ready
   * user testing sessions identified
   * user tests planned 
-  * federated city backpack requirements defined and wireframed
+  * "milestone" badges designed
+  * visual language study initiated
+  * federated city backpack requirements defined
 
 ###[Take Off: February 5](https://github.com/mozilla/openbadges-badgekit/issues?milestone=6&state=open)
 * Goal: **soft launch BadgeKit**
