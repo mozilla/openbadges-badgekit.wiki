@@ -15,7 +15,7 @@
   * "milestone" badges designed
   * visual language study initiated
   * federated city backpack requirements explored
-  * Branding work initiated
+  * branding work initiated
 
 ###[Take Off: February 5](https://github.com/mozilla/openbadges-badgekit/issues?milestone=6&state=open)
 * Goal: **soft launch BadgeKit**
