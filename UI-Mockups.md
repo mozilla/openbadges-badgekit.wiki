@@ -6,7 +6,7 @@ The most up to date UI mockups:
 
 # Logged-in:
 
-![badgekit-ui4](https://f.cloud.github.com/assets/535012/2001791/8b996b24-85cc-11e3-82a8-0849e2ca23b2.png)
+![badgekit-ui](https://f.cloud.github.com/assets/535012/2042159/c644144a-89cd-11e3-8da5-acef96241140.png)
 
 
 # For the dropdown:
