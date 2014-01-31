@@ -6,8 +6,7 @@ The most up to date UI mockups:
 
 # Logged-in:
 
-![badgekit-ui](https://f.cloud.github.com/assets/535012/2042159/c644144a-89cd-11e3-8da5-acef96241140.png)
-
+![templates](https://f.cloud.github.com/assets/535012/2050651/78716d6a-8a79-11e3-87fa-04b265bf0af1.png
 
 # On hover of thumbnail image:
 
