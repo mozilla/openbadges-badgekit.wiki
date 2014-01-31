@@ -3,6 +3,7 @@
 * [Directory](#head3)
 * [Account Settings](#head4)
 * [Build](#head5)
+* [Build Visual](#head8)
 * [Assess](#head6)
 * [Levels / Milestones](#head7)
  
@@ -153,6 +154,59 @@ Provides a non-linear approach to building a badge.
  - Final preview
 
 ![badgestudio-wireframes-v3_publish](https://f.cloud.github.com/assets/53411/1769539/0ab655b4-6775-11e3-8839-695287fa4396.png)
+
+# <a name="head8">Build Visual</a>
+
+Design a badge visuals. 
+
+## Navigate
+
+![badgestudio-viz_navigatepng](https://f.cloud.github.com/assets/53411/2054736/ec713f7a-8ab9-11e3-9181-51a67613e6f7.png)
+
+## Shape & Background
+
+![badgestudio-viz_backgroundpng](https://f.cloud.github.com/assets/53411/2054737/ec764e98-8ab9-11e3-83f0-8aa4d387dbb8.png)
+
+## Text
+
+![badgestudio-viz_textpng](https://f.cloud.github.com/assets/53411/2054731/e9f2b5da-8ab9-11e3-8ed3-0b64334ab3bb.png)
+
+## Banner
+
+![badgestudio-viz_bannerpng](https://f.cloud.github.com/assets/53411/2054732/ebb82274-8ab9-11e3-9773-661d658af912.png)
+
+## Image
+
+![badgestudio-viz_imagepng](https://f.cloud.github.com/assets/53411/2054729/e9ebbb18-8ab9-11e3-8b10-f0a1e596a32f.png)
+
+## Image disabled
+
+![badgestudio-viz_images-disabledpng](https://f.cloud.github.com/assets/53411/2054730/e9ed546e-8ab9-11e3-8181-5fcc3ffc3378.png)
+
+## Icon
+
+![badgestudio-viz_icon-1png](https://f.cloud.github.com/assets/53411/2054733/ebbe5c3e-8ab9-11e3-99ae-6488d0cbdd8f.png)
+
+## Icon select
+
+![badgestudio-viz_icon-2png](https://f.cloud.github.com/assets/53411/2054735/ebcaf1e2-8ab9-11e3-92f6-2029c03c362e.png)
+
+## Icon adjust
+
+![badgestudio-viz_icon-3png](https://f.cloud.github.com/assets/53411/2054728/e9eacc08-8ab9-11e3-88d3-fb25671b4074.png)
+
+## Color
+
+![badgestudio-viz_colorpng](https://f.cloud.github.com/assets/53411/2054734/ebc133fa-8ab9-11e3-89df-bb42ef39b993.png)
+
+
+
+
+
+
+
+
+
 
 # <a name="head6">Assess</a>
 
