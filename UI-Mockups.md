@@ -8,6 +8,9 @@ The most up to date UI mockups:
 
 ![templates](https://f.cloud.github.com/assets/535012/2050651/78716d6a-8a79-11e3-87fa-04b265bf0af1.png)
 
+When a new template is added:
+![addnewbadge](https://f.cloud.github.com/assets/535012/2050834/641104e4-8a7d-11e3-8c34-9924a4eb752d.png)
+
 # On hover of thumbnail image:
 
 Before:
