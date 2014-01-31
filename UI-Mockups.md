@@ -6,7 +6,7 @@ The most up to date UI mockups:
 
 # Logged-in:
 
-![templates](https://f.cloud.github.com/assets/535012/2050651/78716d6a-8a79-11e3-87fa-04b265bf0af1.png
+![templates](https://f.cloud.github.com/assets/535012/2050651/78716d6a-8a79-11e3-87fa-04b265bf0af1.png)
 
 # On hover of thumbnail image:
 
