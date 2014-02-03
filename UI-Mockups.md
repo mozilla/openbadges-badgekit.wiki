@@ -31,4 +31,5 @@ Should replicate the hover of https://developer.mozilla.org/en-US/
 
 # Build:
 
-![build-ui](https://f.cloud.github.com/assets/535012/2067702/5881d8a4-8cff-11e3-881d-13cedbd0e809.png)
+
+![build-ui](https://f.cloud.github.com/assets/535012/2067826/3a886af0-8d01-11e3-824e-6583cff36a44.png)
