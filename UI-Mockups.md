@@ -33,3 +33,10 @@ Should replicate the hover of https://developer.mozilla.org/en-US/
 
 
 ![build-ui](https://f.cloud.github.com/assets/535012/2067826/3a886af0-8d01-11e3-824e-6583cff36a44.png)
+
+
+![build-ui-2](https://f.cloud.github.com/assets/535012/2080774/7213b798-8dda-11e3-8598-2a914303a1ec.png)
+
+On click of "hamburger":
+![screen shot 2014-02-04 at 3 21 46 pm](https://f.cloud.github.com/assets/535012/2080779/822eba60-8dda-11e3-9a23-3c76ed9f2af5.png)
+
