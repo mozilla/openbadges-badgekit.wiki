@@ -51,4 +51,7 @@ Templates:
 
 ![badge-template2](https://f.cloud.github.com/assets/535012/2087210/a02e3b48-8e67-11e3-8896-47ae2f30a941.png)
 
-# Applications Queue
+# Applications
+
+Queue:
+![applications-queue](https://f.cloud.github.com/assets/535012/2089473/6813e04e-8e87-11e3-914f-57c627d4db3f.png)
