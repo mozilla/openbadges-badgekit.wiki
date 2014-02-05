@@ -44,3 +44,9 @@ On click of "hamburger":
 Build | Visual
 
 ![build-ui-visual](https://f.cloud.github.com/assets/535012/2082594/756973de-8df2-11e3-9a40-1462b87fe16f.png)
+
+Templates:
+
+![badge-template1](https://f.cloud.github.com/assets/535012/2087209/9ead9908-8e67-11e3-9ce9-3cc17a179518.png)
+
+![badge-template2](https://f.cloud.github.com/assets/535012/2087210/a02e3b48-8e67-11e3-8896-47ae2f30a941.png)
