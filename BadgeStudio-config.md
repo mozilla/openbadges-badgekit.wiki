@@ -4,74 +4,66 @@ An example:
 
 ```
 {
-    "shapes": [
+  "shapes": [
+    {
+      "image": "shape1.png",
+      "iconLayout": {
+        "center": "50,50",
+        "scale": "0.9"
+      },
+      "borders": [
+        "shape1border1.png",
+        "shape1border2.png"
+      ],
+      "texts" : [
         {
-            "image": "shape1.png",
-            "iconLayout": {
-                "center": "50,50",
-                "scale": "0.9"
-            },
-            "borders": [
-                "shape1border1.png",
-                "shape1border2.png"
-            ],
-            "texts": [
-                {
-                    "font": "myfont.svg",
-                    "lineWidth": "100",
-                    "align": "center",
-                    "alignPoint": "50,50",
-                    "maxSize": "20",
-                    "minSize": "10",
-                    "background": {
-                        "image": "fontback1.png",
-                        "center": "50,50"
-                    }
-                },
-                {
-                    "font": "myfont.svg",
-                    "lineWidth": "200",
-                    "align": "left",
-                    "alignPoint": "0,25",
-                    "maxSize": "24",
-                    "minSize": "10"
-                }
-            ],
-            "backgrounds": [
-                {
-                    "image": "back1.png",
-                    "center": "60,50",
-                    "scale": "1.0"
-                },
-                {
-                    "image": "back2.png"
-                }
-            ]
+          "font": "myfont.svg",
+          "lineWidth": "100",
+          "align": "center",
+          "alignPoint": "50,50",
+          "maxSize": "20",
+          "minSize": "10",
+          "background": {
+            "image": "fontback1.png",
+            "center": "50,50"
+          }
         },
         {
-            "image": "shape2.png",
-            "backgrounds": [
-                {
-                    "name": "back1"
-                },
-                {
-                    "name": "back3"
-                }
-            ]
+          "font": "myfont.svg",
+          "lineWidth": "200",
+          "align": "left",
+          "alignPoint": "0,25",
+          "maxSize": "24",
+          "minSize": "10"
         }
-    ],
-    "colors": [
-        [
-            "#FFFFFF",
-            "#AAAAAA",
-            "#000000"
-        ],
-        [
-            "#000000",
-            "#AAAAAA",
-            "#FFFFFF"
-        ]
-    ]
+      ],
+      "backgrounds": [
+        {
+         "image": "back1.png",
+         "center": "60,50",
+         "scale": "1.0"
+        }, 
+        {
+          "image": "back2.png"
+        }
+      ]
+    },
+    {
+      "image": "shape2.png",
+      "backgrounds": [
+        {
+          "name": "back1"
+        },
+        {
+          "name": "back3"
+        }
+      ]
+    }
+  ],
+  "colors": [
+    ["#FFFFFF", "#AAAAAA", "#000000"],
+    ["#000000", "#AAAAAA", "#FFFFFF"]
+  ]
 }
 ```
 
