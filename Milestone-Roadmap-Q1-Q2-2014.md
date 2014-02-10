@@ -68,3 +68,8 @@
   * UX refined 
   * UI to match the Open Badges look and feel applied 
 
+###[Blue Sky: June 27](https://github.com/mozilla/openbadges-badgekit/issues?milestone=9&state=open) 
+* Goal: Ideate on the next 6 months of BadgeKit
+  * Iterate based on user feedback of both BadgeKit and fast follow federated backpack release
+  * Evaluate any prototypes that could be upleveled. 
+  * Brainstorm ideas for new features. 
