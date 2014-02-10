@@ -11,6 +11,10 @@ An example:
         "center": "50,50",
         "scale": "0.9"
       },
+      "borders": [
+        "shape1border1.png",
+        "shape1border2.png"
+      ],
       "texts" : [
         {
           "name": "text1",
