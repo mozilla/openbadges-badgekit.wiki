@@ -7,13 +7,15 @@ An example:
   "shapes": [
     {
       "image": "shape1.png",
-      "iconLayout": {
-        "center": "50,50",
-        "scale": "0.9"
-      },
-      "borders": [
-        "shape1border1.png",
-        "shape1border2.png"
+      "backgrounds": [
+        {
+         "image": "back1.png",
+         "center": "60,50",
+         "scale": "1.0"
+        }, 
+        {
+          "image": "back2.png"
+        }
       ],
       "texts" : [
         {
@@ -37,15 +39,13 @@ An example:
           "minSize": "10"
         }
       ],
-      "backgrounds": [
-        {
-         "image": "back1.png",
-         "center": "60,50",
-         "scale": "1.0"
-        }, 
-        {
-          "image": "back2.png"
-        }
+      "iconLayout": {
+        "center": "50,50",
+        "scale": "0.9"
+      },
+      "borders": [
+        "shape1border1.png",
+        "shape1border2.png"
       ]
     },
     {
@@ -77,10 +77,11 @@ Top-level fields:
 
 Shapes object fields:
 - **image**: The name of the file containing the shape image data
-- iconLayout: An object that defines how icons and images will be placed on the badge (see format below)
-- borders: An array of file names that contain the available "border" images for this shape.
-- texts: An array of objects defining the available "text" options for this shape. (see format below)
-- backgrounds: An array of objects defining the available "background" options for this badge (see format below)
+- backgrounds: An array of objects defining the available "background" options for this badge.  If excluded, backgrounds cannot be used on this badge. (see format below)
+- iconLayout: An object that defines how icons and images will be placed on the badge.  If excluded, icons and images cannot be placed on the badge shape. (see format below)
+- borders: An array of file names that contain the available "border" images for this shape.  If excluded, borders are not available for this badge shape.
+- texts: An array of objects defining the available "text" options for this shape. If excluded, text cannot be placed on this badge shape. (see format below)
+
 
 iconLayout fields:
 - center: A string of the format "X,Y" that defines the X,Y coordinates of the center of any icons or images that are placed on the badge
