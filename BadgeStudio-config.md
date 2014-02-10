@@ -84,22 +84,30 @@ Shapes object fields:
 
 
 iconLayout fields:
-- center: A string of the format "X,Y" that defines the X,Y coordinates of the center of any icons or images that are placed on the badge
-- scale: A number that indicates the initial scale value of any icons placed on the badge.
+- **center**: A string of the format "X,Y" that defines the X,Y coordinates of the center of any icons or images that are placed on the badge
+- scale: A number that indicates the initial scale value of any icons placed on the badge.  If excluded, defaults to 1.0
 
 texts fields: 
-- font: file name that contains the font used by this option
-- lineWidth: Maximum width, in pixels, of the line of text displayed.  The font size will decrease to keep the text within this maximum width.
-- align: One of "center", "left", or "right".  Describes the justification of the text.
-- alignPoint: A string of the format "X,Y" that defines the point at which text is aligned (the Y coordinates describes the baseline point of the text)
-- maxSize: The maximum font size to use (this will be the default provided the text fits within lineWidth
-- minSize: The minimum font size to use (the font will gradually reduce in size to stay within lineWidth.  Once minSize is reached, no more text can be added)
+- **font**: file name that contains the font used by this option
+- lineWidth: Maximum width, in pixels, of the line of text displayed.  The font size will decrease to keep the text within this maximum width. If excluded, text can be displayed across the entire width of the badge image.
+- align: One of "center", "left", or "right".  Describes the justification of the text.  Defaults to "center".
+- alignPoint: A string of the format "X,Y" that defines the point at which text is aligned (the Y coordinates describes the baseline point of the text)  If excluded, defaults to the center point of the badge.
+- **maxSize**: The maximum font size to use (this will be the default provided the text fits within lineWidth
+- **minSize**: The minimum font size to use.  The font will gradually reduce in size to stay within lineWidth.  Once minSize is reached, no more text can be added.
 - background: An object describing the background to use for this text option.  If this is defined, user-selected backgrounds will be disabled. (see format below)
-- center: a string of the format "X,Y" that defines the X,Y coordinates of the center of the text displayed using this option
-- scale: A number that indicates the 
 
 backgrounds fields (both "background" within the "texts" object and "backgrounds" within the "shapes" object share this format):
-- image: A file name containing the background image.
-- center: A string of the form "X,Y" that defines the location on the badge to place the center of the background image
-- scale: A number that describes how the background image should be scaled.
+- **image**: A file name containing the background image.
+- center: A string of the form "X,Y" that defines the location on the badge to place the center of the background image.  If excluded, defaults to the center point of the badge.
+- scale: A number that describes how the background image should be scaled.  If excluded, defaults to 1.0.
+
+----------
+
+Some consequences of this format:
+
+All image files for badge Shapes, Backgrounds and Borders should be colored only using three pre-defined colors (which colors are used will be configurable, but all files must use the same colors).  These colors will later be changed based on the "Color" option chosen by the user.
+
+Each badge shape that is added must define all of its Background, Borders and Text options.  Adding a new shape option will therefore involve defining quite a bit of stuff.
+
+Certain Text options can disable Background options that would otherwise be available for a given badge shape.  This only happens when a Text option includes its own Background.  (is this correct?)
 
