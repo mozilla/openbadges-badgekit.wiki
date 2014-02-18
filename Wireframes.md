@@ -6,7 +6,7 @@
 * [Build Visual](#head8)
 * [Assess](#head6)
 * [Levels / Milestones](#head7)
- 
+* [Help](#help)
 
 
 # <a name="head1">Overview</a>
@@ -252,3 +252,12 @@ There are two sides to a Level:
 
 ![badgestudio-levels_applicants](https://f.cloud.github.com/assets/53411/1879889/8c22852c-7950-11e3-953b-b2478f47bd60.png)
 
+
+# Help
+
+## Help landing page
+
+![help landing](https://f.cloud.github.com/assets/53411/1942955/023dabcc-7fa2-11e3-89c7-26c25e65df7e.png)
+
+## Help Article
+![help article](https://f.cloud.github.com/assets/53411/1942496/271cae8c-7f9a-11e3-9b71-4fd21d19d342.png)
