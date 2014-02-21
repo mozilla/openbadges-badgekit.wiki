@@ -10,3 +10,5 @@ When a user puts focus on the email entry field, the rest of the form is reveale
 
 
 image::https://f.cloud.github.com/assets/6484937/2234836/3a13c280-9b3f-11e3-8ef8-cb6ef7614f30.jpg[a]
+
+image::https://f.cloud.github.com/assets/6484937/2235124/97e7c2a4-9b43-11e3-8944-7f49f582a057.jpg[a]
