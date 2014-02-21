@@ -1,6 +1,7 @@
 Here are the final mockups for Badgekit.openbadges.org:
 
 * Page one: 
+
 image::https://f.cloud.github.com/assets/6484937/2234837/3a13dbd0-9b3f-11e3-931f-2ff1fafef328.jpg[1]
 
 
