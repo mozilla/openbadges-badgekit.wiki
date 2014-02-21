@@ -1,4 +1,4 @@
 Here are the final mockups for Badgekit.openbadges.org:
 
-![bk-s1](https://f.cloud.github.com/assets/6484937/2234837/3a13dbd0-9b3f-11e3-931f-2ff1fafef328.jpg)
-![bk-s2](https://f.cloud.github.com/assets/6484937/2234836/3a13c280-9b3f-11e3-8ef8-cb6ef7614f30.jpg)
+https://f.cloud.github.com/assets/6484937/2234837/3a13dbd0-9b3f-11e3-931f-2ff1fafef328.jpg
+https://f.cloud.github.com/assets/6484937/2234836/3a13c280-9b3f-11e3-8ef8-cb6ef7614f30.jpg
