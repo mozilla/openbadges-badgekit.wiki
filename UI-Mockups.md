@@ -2,7 +2,7 @@ The most up to date UI mockups:
 
 # Not - logged in: 
 
-![badgekit-landing-ui3](https://f.cloud.github.com/assets/535012/2024425/707632a6-8869-11e3-83b4-63305a12dd09.png)
+![](https://www.dropbox.com/s/l2dxunjh7p6pnw7/bk-s1.jpg)
 
 # Logged-in:
 
