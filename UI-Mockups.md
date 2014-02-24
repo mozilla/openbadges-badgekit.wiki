@@ -2,7 +2,7 @@ The most up to date UI mockups:
 
 # Not - logged in: 
 
-![](https://www.dropbox.com/s/1tf3eyihcc8p688/wiki1.jpg)
+![](https://f.cloud.github.com/assets/6484937/2251590/302d2a2a-9d9e-11e3-847d-f8fecc1d98db.jpg)
 
 # Create a new Draft of Template
 
@@ -21,9 +21,7 @@ On hover:
 
 # For the dropdown:
 
-Should replicate the hover of https://developer.mozilla.org/en-US/
-
-![dropdown](https://f.cloud.github.com/assets/535012/2042076/e963db6e-89cc-11e3-9c98-21a94047ec37.png)
+![](https://f.cloud.github.com/assets/6484937/2251589/302cc5e4-9d9e-11e3-87a7-caa8ca65acc8.png)
 
 # Build:
 
