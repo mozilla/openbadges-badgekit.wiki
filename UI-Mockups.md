@@ -25,8 +25,7 @@ On hover:
 
 # Build:
 
-![Biuld a badge](https://f.cloud.github.com/assets/53411/2222822/f438f47c-9a69-11e3-903b-179f8cf5f7a8.png)
-
+![](https://f.cloud.github.com/assets/6484937/2251588/302c2fa8-9d9e-11e3-8083-b3129109a573.png)
 
 # Build | Visual
 
