@@ -4,6 +4,10 @@ The most up to date UI mockups:
 
 ![](https://f.cloud.github.com/assets/6484937/2251590/302d2a2a-9d9e-11e3-847d-f8fecc1d98db.jpg)
 
+# Logged in: 
+
+![](https://f.cloud.github.com/assets/6484937/2251591/302de62c-9d9e-11e3-8c07-ee7f783fb625.jpg)
+
 # Create a new Draft of Template
 
 ![](https://f.cloud.github.com/assets/53411/2233004/5b6344da-9b24-11e3-9069-2691cdbc73dc.png)
