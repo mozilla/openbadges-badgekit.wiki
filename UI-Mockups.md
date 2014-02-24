@@ -36,6 +36,10 @@ Should replicate the hover of https://developer.mozilla.org/en-US/
 
 # Build | Visual
 
+First view inside Visual offers option to Make or Upload
+
+![make-upload](https://f.cloud.github.com/assets/53411/2233006/5b67a43a-9b24-11e3-8a09-6a545393ccec.png)
+
 ![build-ui-visual](https://f.cloud.github.com/assets/535012/2082594/756973de-8df2-11e3-9a40-1462b87fe16f.png)
 
 Templates:
