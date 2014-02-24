@@ -2,11 +2,7 @@ The most up to date UI mockups:
 
 # Not - logged in: 
 
-![](https://www.dropbox.com/s/l2dxunjh7p6pnw7/bk-s1.jpg)
-
-# Logged-in:
-
-![templates](https://f.cloud.github.com/assets/535012/2050651/78716d6a-8a79-11e3-87fa-04b265bf0af1.png)
+![](https://www.dropbox.com/s/1tf3eyihcc8p688/wiki1.jpg)
 
 # Create a new Draft of Template
 
