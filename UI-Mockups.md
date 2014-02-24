@@ -47,5 +47,24 @@ Templates:
 
 # Applications
 
-Queue:
+## Queue:
 ![applications-queue](https://f.cloud.github.com/assets/535012/2089473/6813e04e-8e87-11e3-914f-57c627d4db3f.png)
+
+## Review:
+
+1. timer only on idle. reset on activity. 
+2. birds-eye view of progress & status
+3. nav thru process
+4. evidence [configured by issuer side application form](https://github.com/mozilla/badgekit-issue/issues/23)
+5. evidence-level optional comment
+6. a mashup potato
+7. link to external rubric
+8. a required criterion (binary?)
+9. criterion-level comment (slider? 50% threshold?)
+10. guided feedback 
+11. collated comments
+12. guided feedback
+13. approve or decline
+14. confirmation
+
+![badgeassess-v3_annotated](https://f.cloud.github.com/assets/53411/2142145/3658d738-9361-11e3-924c-9a431ef34c40.png)
