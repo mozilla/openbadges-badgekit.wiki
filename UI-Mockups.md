@@ -30,7 +30,7 @@ On hover:
 
 # Build:
 
-![](https://f.cloud.github.com/assets/6484937/2251588/302c2fa8-9d9e-11e3-8083-b3129109a573.png)
+![](https://f.cloud.github.com/assets/6484937/2274265/2cdd37c0-9f1a-11e3-82bf-e66fee82cda9.jpg)
 
 # Build | Visual
 
