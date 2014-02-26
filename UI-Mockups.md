@@ -6,12 +6,10 @@ The most up to date UI mockups:
 
 # Logged in: 
 
-![](https://f.cloud.github.com/assets/6484937/2251591/302de62c-9d9e-11e3-8c07-ee7f783fb625.jpg)
-
-# Create a new Draft of Template
-
-![](https://f.cloud.github.com/assets/53411/2233004/5b6344da-9b24-11e3-9069-2691cdbc73dc.png)
-
+![](https://f.cloud.github.com/assets/6484937/2274267/2ce196b2-9f1a-11e3-8a87-52883b468ebc.jpg)
+![](https://f.cloud.github.com/assets/6484937/2274266/2ce160ac-9f1a-11e3-8b62-995595f6fe6e.jpg)
+![](https://f.cloud.github.com/assets/6484937/2274269/2ce9c0d0-9f1a-11e3-90c6-bc0d55db172b.jpg)
+![](https://f.cloud.github.com/assets/6484937/2274268/2ce91568-9f1a-11e3-98f5-944351b2ff50.jpg)
 
 # On hover of thumbnail image:
 
