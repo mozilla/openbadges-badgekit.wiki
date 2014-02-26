@@ -11,6 +11,9 @@ The most up to date UI mockups:
 ![](https://f.cloud.github.com/assets/6484937/2274269/2ce9c0d0-9f1a-11e3-90c6-bc0d55db172b.jpg)
 ![](https://f.cloud.github.com/assets/6484937/2274268/2ce91568-9f1a-11e3-98f5-944351b2ff50.jpg)
 
+# Help Page: 
+![](https://f.cloud.github.com/assets/6484937/2274270/2cf4e9d8-9f1a-11e3-8e00-cb69165188f0.jpg)
+
 # On hover of thumbnail image:
 
 Before:
