@@ -1,0 +1,144 @@
+**_This document is for developers looking to integrate BadgeKit with an existing site or application._**
+
+BadgeKit is a set of tools to help you use the Open Badges framework within your own sites and applications - to find out more about Open Badges see [OpenBadges.org](http://openbadges.org/).
+
+BadgeKit makes badging easier. If you want to create a badge issuing application or to integrate an existing system with Mozilla's Open Badge Infrastructure (OBI), BadgeKit will help you to make that happen. The tools within BadgeKit support all of the processes in a badge issuing application, from designing and defining to reviewing and awarding. 
+
+To use the BadgeKit APIs
+
+1. Sign-up at BadgeKit.org by entering your information. BadgeKit is currently aimed at supporting organizations who want to implement a full badging system within existing sites. In such cases you will receive a response including instructions for accessing your new BadgeKit account via Mozilla Persona. Otherwise your response will detail alternative options and outline our future plans for BadgeKit to accommodate lighter-weight badging systems.
+2. Connect to the BadgeKit APIs to manage badge access for your earners. The application handles badge creation, issuing and assessment - so much of the badging work is already done!
+
+You can use the BadgeKit tools out of the box or can tailor them to fit your own requirements. Whether you want to provide one, some or all of the badging processes, you will find the tools here to build your system quickly and easily.
+
+## What can I do with the BadgeKit APIs?
+
+Since  BadgeKit handles much of the backend processing in a badging application, you can focus your development efforts on the experience you want your badge earners to have. 
+
+* The issuers involved in a badging system can log into BadgeKit and create badges. They can then publish those badges, making them available to earners through your website. 
+* Your website presents a custom listing of the available badges, for example within an existing interface, with earners able to apply for badges and submit supporting evidence via your listing. 
+* Back in BadgeKit, assessors can access badge applications, review evidence and make awarding decisions, sometimes (hopefully for the earner!) resulting in a badge being issued. 
+* Your site recieves those awarding decisions and customizes the badge-issuing experience for your earners.
+* Your site can also implement other badging processes such as pushing earner badges to backpacks, or communicating with the earners via SMS.
+
+## What are the BadgeKit APIs?
+
+BadgeKit includes a few different APIs to let you interact with various parts of the badging process. Badge issuers can use BadgeKit together with the APIs to create badges, to list available badges on their sites, process applications and to issue badges to successful applicants.
+The APIs fall into the following categories:
+
+* badge listing
+* badge issuing
+* assessment and review
+
+BadgeKit itself handles much of the badging process, including badge creation, review and issuing. In your applications, you can integrate with BadgeKit to provide a custom interface for your badge earners. This is made possible using callbacks in which you can respond to badging processes carried out by BadgeKit.
+
+### Listing
+
+You can use the API to list available badges for potential earners. BadgeKit itself handles creating badges, so your application can simply retrieve the badge data and present it within your own environment. 
+
+The API uses straightforward request calls and returns JSON data, which can readily be parsed by many of the technologies currently in use. See the sections below for more details plus examples of how you can query badge data and use it in your own projects.
+
+### Issuing
+
+The badge issuing process can vary:
+
+1. badges can be issued directly
+  * earner gives an email address, issuer gives earner a badge
+2. badges can be issued using claim codes
+  * e.g. instructor gives earner a code on completing a workshop
+  * earner enters the claim code to receive a badge.
+
+BadgeKit therefore supports the following processes:
+
+* issuing badges directly
+* creating claim codes
+* earners entering claim codes to receive a badge
+
+*Claim codes can optionally be multi-use or single use.*
+
+Your applications can detect issuing events from BadgeKit, letting you respond and tailor the issuing experience to your own earners. You can issue badges via a channel of your choice, for example email or SMS.
+
+### Assessment and Review
+
+When a potential earner sees a badge listed that they decide to apply for, they can submit evidence. The assessor then reviews this evidence against the badge criteria (sometimes in the context of a rubric), before deciding whether to issue the badge to the applicant. The BadgeKit hosted site handles submitted evidence from badge applicants and allows reviewers to submit assessment decisions. Your own site or application can detect and respond to assessment decisions being submitted.
+
+## Webhooks 
+
+To use the APIs an application needs to be able to communicate with the BadgeKit processes. The APIs output messages when certain badging events occur, such as an assessment being completed or a badge being issued. Applications can implement callbacks to detect these messages. 
+
+An application can therefore respond to the badging actions facilitated by BadgeKit, integrating them with its own functionality.
+See the section below for an introduction to accessing the BadgeKit API and the API reference documentation for an overview of the endpoints you can use in your applications.
+
+## Authentication 
+
+Your  code can access the BadgeKit APIs anonymously or on behalf of  application users. If you want to carry out an API call on behalf of a  user, you must include a JSON Web Token auth parameter. This must be  signed by an established shared secret between client and host.
+
+## How do I use the BadgeKit APIs?
+
+The BadgeKit APIs are accessed via request methods which return JSON data. Which methods you need to call will depend on the badging processes you want to carry out.
+
+Here is a typical BadgeKit API request to retrieve the list of badges:
+
+**GET** /badges
+
+You can include an optional parameter if you only wish to retrieve active or inactive badges (badges become inactive when they are archived) - default is to return all badges regardless of their archived status.
+
+Here is an example of what the response JSON might look like:
+
+```json
+{
+    "badges": [
+        {
+          "name": "Algebra 101",
+          "slug": "algebra-101",
+          "strapline": "Essentials of algebra",
+          "earnerDescription": "Can solve basic algebra equations",
+          "consumerDescription": "Grasps essential algebra technique and notation",
+          "issuerUrl": "http://example.org/issuer",
+          "rubricUrl": "http://example.org/rubric",
+          "timeValue": 10,
+          "timeUnits": "minutes",
+          "limit": 5,
+          "unique": false,
+          "imageUrl": "http://example.org/algebra-101-badge.png",
+          "archived": false
+    },
+    {
+          "name": "Advanced Freestyle Swimming",
+          "slug": "adv-free-swim",
+          "strapline": "Swims freestyle at expert level",
+          "earnerDescription": "Freestyle swimmer with expert stroke technique",
+          "consumerDescription": "Demonstrates advanced mastery of freestyle stroke",
+          "issuerUrl": "http://example.org/issuer",
+          "rubricUrl": "http://example.org/rubric",
+          "timeValue": 6,
+          "timeUnits": "hours",
+          "limit": 1,
+          "unique": true,
+          "imageUrl": "http://example.org/adv-free-swim-badge.png",
+          "archived": true
+    },
+    {
+          "name": "Spreadsheet Administrator",
+          "slug": "spreadsheet-admin",
+          "strapline": "Edits and manages spreadsheets",
+          "earnerDescription": "Can carry out essential spreadsheet admin tasks",
+          "consumerDescription": "Spreadsheet user with basic formulae and functions",
+          "issuerUrl": "http://example.org/issuer",
+          "rubricUrl": "http://example.org/rubric",
+          "timeValue": 3,
+          "timeUnits": "days",
+          "limit": 50,
+          "unique": false,
+          "imageUrl": "http://example.org/sprd-admin-badge.png",
+          "archived": false
+    }
+    ]
+}
+```
+
+As you can see, a badge consists of an image and a range of data items. For more information about badge metadata, see the [Assertion Documentation](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md).
+
+## More help is on the way!
+
+As BadgeKit progresses the documentation will be continually developed to provide additional guidance on using the API - keep checking back for updates!
