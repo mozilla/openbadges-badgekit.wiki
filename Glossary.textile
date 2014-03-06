@@ -3,7 +3,7 @@
 
 <a name="active"></a>**Active**
 
-* An [published](#publish) badge [available](#available) for earning.
+* A [published](#publish) badge [available](#available) for earning.
 
 <a name="application"></a>**Application**
 
