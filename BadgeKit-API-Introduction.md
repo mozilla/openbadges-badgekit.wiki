@@ -1,10 +1,14 @@
-**_This document is for developers looking to integrate BadgeKit with an existing site or application._**
-
 BadgeKit is a set of tools to help you use the Open Badges framework within your own sites and applications - to find out more about Open Badges see [OpenBadges.org](http://openbadges.org/).
 
-BadgeKit makes badging easier. If you want to create a badge issuing application or to integrate an existing system with Mozilla's Open Badge Infrastructure (OBI), BadgeKit will help you to make that happen. The tools within BadgeKit support all of the processes in a badge issuing application, from designing and defining to reviewing and awarding. 
+BadgeKit is currently available in private beta hosted form for partner organizations. You can integrate the hosted BadgeKit services with your site or can host your own version of BadgeKit by [grabbing the code from GitHub](https://github.com/mozilla/openbadges-badgekit) and installing it on your server.
 
-To use the BadgeKit APIs
+To find out more about signing up for the hosted BadgeKit service - visit [BadgeKit.org](http://badgekit.org). To find out more about using the BadgeKit hosted service - see the [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial). For definitions of any badging terms you are unsure of - check out the [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary).
+
+**_This document is for developers looking to integrate BadgeKit with an existing site or application._**
+
+BadgeKit makes badging easier. If you want to create a badge issuing application or to integrate an existing system with Mozilla's Open Badge Infrastructure (OBI), BadgeKit will help you to make that happen. The tools within BadgeKit support all of the processes in a badge issuing application, from designing and defining to reviewing and awarding. Read through the sections below to find out what you can do with the BadgeKit APIs in conjunction with the hosted service.
+
+To use the BadgeKit APIs via hosted private beta access:
 
 1. Sign-up at BadgeKit.org by entering your information. BadgeKit is currently aimed at supporting organizations who want to implement a full badging system within existing sites. In such cases you will receive a response including instructions for accessing your new BadgeKit account via Mozilla Persona. Otherwise your response will detail alternative options and outline our future plans for BadgeKit to accommodate lighter-weight badging systems.
 2. Connect to the BadgeKit APIs to manage badge access for your earners. The application handles badge creation, issuing and assessment - so much of the badging work is already done!
