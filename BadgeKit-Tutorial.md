@@ -1,6 +1,6 @@
-BadgeKit helps you manage all aspects of the badging process, from creating badges to assessing applications for them and ultimately issuing them. Badge creation is made easy using templates and drafts, so you can work on badges at your own pace and involve colleagues in the process. Assessors can review badge applications and make awarding decisions by referring to badge criteria or rubrics.
+BadgeKit supports various parts of the badging process, from creating badges to assessing applications for them and ultimately issuing them. Badge creation is made easy using templates and drafts, so you can work on badges at your own pace and involve colleagues in the process. Assessors can review badge applications and make awarding decisions by referring to badge criteria or rubrics.
 
-This tutorial is aimed at helping people to use the BadgeKit hosted site - If you're a developer and want to work with the BadgeKit APIs, have a look at the BadgeKit API Introduction.
+This tutorial is aimed at helping people to use the hosted private beta BadgeKit site - If you're a developer and want to work with the BadgeKit APIs, have a look at the [BadgeKit API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction). The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary) provides clear definitions of any badging terms you are unsure of.
 
 ## Login
 
@@ -24,7 +24,7 @@ Navigate to your badge _Templates_.
 
 ![BadgeKit Directory Sort](https://f.cloud.github.com/assets/6666370/2335194/87ac1d76-a481-11e3-99f9-538b85e33d5f.png)
 
-Templates allow you to re-use badge elements, speeding up the badge creation process. A good way to get started using BadgeKit is to browse some of the templates you see listed. Click _View_ to see the details for a template and _Edit_ to reconfigure these details yourself. When you begin creating your own badges, the templates can provide a helpful starting point.
+Templates allow you to remix badges, re-using badge elements and speeding up the badge creation process. A good way to get started using BadgeKit is to browse some of the templates you see listed. Click _View_ to see the details for a template and _Edit_ to reconfigure these details yourself. When you begin creating your own badges, the templates can provide a helpful starting point.
 
 For example, you might create a template based on the type of skill the badge represents, such as soft-skills or achievements. Or you might create a template for a particular subject, such as art or science.
 
@@ -82,7 +82,7 @@ You may find it easiest to start by editing an existing template, as some of the
 
 ![Editing in BadgeKit](https://f.cloud.github.com/assets/6666370/2326386/5cabd11a-a3e2-11e3-89a0-c20853303737.png)
 
-You can give a name to each draft badge or template you work on. BadgeKit will save your edits as you work. Once you are happy with the content of a draft badge, you can Publish straight from the editing area.
+You can give a name to each draft badge or template you work on. BadgeKit will save your edits as you work. Once you are happy with the content of a draft badge, you can _Publish_ straight from the editing area.
 
 A badge includes several ingredients. As you can see, BadgeKit divides the parts of any badge you are working on into a few broad sections: _Description_; _Options_; _Criteria_; _Milestone_; _Visual_. You can access each of these using the tabs you see while editing.
 
@@ -94,7 +94,7 @@ Let's look at each of these in turn, starting with the badge _Description_.
 
 ![Badge Description Editing](https://f.cloud.github.com/assets/6666370/2335226/c72b011a-a481-11e3-98ea-9585b3336864.png)
 
-Description fields are required for your badges to comply with the Open Badges Specification. The Description fields include: the badge issuer; a short tagline-style description; any relevant tags; a description for the badge earner; a description for the badge consumer.
+Description fields provide information about what a badge represents. The Description fields include: the badge issuer; a short tagline-style description; any relevant tags; a description for the badge earner; a description for the badge consumer.
 
 *Notes on description fields*:
 
@@ -117,7 +117,7 @@ Now let's look at the _Criteria_ tab.
 
 The _Criteria_ for a badge define the requirements for earning it. The criteria you enter may be viewed by potential applicants and by reviewers assessing applications for the badge. 
 
-You can specify the type of evidence applicants must submit in order to apply for the badge. You can include notes for assessors to help them when they review applications. You can also include links to align with educational standards related to the badge, as well as links to rubric material related to the badge's assessment. 
+You can specify the type of evidence applicants must submit in order to apply for the badge. You can include notes for assessors to help them when they review applications. You can also include links to align with educational standards related to the badge, as well as links to rubric material relevant to the badge's assessment. 
 
 Use the drop-down list to configure the number of criteria items you want to define for a badge.
 
