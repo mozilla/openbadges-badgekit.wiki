@@ -1,222 +1,224 @@
 ## BADGES 
 *nouns/ adjectives*
 
-**Active**
+<a name="active"></a>**Active**
 
-* An active badge available for earning.
+* An [published](#publish) badge [available](#available) for earning.
 
-**Application**
+<a name="application"></a>**Application**
 
-* Earners submit badge applications together with any relevant supporting evidence. Assessors review badge applications, referring to badge criteria.
+* [Earners](#earner) submit badge applications together with any relevant supporting [evidence](#evidence). [Reviewers](#reviewer) [assess](#assess) badge applications, referring to badge [criteria](#criteria).
 
-**Archived**
+<a name="archived"></a>**Archived**
 
-* A badge not currently active or available to earn.
+* A [badge](#badge) not currently [active](#active) or [available](#available) to earn.
 
-**Assertion**
+<a name="assertion"></a>**Assertion**
 
-* An assertion is a JSON-structured representation of the data for a specific badge that has been awarded. The assertion for a badge includes various data items required by the Open Badges Specification. 
+* An assertion is a JSON-structured representation of the data for a specific [badge](#badge) that has been [awarded](#award). The assertion for a badge includes various data items required by the Open Badges Specification. 
  * Required data items in an assertion include: a unique ID; the recipient; the badge URL; verification data; the issue date. 
  * Assertions can optionally also include: the badge image; an evidence URL; an expiry date.
  * An assertion can be stored in a hosted file or can comprise a signed JSON representation returned from the issuer API.
 
-**Available**
+<a name="available"></a>**Available**
 
-* An available badge is one earners can apply for.
+* An available badge is one [earners](#earner) can [apply](#apply) for.
 
-**Backpack**
+<a name="backpack"></a>**Backpack**
 
-* A tool used to collect, share and display earned badges.
+* A tool used to [collect](#collect), [share](#share) and display earned [badges](#badge).
 
-**Badge**
+<a name="badge"></a>**Badge**
 
-* A digital representation of a skill, learning achievement or experience. Badges can represent competencies and involvements recognized in online or offline life. Each badge is associated with an image and some metadata. The metadata provides information about what the badge represents and the evidence used to support it.
-* Earners can display their badges online and can share badge information through social networks.
+* A digital representation of a skill, learning achievement or experience. Badges can represent competencies and involvements recognized in online or offline life. Each badge is associated with an image and some [metadata](#metadata). The metadata provides information about what the badge represents and the evidence used to support it.
+* [Earners](#earner) can display their badges online and can [share](#share) badge information through social networks.
  * Badge Class: A badge published by the issuer
  * Badge Instance: An issued badge unique to the badge earner.
 
-**Claim code**
+<a name="claim-code"></a>**Claim code**
 
-* A code created by an issuer and given to an earner when the earner earns the badge. The earner can take the code and claim the open badge associated with that code. 
- * Claim codes can be unique to the earner or general so that many different earners can use a code to claim the badge.
+* A code created by an [issuer](#issuer) and given to an [earner](#earner) when they earn the badge. The earner can take the code and [claim](#claim) the open badge associated with that code. 
+ * Claim codes can be [unique](#unique) to the [earner](#earner) or [multi-use](#multi-use) so that many different earners can use a code to claim the badge.
 
-**Consumer**
+<a name="consumer"></a>**Consumer**
 
-* The consumer is someone viewing a badge awarded to an earner
+* The consumer is someone viewing a badge [awarded](#award) to an [earner](#earner)
  * Examples could include colleagues, peers and potential employers.
 
-**Criteria**
+<a name="criteria"></a>**Criteria**
 
-* A definition of the requirements for earning a badge
+* A definition of the requirements for earning a [badge](#badge)
  * A badge may be associated with multiple criteria
  * Criteria can be required or not
- * Criteria must be associated with a description and indication of acceptable evidence.
+ * Criteria must be associated with a description and indication of acceptable [evidence](#evidence).
 
-**Description**
+<a name="description"></a>**Description**
 
-* Badges are accompanied by descriptions as part of the Open Badges specification.
- * Each badge includes a description for earners and for consumers.
+* Badges are accompanied by descriptions when they are listed, shared and displayed.
+ * Each [badge](#badge) can include a short tag-line, a description for [earners](#earner) and one for [consumers](#consumer).
 
-**Directory**
+<a name="directory"></a>**Directory**
 
 * An interactive listing of badges
- * Includes templates, drafts, published and archived.
+ * Includes [templates](#template), [drafts](#draft), [published](#publish) and [archived](#archived).
 
-**Draft**
+<a name="draft"></a>**Draft**
 
-* A saved badge that's not yet active.
+* A saved [badge](#badge) that's not yet [active](#active).
 
-**Earner**
+<a name="earner"></a>**Earner**
 
-* A person who has met the necessary requirements to earn a badge.
+* A person who has met the necessary requirements to earn a [badge](#badge).
 
-**Evidence**
+<a name="evidence"></a>**Evidence**
 
-* Submitted proof that an earner meets the criteria for a badge they are applying for
+* Submitted proof that an [earner](#earner) meets the [criteria](#criteria) for a badge they are [applying](#applying) for
  * Can be links, text, images, and other media.
 
-**Feedback**
+<a name="feedback"></a>**Feedback**
 
-* When an assessor decides whether or not an applicant has met the criteria for a badge, they can forward feedback regarding the decision
- * Depending on whether the earner is under 13 or not, the feedback will be a set of pre-canned messages or come free-form. 
+* When an [assessor](#reviewer) decides whether or not an applicant has met the [criteria](#criteria) for a badge, they can forward feedback regarding the decision
+ * Depending on whether the [earner](#earner) is under 13 or not, the feedback will be a set of pre-canned messages or come free-form. 
 
-**Group**
+<a name="group"></a>**Group**
 
-* A set of related badges.
+* An [optional](#options) set of related [badges](#badge).
 
-**Issuer**
+<a name="issuer"></a>**Issuer**
 
-* Person or organization who offers badges and issues them to earners
- * Sometimes the issuer is also the assessor.
+* Person or organization who offers badges and [issues](#issue) them to [earners](#earner)
+ * Sometimes the issuer is also the [reviewer](#reviewer).
 
-**Limit**
+<a name="limit"></a>**Limit**
 
-* Optional maximum number of times a badge can be awarded.
+* [Optional](#options) maximum number of times a badge can be [awarded](#award).
 
-**Metadata**
+<a name="metadata"></a>**Metadata**
 
-* Information contained within a badge that defines it
- * Includes name, description, and links to other important details like the badge's criteria, evidence and issuer information.
+* Information contained within a [badge](#badge) that defines it
+ * Includes name, [description](#description), and links to other important details like the badge's [criteria](#criteria), [evidence](#evidence) and [issuer](#issuer) information.
 
-**Milestone**
+<a name="milestone"></a>**Milestone**
 
-* When someone earns a specific set of badges, they can be awarded a milestone badge representing this collective achievement.
- * This allows issuer to acknowledge higher-level experiences and skills. Conversely, a milestone badge allows issuer to create smaller, more granular badges that culminate in this badge.
+* When someone earns a specific set of [badges](#badge), they can be [awarded](#award) a milestone badge representing this collective achievement.
+ * This allows [issuer](#issuer) to acknowledge higher-level experiences and skills. Conversely, a milestone badge allows issuer to create smaller, more granular badges that culminate in this badge.
 
-**Multi-use**
+<a name="multi-use"></a>**Multi-use**
 
-* Claim code that can be used to issue a badge to multiple earners.
+* [Claim code](#claim-code) that can [optionally](#options) be used to [issue](#issue) a badge to multiple [earners](#earner).
 
-**Options**
+<a name="options"></a>**Options**
 
-* Each badge has a set of options regarding issue limits, claim codes, time limits and uniqueness.
+* Each badge has a set of options regarding [issue limits](#limit), [claim codes](#claim-code), [time limits](#time) and [uniqueness](#unique).
 
-**Program**
+<a name="program"></a>**Program**
 
-* Badge issuers can choose to organize groups of badges into programs. A program can include multiple badges grouped in a logical way.
+* Badge [issuers](#issuer) can choose to organize [groups](#group) of badges into programs. A program can include multiple badges grouped in a logical way.
 
-**Reviewer (also Assessor, Mentor)**
+<a name="reviewer"></a>**Reviewer (also Assessor, Mentor)**
 
-* Person or software responsible for checking evidence to see if it meets badge criteria 
- * May involve a rubric 
- * Can be Expert / Peer / Self / Algorithmic.
+* Person or software responsible for checking [evidence](#evidence) to see if it meets badge [criteria](#criteria) 
+ * May involve a [rubric](#rubric) 
+ * Can be Expert/ Peer/ Self/ Algorithmic.
 
-**Rubric**
+<a name="rubric"></a>**Rubric**
 
-* A tool used to assess badge criteria in a standardized way
+* A tool used to [assess](#assess) badge [criteria](#criteria) in a standardized way
  * Aids consistency in review
- * Can also be used to check evidence to see if it meets badge criteria (if the badge requires evidence).
+ * Can also be used to check [evidence](#evidence) to see if it meets badge criteria (if the badge requires evidence).
 
-**System**
+<a name="system"></a>**System**
 
 * A collection of different items (badges, criteria, rubrics, etc) connected by a plan/ goal/ idea that often yields a sum greater than its parts
- * Multiple issuers can function within a single system, with each issuer potentially issuing badges under multiple programs.
+ * Multiple [issuers](#issuer) can function within a single system, with each issuer potentially issuing badges under multiple [programs](#program).
  * An example system could be a city running an education project in which various institutions act as issuers.
 
-**Template**
+<a name="template"></a>**Template**
 
-* A generic badge used to initiate a new draft badge 
+* A generic [badge](#badge) used to initiate a new [draft](#draft) badge 
  * A template can be thought of as the blueprint for a new draft badge, you can use any of the elements within it and can edit it however necessary
  * A template, like a draft, can be saved in any state of completion.
 
-**Time**
+<a name="time"></a>**Time**
 
-* A badge can be associated with a time constraint for earning it.
+* A [badge](#badge) can be associated with an [optional](#options) time constraint for earning it.
 
-**Unique**
+<a name="unique"></a>**Unique**
 
-* A claim code can be unique to a single earner.
+* A [claim code](#claim-code) can [optionally](#options) be unique to a single [earner](#earner).
 
 ## BADGING 
 *verbs*
 
-**Apply**
+<a name="apply"></a>**Apply**
 
-* Earner submits evidence to demonstrate that they have earned a badge.
+* [Earner](#earner) submits [evidence](#evidence) to demonstrate that they have earned a [badge](#badge).
 
-**Approve**
+<a name="approve"></a>**Approve**
 
-* Earner is assessed as having met the badge criteria.
+* [Earner](#earner) is [assessed](#assess) as having met the badge [criteria](#criteria).
 
-**Archive**
+<a name="archive"></a>**Archive**
 
-* Make a currently active badge no longer active
- * Archived badges cannot be earned while they are in archived state.
+* Make a currently [active](#active) badge no longer active
+ * [Archived](#archived) badges cannot be earned while they are [inactive](#inactive).
 
-**Assess**
+<a name="assess"></a>**Assess** 
 
-* The process of reviewing evidence (when evidence is required) to decide whether an earner has met the criteria for a badge
- * Assessment can sometimes involve a rubric, defined within the badge metadata.
+* The process of [reviewing](#review) [evidence](#evidence) (when evidence is required) to decide whether an [earner](#earner) has met the [criteria](#criteria) for a badge
+ * Assessment can sometimes involve a [rubric](#rubric), defined within the badge [metadata](#metadata).
 
-**Award**
+<a name="award"></a>**Award**
 
 * Non-technical term for issuing
- * Example: Mr. Foxy will award janedoe a badge for her outstanding work
  * Alternatives include Present, Confer, Grant.
 
-**Claim**
+<a name="claim"></a>**Claim**
 
-* Earner carries out necessary steps to connect an earned badge to their identity.
- * Follows receipt of claim code.
+* [Earner](#earner) carries out necessary steps to connect an earned [badge](#badge) to their identity.
+ * Follows receipt of [claim code](#claim-code).
 
-**Collect**
+<a name="collect"></a>**Collect**
 
-* Earners can collect awarded badges and display them in backpacks.
+* [Earners](#earner) can collect [awarded](#award) badges and display them in [backpacks](#backpack).
 
-**Design**
+<a name="design"></a>**Design**
 
-* When an issuer creates a new badge, they can configure the data associated with it and its visual appearance.
+* When an [issuer](#issuer) creates a new badge, they can configure the data associated with it and its [visual](#visuals) appearance.
 
-**Issue**
+<a name="inactive"></a>**Inactive**
 
-* Technical term for connecting a badge to a person via email, claim, evidence
- * Example: openbadger will issue janedoe a badge via email for her work.
- * Non-technical term = award
+* When a badge is [archived](#archive) it becomes inactive, and can no longer be earned.
 
-**Publish**
+<a name="issue"></a>**Issue**
 
-* Make a draft badge active 
- * Once a badge is active, earners can apply for it
+* Connecting a badge to a person
+ * Non-technical term: [award](#award)
+
+<a name="publish"></a>**Publish**
+
+* Make a [draft](#draft) badge [active](#active) 
+ * Once a badge is active, [earners](#earner) can [apply](#apply) for it
  * Some attributes may not be editable when a badge is in published state.
 
-**Re-apply**
+<a name="re-apply"></a>**Re-apply**
 
-* Earners can re-apply for badges if an initial application is unsuccessful based on the badge criteria.
+* [Earners](#earner) can re-apply for badges if an initial [application](#application) is unsuccessful based on the badge [criteria](#criteria).
 
-**Review**
+<a name="review"></a>**Review**
 
-* Assessor considers whether the evidence in the badge application meets the criteria for the badge
- * sometimes based on a rubric.
+* [Assessor](#reviewer) considers whether the [evidence](#evidence) in the badge [application](#application) meets the [criteria](#criteria) for the badge
+ * sometimes based on a [rubric](#rubric).
 
-**Share**
+<a name="share"></a>**Share**
 
-* Earners can share awarded badges through social media.
-* Issuers can share draft badges for input from colleagues or other parties.
+* [Earners](#earner) can share [awarded](#award) badges through social media.
+* [Issuers](#issuer) can share [draft](#draft) badges for input from colleagues or other parties.
 
-**Verify**
+<a name="verify"></a>**Verify**
 
-* Confirmation that a specific badge was awarded by the issuer to a specific person.
+* Confirmation that a specific badge was [awarded](#award) by the [issuer](#issuer) to a specific person.
 
-**Visuals**
+<a name="visuals"></a>**Visuals**
 
-* Issuers can determine the visuals for a badge by uploading an existing image or designing the badge using a set of standard controls.
+* [Issuers](#issuer) can determine the visuals for a [badge](#badge) by uploading an existing image or [designing](#design) the badge using a set of standard controls.
