@@ -16,33 +16,45 @@ Using the menu items, you can manage badges and applications, access help inform
 
 ## Badges
 
-The Badges menu provides quick links to badge templates and drafts, published badges and archived badges. You can start creating a new draft badge or template straight away.
+The Badges menu provides quick links to badge templates and drafts, published badges and archived badges. You can start creating a new draft badge or template straight away. Notice that in each part of the directory, you can sort your badges in various ways to help find what you are looking for.
+
+As you will see throughout this tutorial, BadgeKit models both badge templates and draft badges. We will explore more about these concepts as we go along. The following diagram provides a handy overview of the badging lifecycle - you may wish to refer to this when you start using BadgeKit.
+
+![Badge Lifecycle](https://f.cloud.github.com/assets/53411/2347701/9988a7fc-a54f-11e3-9d73-d6f0a2d1962e.png)
 
 Navigate to your badge _Templates_. 
 
 ### Templates
 
+<img src="https://f.cloud.github.com/assets/53411/2347702/998b4f8e-a54f-11e3-9da8-4fcda45a6d39.png" alt="Templates" width="200px"/>
+
+Templates are among the key features in BadgeKit - check out [Templates make Open Badges even more open](http://notebook.ideapublic.org/2014/03/badge-templates/) for an exploration of what templates can bring to badging!
+
+Templates allow you to remix badges, re-using badge elements and speeding up the badge creation process. You can also use templates to work on badges collaboratively. A good way to get started using BadgeKit is to browse some of the templates you see listed. Click _View_ to see the details for a template and _Edit_ to reconfigure these details yourself. When you begin creating your own badges, the templates can provide a helpful starting point. Think of a template as a badge stencil or cookie-cutter - you use it to create a badge.
+
+For example, you might create a template based on the type of skill the badge represents, such as soft-skills or achievements. Or you might create a template for a particular subject, such as art or science. With a template you only need to use those fields you plan on re-using, unlike a finished badge in which your data needs to be complete.
+
 ![BadgeKit Directory Sort](https://f.cloud.github.com/assets/6666370/2335194/87ac1d76-a481-11e3-99f9-538b85e33d5f.png)
-
-Templates allow you to remix badges, re-using badge elements and speeding up the badge creation process. A good way to get started using BadgeKit is to browse some of the templates you see listed. Click _View_ to see the details for a template and _Edit_ to reconfigure these details yourself. When you begin creating your own badges, the templates can provide a helpful starting point.
-
-For example, you might create a template based on the type of skill the badge represents, such as soft-skills or achievements. Or you might create a template for a particular subject, such as art or science.
 
 When you approach the task of creating a new badge, you can either base it on an existing template or create a new template by clicking _Start_. You will then be able to use the template ingredients in future badges. View and edit some of the templates you see now.
 
-To create a new draft badge based on an existing template, click _Use_. You can then edit the details and save your new draft.
+To create a new draft badge based on an existing template, click _Use_. You can then edit the details and save your new draft. 
 
 Later we will look at badge editing in more detail.
-
-Notice that you can sort your badges in various ways to help find what you are looking for in each section.
 
 Now let's look at draft badges - use the _Badges_ menu to browse yours now.
 
 ### Drafts
 
+<img src="https://f.cloud.github.com/assets/53411/2347703/998b8756-a54f-11e3-8637-7b212f79b0b7.png" alt="Drafts" width="200px"/>
+
+Creating a new badge can take time and, as with templates, you may want to involve your colleagues in the process. Draft badges allow you to work on badges at a pace that suits you, adding and editing elements as you go along. You can share a draft badge for input from other people and don't need to publish it until you're completely happy with it.
+
 ![BadgeKit Directory Drafts](https://f.cloud.github.com/assets/6666370/2335209/a48acffa-a481-11e3-8ffe-5ea123b39121.png)
 
-Creating a new badge can take time and you may want to involve your colleagues in the process. Draft badges allow you to work on badges at a pace that suits you, adding and editing elements as you go along. You can share a draft badge for input from other people and don't need to publish it until you're completely happy with it.
+The following diagram represents the badge creation process in BadgeKit, from template, to draft and finally published badge:
+
+![The Birth of a Badge](https://f.cloud.github.com/assets/53411/2347706/998d3998-a54f-11e3-92b8-84cab2776e1c.png)
 
 You will see some initial draft badges in the Drafts section in BadgeKit. Here you can _View_ and _Edit_ draft badges, or create a new draft by clicking _Start_.
 
@@ -50,9 +62,13 @@ Now browse to _Published_ badges using the menu.
 
 ### Published
 
+<img src="https://f.cloud.github.com/assets/53411/2347704/998cd3a4-a54f-11e3-8d16-ce0e2573542b.png" alt="Published" width="200px"/>
+
+Once you have a set of published badges, you can use BadgeKit to manage them. Use the links to _Edit_ or _View_ a published badge. 
+
 ![BadgeKit Published Badges](https://f.cloud.github.com/assets/6666370/2335215/b0f6313a-a481-11e3-8d75-5904c70e2061.png)
 
-Once you have a set of published badges, you can use BadgeKit to manage them. Use the links to _Edit_ or _View_ a published badge. As you can see, you can also carry out several _Actions_ on a published badge. 
+As you can see, you can also carry out several _Actions_ on a published badge. 
 
 ![Published Badge Actions](https://f.cloud.github.com/assets/6666370/2335219/bcf940da-a481-11e3-86ce-7ed0a04537fe.png)
 
@@ -64,9 +80,11 @@ Navigate to your _Archived_ badges.
 
 ### Archive
 
-![Archived Badges](https://f.cloud.github.com/assets/6666370/2326727/94584b08-a3e6-11e3-8491-8926eb0ecf83.png)
+<img src="https://f.cloud.github.com/assets/53411/2347705/998ce858-a54f-11e3-8fe6-cb49c110369d.png" alt="Archived" width="200px"/>
 
 As time passes, you may wish to archive badges. When you archive a badge, this stops it being issued to future applicants and also removes it from default display by the API. However, previous earners of the badge can continue to display and share it. 
+
+![Archived Badges](https://f.cloud.github.com/assets/6666370/2326727/94584b08-a3e6-11e3-8491-8926eb0ecf83.png)
 
 When you archive a published badge, you can continue to access the data associated with it using BadgeKit. You can also copy the content of an archived badge into a new draft.
 
