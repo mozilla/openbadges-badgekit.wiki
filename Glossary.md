@@ -136,7 +136,9 @@
 <a name="template"></a>**Template**
 
 * A generic [badge](#badge) used to initiate a new [draft](#draft) badge 
- * A template can be thought of as the blueprint for a new draft badge, you can use any of the elements within it and can edit it however necessary
+ * A template can be thought of as the blueprint, cookie-cutter or stencil for a new draft badge, you can use any of the elements within it and can edit it however necessary.
+ * Templates make it easier to remix badge elements and to work on badges collaboratively.
+ * Templates can include all and only the fields you want to re-use, unlike a finished badge in which the data must be complete.
  * A template, like a draft, can be saved in any state of completion.
 
 <a name="time"></a>**Time**
