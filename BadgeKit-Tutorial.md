@@ -201,5 +201,6 @@ Navigate to the _Help_ section in BadgeKit for additional information. Support i
 
 * Post general questions in our [Community Google Groups](http://bit.ly/OBIGeneral) and post specific technical questions in our [Dev Google Group](http://bit.ly/OBIDev). 
 * Reach members of the Open Badges team directly on IRC in the #badges room. 
+* Join our BadgeKit webinar trainings for a full walk-through of the tools http://openbadges.tumblr.com/post/78863911882/badgekit-training-webinars
 * Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up directly.
 * Follow or tweet the Open Badges team [@OpenBadges](https://twitter.com/OpenBadges).
