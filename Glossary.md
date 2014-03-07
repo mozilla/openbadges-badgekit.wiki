@@ -1,5 +1,18 @@
+Welcome to the BadgeKit glossary! Below you will find definitions of terms related to BadgeKit and to Open Badges in general. If you're using the BadgeKit hosted site or working with the APIs, these definitions should help you to gain a clear sense of the concepts and processes in a badging system.
+
+The glossary is split into: [nouns/ adjectives](#badges) and [verbs](#badging). Definitions link to each other, so you can explore the meanings of related terms in a logical way.
+
 ## BADGES 
 *nouns/ adjectives*
+
+<a name="actions"></a>**Actions**
+
+* In BadgeKit, you can carry out actions on [published](#publish) badges, you can:
+ * [review](#review) [applications](#application) for the badge
+ * [issue](#issue) the badge by email or [claim code](#claim-code)
+ * view claim codes
+ * copy the content of the badge into a new [draft](#draft)
+ * [archive](#archive) the badge.
 
 <a name="active"></a>**Active**
 
@@ -111,9 +124,18 @@
 
 * Each badge has a set of options regarding [issue limits](#limit), [claim codes](#claim-code), [time limits](#time) and [uniqueness](#unique).
 
+<a name="pending"></a>**Pending**
+
+* When an [earner](#earner) applies for a badge, this creates a pending [application](#application) in BadgeKit. [Reviewers](#reviewer) can view and [assess](#assess) pending applications in BadgeKit, submitting assessment decisions.
+
 <a name="program"></a>**Program**
 
 * Badge [issuers](#issuer) can choose to organize [groups](#group) of badges into programs. A program can include multiple badges grouped in a logical way.
+
+<a name="published"></a>**Published**
+
+* An [active](#active) badge available for [earning](#earn).
+ * In BadgeKit you can carry out several [actions](#actions) on a published badge.
 
 <a name="reviewer"></a>**Reviewer (also Assessor, Mentor)**
 
@@ -132,6 +154,11 @@
 * A collection of different items (badges, criteria, rubrics, etc) connected by a plan/ goal/ idea that often yields a sum greater than its parts
  * Multiple [issuers](#issuer) can function within a single system, with each issuer potentially issuing badges under multiple [programs](#program).
  * An example system could be a city running an education project in which various institutions act as issuers.
+
+<a name="tags"></a>**Tags**
+
+* When a badge is created, you can add relevant tags to its [description](#description) data
+ * For the [earner](#earner), badge tags can aid the process of finding badges to [apply](#apply) for.
 
 <a name="template"></a>**Template**
 
@@ -172,7 +199,7 @@
 
 <a name="award"></a>**Award**
 
-* Non-technical term for issuing
+* Non-technical term for [issuing](#issue)
  * Alternatives include Present, Confer, Grant.
 
 <a name="claim"></a>**Claim**
@@ -187,6 +214,10 @@
 <a name="design"></a>**Design**
 
 * When an [issuer](#issuer) creates a new badge, they can configure the data associated with it and its [visual](#visuals) appearance.
+
+<a name="earn"></a>**Earn**
+
+* When an [earner](#earner) meets the [criteria](#criteria) to be awarded with a badge, sometimes by submitting [evidence](#evidence).
 
 <a name="inactive"></a>**Inactive**
 
