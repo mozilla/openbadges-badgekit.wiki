@@ -175,6 +175,26 @@ To view badge applications already awarded, choose _Awarded_.
 
 The awarded badges list allows you to access historical information about badges already awarded to earners. You can sort the awarded badges by badge, earner or date.
 
+## Account Settings
+
+The login/account menu lets you configure your account settings and log out of BadgeKit. If you browse to your _Settings_, you will see that you can set your profile information, notification settings, privacy options and permissions.
+
+In the _Profile_ section, you can configure your personal settings, including name, email, SMS and language options:
+
+![Account Settings](https://f.cloud.github.com/assets/6666370/2359330/55507cbe-a616-11e3-83d5-7b2e8b983700.png)
+
+In the _Notification_ settings, you can set how you would like to receive account information:
+
+![Notification Settings](https://f.cloud.github.com/assets/6666370/2359332/55a938e0-a616-11e3-9b9f-a702dc1713b3.png)
+
+Your _Privacy_ settings let you choose who can contact you as well as who can access your BadgeKit data:
+
+![Privacy Settings](https://f.cloud.github.com/assets/6666370/2359331/55638f52-a616-11e3-84f6-ea963ab5a6e0.png)
+
+The _Permissions_ section is key to enable collaboration in your BadgeKit projects. Use these settings to invite people to take part in shared programs and configure their access details:
+
+![Permissions Settings](https://f.cloud.github.com/assets/6666370/2359333/55a954a6-a616-11e3-87d8-eb0574a0d1f3.png)
+
 ## Help
 
 Navigate to the _Help_ section in BadgeKit for additional information. Support is available through a variety of channels, just choose the option that suits you best!
