@@ -1,4 +1,10 @@
-The most up to date UI mockups:
+The most up to date UI mockups below.
+
+Jump to...
+* [Applications](#applications)
+* [Users & Settings](#usersettings)
+
+
 
 # Not - logged in: 
 
@@ -46,7 +52,8 @@ Templates:
 
 ![badge-template2](https://f.cloud.github.com/assets/535012/2087210/a02e3b48-8e67-11e3-8896-47ae2f30a941.png)
 
-# Applications
+
+# <a name="applications">Applications</a>
 
 ## Queue:
 ![applications-queue](https://f.cloud.github.com/assets/535012/2089473/6813e04e-8e87-11e3-914f-57c627d4db3f.png)
@@ -69,3 +76,36 @@ Templates:
 14. confirmation
 
 ![badgeassess-v3_annotated](https://f.cloud.github.com/assets/53411/2142145/3658d738-9361-11e3-924c-9a431ef34c40.png)
+
+
+
+# <a name="usersettings">User Roles & Issuer Settings</a>
+
+## Admin Overview
+
+![badgekit-set_admin overview](https://f.cloud.github.com/assets/53411/2413515/2f70fc80-aadf-11e3-89a5-1b3a187cd260.png)
+
+## Issuer Profile
+
+![badgekit-set_issuer profile](https://f.cloud.github.com/assets/53411/2413529/3cb6ceec-aadf-11e3-821e-f0aa474cdbef.png)
+
+## Program Profile
+
+![badgekit-set_program profile](https://f.cloud.github.com/assets/53411/2413532/490997ce-aadf-11e3-9aa0-78de6344092f.png)
+
+## Program Users
+
+![badgekit-set_program users](https://f.cloud.github.com/assets/53411/2413539/561ec858-aadf-11e3-981c-fe931fa3ddb7.png)
+
+## Add or Edit User
+
+![badgekit-set_program user single](https://f.cloud.github.com/assets/53411/2413543/6194bcce-aadf-11e3-8af5-8e364dc0b167.png)
+
+## User Profile
+
+![badgekit-set_user profile](https://f.cloud.github.com/assets/53411/2413550/72746922-aadf-11e3-9f00-59ba86e097f1.png)
+
+## Issuer Participants
+
+![badgekit-set_program partiicipants](https://f.cloud.github.com/assets/53411/2413561/823221e2-aadf-11e3-8b8b-7da872fb0a74.png)
+
