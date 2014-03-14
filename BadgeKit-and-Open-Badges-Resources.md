@@ -119,3 +119,4 @@ You can get involved in the Open Badges projects in a number of ways (including 
 * Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up directly.
 
 * Follow or tweet the Open Badges team [@OpenBadges](https://twitter.com/OpenBadges).
+
