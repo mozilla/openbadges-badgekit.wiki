@@ -2,7 +2,7 @@ BadgeKit is a set of tools to help you use the Open Badges framework within your
 
 BadgeKit is currently available in private beta hosted form for partner organizations. You can integrate the hosted BadgeKit services with your site or can host your own version of BadgeKit by [grabbing the code from GitHub](https://github.com/mozilla/openbadges-badgekit) and installing it on your server.
 
-To find out more about signing up for the hosted BadgeKit service - visit [BadgeKit.org](http://badgekit.org). To find out more about using the BadgeKit hosted service - see the [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial). For definitions of any badging terms you are unsure of - check out the [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary).
+To find out more about signing up for the hosted BadgeKit service - visit [BadgeKit.org](http://badgekit.org). To find out more about using the BadgeKit hosted service - see the [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial). For definitions of any badging terms you are unsure of - check out the [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary). For a list of BadgeKit and Open Badges development utilities - see the [Resource Page](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources).
 
 **_This document is for developers looking to integrate BadgeKit with an existing site or application._**
 
