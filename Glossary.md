@@ -1,4 +1,4 @@
-Welcome to the BadgeKit glossary! Below you will find definitions of terms related to BadgeKit and to Open Badges in general. If you're using the BadgeKit hosted site or working with the APIs, these definitions should help you to gain a clear sense of the concepts and processes in a badging system.
+Welcome to the BadgeKit glossary! Below you will find definitions of terms related to BadgeKit and to Open Badges in general. If you're using the BadgeKit hosted site or working with the API, these definitions should help you to gain a clear sense of the concepts and processes in a badging system as well as the role BadgeKit plays in all of this.
 
 The glossary is split into: [nouns/ adjectives](#badges) and [verbs](#badging). Definitions link to each other, so you can explore the meanings of related terms in a logical way.
 
@@ -7,241 +7,284 @@ The glossary is split into: [nouns/ adjectives](#badges) and [verbs](#badging). 
 
 <a name="actions"></a>**Actions**
 
-* In BadgeKit, you can carry out actions on [published](#publish) badges, you can:
- * [review](#review) [applications](#application) for the badge
- * [issue](#issue) the badge by email or [claim code](#claim-code)
- * view claim codes
- * copy the content of the badge into a new [draft](#draft)
- * [archive](#archive) the badge.
+In BadgeKit, you can carry out various actions on [published](#publish) badges, you can:
+* [review](#review) [applications](#application) for the badge
+* [issue](#issue) the badge by email or [claim code](#claim-code)
+* view claim codes
+* copy the content of the badge into a new [draft](#draft)
+* [archive](#archive) the badge.
 
 <a name="active"></a>**Active**
 
-* A [published](#publish) badge [available](#available) for earning.
+Active is the name given to one of the [states](#state) a badge can be in in BadgeKit. An active badge a [published](#publish) badge [available](#available) for earning.
+* Other states a badge can be in include [draft](#draft) and [archived](#archived).
 
 <a name="application"></a>**Application**
 
-* [Earners](#earner) submit badge applications together with any relevant supporting [evidence](#evidence). [Reviewers](#reviewer) [assess](#assess) badge applications, referring to badge [criteria](#criteria).
+[Earners](#earner) submit badge applications together with any relevant supporting [evidence](#evidence). [Reviewers](#reviewer) [assess](#assess) badge applications, referring to badge [criteria](#criteria).
 
 <a name="archived"></a>**Archived**
 
-* A [badge](#badge) not currently [active](#active) or [available](#available) to earn.
+Archived is one of the [states](#state) a badge can be in in BadgeKit. An archived badge is a [badge](#badge) not currently [active](#active) or [available](#available) to earn.
 
 <a name="assertion"></a>**Assertion**
 
-* An assertion is a JSON-structured representation of the data for a specific [badge](#badge) that has been [awarded](#award). The assertion for a badge includes various data items required by the Open Badges Specification. 
- * Required data items in an assertion include: a unique ID; the recipient; the badge URL; verification data; the issue date. 
- * Assertions can optionally also include: the badge image; an evidence URL; an expiry date.
- * An assertion can be stored in a hosted file or can comprise a signed JSON representation returned from the issuer API.
+An assertion is a JSON-structured representation of the data for a specific [badge](#badge) that has been [awarded](#award). The assertion for a badge includes various data items required by the Open Badges Specification. 
+* Required data items in an assertion include: a unique ID; the recipient; the badge URL; verification data; the issue date. 
+* Assertions can optionally also include: the badge image; an evidence URL; an expiry date.
+* An assertion can be stored in a hosted file or can comprise a signed JSON representation returned from the issuer API.
 
 <a name="available"></a>**Available**
 
-* An available badge is one [earners](#earner) can [apply](#apply) for.
+An available badge is one [earners](#earner) can [apply](#apply) for.
+* Badge [issuers](#issuer) can use BadgeKit to create badges they want earners to be able to apply for. In BadgeKit, you can design a badge and define the data within it. When you are ready to make the badge available, you can then [publish](#publish) it from a [draft](#draft) in BadgeKit. In order to provide earners with access to available badges, an issuer can implement a badge listing within their own site using the [BadgeKit](#badgekit) API.
 
 <a name="backpack"></a>**Backpack**
 
-* A tool used to [collect](#collect), [share](#share) and display earned [badges](#badge).
+A tool used to [collect](#collect), [share](#share) and display earned [badges](#badge).
 
 <a name="badge"></a>**Badge**
 
-* A digital representation of a skill, learning achievement or experience. Badges can represent competencies and involvements recognized in online or offline life. Each badge is associated with an image and some [metadata](#metadata). The metadata provides information about what the badge represents and the evidence used to support it.
+A digital representation of a skill, learning achievement or experience. Badges can represent competencies and involvements recognized in online or offline life. Each badge is associated with an image and some [metadata](#metadata). The metadata provides information about what the badge represents and the evidence used to support it.
 * [Earners](#earner) can display their badges online and can [share](#share) badge information through social networks.
- * Badge Class: A badge published by the issuer
- * Badge Instance: An issued badge unique to the badge earner.
+* In BadgeKit, badge [issuers](#issuer) can create badges, then use the BadgeKit API to present them within their own sites - earners can then choose to apply for the badges.
+
+<a name="badgekit"></a>**BadgeKit**
+
+BadgeKit is a set of tools to make it easier for organizations to work with Open Badges. BadgeKit includes two main components:
+* A Web application to handle various parts of the badge [issuing](#issue) process, including:
+ * Creating badges - defining their visual appearance and metadata
+ * Controlling badge [state](#state) - [drafting](#draft), [publishing](#publish) and [archiving](#archive) badges
+ * Providing access to badge [applications](#application) - letting [reviewers](#reviewer) [assess](#assess) applications and make issuing decisions
+ * Administering user accounts for badge creators, reviewers, assessors and other participants.
+* An API issuers can use when providing interaction with badge [earners](#earner)
+ * Issuer sites can use the APIs to provide a front-end interface for badge earners, with BadgeKit providing the back-end processing.
+ * The BadgeKit API lets issuer sites respond to events/ state changes that take place in BadgeKit, so that the issuer can customize the experience their badge earning community has, as well as handling the data for their own badge earners.
+
+BadgeKit can be used in two ways:
+* You can sign up for the private beta hosted service at [BadgeKit.org](http://badgekit.org).
+* You can host BadgeKit on your own server - the code is all on [GitHub](https://github.com/mozilla/openbadges-badgekit).
 
 <a name="claim-code"></a>**Claim code**
 
-* A code created by an [issuer](#issuer) and given to an [earner](#earner) when they earn the badge. The earner can take the code and [claim](#claim) the open badge associated with that code. 
- * Claim codes can be [unique](#unique) to the [earner](#earner) or [multi-use](#multi-use) so that many different earners can use a code to claim the badge.
+A code created by an [issuer](#issuer) and given to an [earner](#earner) when they earn a badge. The earner can take the code and [claim](#claim) the badge associated with that code. 
+* Claim codes can be [unique](#unique) to the [earner](#earner) or [multi-use](#multi-use) so that many different earners can use a code to claim the same badge.
 
 <a name="consumer"></a>**Consumer**
 
-* The consumer is someone viewing a badge [awarded](#award) to an [earner](#earner)
- * Examples could include colleagues, peers and potential employers.
+The consumer is someone viewing a badge [awarded](#award) to an [earner](#earner)
+* Examples could include colleagues, peers and potential employers.
 
 <a name="criteria"></a>**Criteria**
 
-* A definition of the requirements for earning a [badge](#badge)
- * A badge may be associated with multiple criteria
- * Criteria can be required or not
- * Criteria must be associated with a description and indication of acceptable [evidence](#evidence).
+A definition of the requirements for earning a [badge](#badge)
+* A badge may be associated with multiple criteria
+* Criteria can be required or not
+* Criteria must be associated with a description and indication of acceptable [evidence](#evidence).
 
 <a name="description"></a>**Description**
 
-* Badges are accompanied by descriptions when they are listed, shared and displayed.
- * Each [badge](#badge) can include a short tag-line, a description for [earners](#earner) and one for [consumers](#consumer).
+Badges are accompanied by descriptions when they are listed, shared and displayed.
+* Each [badge](#badge) can include a short tag-line, a description for [earners](#earner) and one for [consumers](#consumer).
 
 <a name="directory"></a>**Directory**
 
-* An interactive listing of badges
- * Includes [templates](#template), [drafts](#draft), [published](#publish) and [archived](#archived).
+An interactive listing of badges
+* The BadgeKit application presents a badge directory when users log in.
+* Includes [templates](#template), [drafts](#draft), [published](#publish) and [archived](#archived).
 
 <a name="draft"></a>**Draft**
 
-* A saved [badge](#badge) that's not yet [active](#active).
+Draft is one of the [states](#state) a badge can be in in BadgeKit. A draft badge is a saved [badge](#badge) that's not yet [active](#active).
 
 <a name="earner"></a>**Earner**
 
-* A person who has met the necessary requirements to earn a [badge](#badge).
+A person who has met the necessary requirements to earn a [badge](#badge).
+* Earners apply for badges through issuer sites, their applications can then be reviewed in BadgeKit. 
 
 <a name="evidence"></a>**Evidence**
 
-* Submitted proof that an [earner](#earner) meets the [criteria](#criteria) for a badge they are [applying](#applying) for
- * Can be links, text, images, and other media.
+Submitted proof that an [earner](#earner) meets the [criteria](#criteria) for a badge they are [applying](#applying) for
+* Can be links, text, images, and other media.
 
 <a name="feedback"></a>**Feedback**
 
-* When an [assessor](#reviewer) decides whether or not an applicant has met the [criteria](#criteria) for a badge, they can forward feedback regarding the decision
- * Depending on whether the [earner](#earner) is under 13 or not, the feedback will be a set of pre-canned messages or come free-form. 
+When an [assessor](#reviewer) decides whether or not an applicant has met the [criteria](#criteria) for a badge, they can forward feedback regarding the decision
+* Depending on whether the [earner](#earner) is under 13 or not, the feedback will be a set of pre-canned messages or come free-form. 
 
 <a name="group"></a>**Group**
 
-* An [optional](#options) set of related [badges](#badge).
+An [optional](#options) set of related [badges](#badge)
+* See also [program](#program).
 
 <a name="issuer"></a>**Issuer**
 
-* Person or organization who offers badges and [issues](#issue) them to [earners](#earner)
- * Sometimes the issuer is also the [reviewer](#reviewer).
+Person or organization who creates/ offers badges and [issues](#issue) them to [earners](#earner)
+* An issuer belongs to a single [system](#system).
+* An issuer can have multiple [programs](#program), with each program having multiple badges.
+* An issuer can use BadgeKit to create badges. The issuer will typically have their own website for interacting with badge earners. This website can communicate with BadgeKit through the API. The issuer site can list available badges and let earners [apply](#apply) for them. Those badge [applications](#application) can then be accessed and [reviewed](#review) in BadgeKit. When a badge is [issued](#issue) in BadgeKit, the issuer website can detect this and respond, communicating with the earner.
+* An example issuer could be "Chicago Public Library", within the system "Chicago Summer of Learning" and with multiple programs including "Rahm's Readers".
 
 <a name="limit"></a>**Limit**
 
-* [Optional](#options) maximum number of times a badge can be [awarded](#award).
+[Optional](#options) maximum number of times a badge can be [awarded](#award).
 
 <a name="metadata"></a>**Metadata**
 
-* Information contained within a [badge](#badge) that defines it
- * Includes name, [description](#description), and links to other important details like the badge's [criteria](#criteria), [evidence](#evidence) and [issuer](#issuer) information.
+Information contained within a [badge](#badge) that defines it
+* Includes name, [description](#description), and links to other important details like the badge's [criteria](#criteria), [evidence](#evidence) and [issuer](#issuer) information.
+* You can define the metadata when you create a badge in [BadgeKit](#badgekit).
 
 <a name="milestone"></a>**Milestone**
 
-* When someone earns a specific set of [badges](#badge), they can be [awarded](#award) a milestone badge representing this collective achievement.
- * This allows [issuer](#issuer) to acknowledge higher-level experiences and skills. Conversely, a milestone badge allows issuer to create smaller, more granular badges that culminate in this badge.
+When someone earns a specific set of [badges](#badge), they can be [awarded](#award) a milestone badge representing this collective achievement.
+* This allows [issuer](#issuer) to acknowledge higher-level experiences and skills. Conversely, a milestone badge allows issuer to create smaller, more granular badges that culminate in this badge.
+* BadgeKit will allow issuers to manage milestone badges.
 
 <a name="multi-use"></a>**Multi-use**
 
-* [Claim code](#claim-code) that can [optionally](#options) be used to [issue](#issue) a badge to multiple [earners](#earner).
+[Claim code](#claim-code) that can [optionally](#options) be used to [issue](#issue) a badge to multiple [earners](#earner).
 
 <a name="options"></a>**Options**
 
-* Each badge has a set of options regarding [issue limits](#limit), [claim codes](#claim-code), [time limits](#time) and [uniqueness](#unique).
+Each badge has a set of options regarding [issue limits](#limit), [claim codes](#claim-code), [time limits](#time) and [uniqueness](#unique).
 
 <a name="pending"></a>**Pending**
 
-* When an [earner](#earner) applies for a badge, this creates a pending [application](#application) in BadgeKit. [Reviewers](#reviewer) can view and [assess](#assess) pending applications in BadgeKit, submitting assessment decisions.
+When an [earner](#earner) applies for a badge, this creates a pending [application](#application) in BadgeKit. [Reviewers](#reviewer) can view and [assess](#assess) pending applications in BadgeKit, submitting assessment decisions.
 
 <a name="program"></a>**Program**
 
-* Badge [issuers](#issuer) can choose to organize [groups](#group) of badges into programs. A program can include multiple badges grouped in a logical way.
+Badge [issuers](#issuer) can choose to organize [groups](#group) of badges into programs. A program can include multiple badges grouped in a logical way.
+* A program always belongs to a single [issuer](#issuer).
+* An issuer can have multiple programs. 
+* A program can include multiple [badges](#badge).
+* An example of a program could be "Rahm's Readers" (through the issuer "Chicago Public Library").
 
 <a name="published"></a>**Published**
 
-* An [active](#active) badge available for [earning](#earn).
- * In BadgeKit you can carry out several [actions](#actions) on a published badge.
+Published is one of the [states](#state) a badge can be in in BadgeKit. A published badge is an [active](#active) badge available for [earning](#earn).
+* In BadgeKit you can carry out several [actions](#actions) on a published badge.
 
 <a name="reviewer"></a>**Reviewer (also Assessor, Mentor)**
 
-* Person or software responsible for checking [evidence](#evidence) to see if it meets badge [criteria](#criteria) 
- * May involve a [rubric](#rubric) 
- * Can be Expert/ Peer/ Self/ Algorithmic.
+Person or software responsible for checking [evidence](#evidence) to see if it meets badge [criteria](#criteria) 
+* May involve a [rubric](#rubric) 
+* Can be Expert/ Peer/ Self/ Algorithmic
+* Reviewers can manage badge [applications](#application) in BadgeKit.
 
 <a name="rubric"></a>**Rubric**
 
-* A tool used to [assess](#assess) badge [criteria](#criteria) in a standardized way
- * Aids consistency in review
- * Can also be used to check [evidence](#evidence) to see if it meets badge criteria (if the badge requires evidence).
+A tool used to [assess](#assess) badge [criteria](#criteria) in a standardized way
+* Aids consistency in review
+* Can also be used to check [evidence](#evidence) to see if it meets badge criteria (if the badge requires evidence).
+
+<a name="state"></a>**State**
+
+In BadgeKit, a badge is typically modelled as being in one of these states:
+* [Draft](#draft)
+* [Active](#active)/ [Published](#published)
+* [Archived](#archived)
 
 <a name="system"></a>**System**
 
-* A collection of different items (badges, criteria, rubrics, etc) connected by a plan/ goal/ idea that often yields a sum greater than its parts
- * Multiple [issuers](#issuer) can function within a single system, with each issuer potentially issuing badges under multiple [programs](#program).
- * An example system could be a city running an education project in which various institutions act as issuers.
+A collection of issuers, programs and badges connected by a plan/ goal/ idea
+* A system can have multiple [issuers](#issuer), with each issuer potentially issuing badges under multiple [programs](#program).
+* A server running BadgeKit could cater to one or more systems.
+* An example system could be a city running an education project in which various institutions act as issuers, e.g. "Chicago Summer of Learning" which could include multiple issuers such as "Chicago Public Libary", which could have multiple programs including "Rahm's Readers".
 
 <a name="tags"></a>**Tags**
 
-* When a badge is created, you can add relevant tags to its [description](#description) data
- * For the [earner](#earner), badge tags can aid the process of finding badges to [apply](#apply) for.
+When a badge is created, you can add relevant tags to its [description](#description) data
+* For the [earner](#earner), badge tags can aid the process of finding badges to [apply](#apply) for.
 
 <a name="template"></a>**Template**
 
-* A generic [badge](#badge) used to initiate a new [draft](#draft) badge 
- * A template can be thought of as the blueprint, cookie-cutter or stencil for a new draft badge, you can use any of the elements within it and can edit it however necessary.
- * Templates make it easier to remix badge elements and to work on badges collaboratively.
- * Templates can include all and only the fields you want to re-use, unlike a finished badge in which the data must be complete.
- * A template, like a draft, can be saved in any state of completion.
+A generic [badge](#badge) used to initiate a new [draft](#draft) badge - you can create, edit and use templates in the BadgeKit application:
+* A template can be thought of as the blueprint, cookie-cutter or stencil for a new draft badge, you can use any of the elements within it and can edit it however necessary.
+* Templates make it easier to remix badge elements and to work on badges collaboratively.
+* Templates can include all and only the fields you want to re-use, unlike a finished badge in which the data must be complete.
+* A template, like a draft, can be saved in any state of completion.
+* When you use a template, BadgeKit creates a new draft badge.
 
 <a name="time"></a>**Time**
 
-* A [badge](#badge) can be associated with an [optional](#options) time constraint for earning it.
+A [badge](#badge) can be associated with an [optional](#options) time constraint for earning it.
 
 <a name="unique"></a>**Unique**
 
-* A [claim code](#claim-code) can [optionally](#options) be unique to a single [earner](#earner).
+A [claim code](#claim-code) can [optionally](#options) be unique to a single [earner](#earner).
 
 ## BADGING 
 *verbs*
 
 <a name="apply"></a>**Apply**
 
-* [Earner](#earner) submits [evidence](#evidence) to demonstrate that they have earned a [badge](#badge).
+[Earner](#earner) submits [evidence](#evidence) to demonstrate that they have earned a [badge](#badge).
 
 <a name="approve"></a>**Approve**
 
-* [Earner](#earner) is [assessed](#assess) as having met the badge [criteria](#criteria).
+[Earner](#earner) is [assessed](#assess) as having met the badge [criteria](#criteria).
 
 <a name="archive"></a>**Archive**
 
-* Make a currently [active](#active) badge no longer active
- * [Archived](#archived) badges cannot be earned while they are [inactive](#inactive).
+Make a currently [active](#active) badge no longer active
+* [Archived](#archived) badges cannot be earned while they are [inactive](#inactive).
+* In BadgeKit, you can access data related to archived badges and can copy their content into new badges.
 
 <a name="assess"></a>**Assess** 
 
-* The process of [reviewing](#review) [evidence](#evidence) (when evidence is required) to decide whether an [earner](#earner) has met the [criteria](#criteria) for a badge
- * Assessment can sometimes involve a [rubric](#rubric), defined within the badge [metadata](#metadata).
+[Review](#review) [evidence](#evidence) (when evidence is required) to decide whether an [earner](#earner) has met the [criteria](#criteria) for a badge
+* Assessment can sometimes involve a [rubric](#rubric), defined within the badge [metadata](#metadata)
+* Reviewers can access badge applications to assess in the BadgeKit application.
 
 <a name="award"></a>**Award**
 
-* Non-technical term for [issuing](#issue)
- * Alternatives include Present, Confer, Grant.
+Non-technical term for [issuing](#issue)
+* Alternatives include Present, Confer, Grant.
 
 <a name="claim"></a>**Claim**
 
-* [Earner](#earner) carries out necessary steps to connect an earned [badge](#badge) to their identity.
- * Follows receipt of [claim code](#claim-code).
+[Earner](#earner) carries out necessary steps to connect an earned [badge](#badge) to their identity.
+* Follows receipt of [claim code](#claim-code).
 
 <a name="collect"></a>**Collect**
 
-* [Earners](#earner) can collect [awarded](#award) badges and display them in [backpacks](#backpack).
+[Earners](#earner) can collect [awarded](#award) badges and display them in [backpacks](#backpack).
 
 <a name="design"></a>**Design**
 
-* When an [issuer](#issuer) creates a new badge, they can configure the data associated with it and its [visual](#visuals) appearance.
+When an [issuer](#issuer) creates a new badge, they can configure the data associated with it and its [visual](#visuals) appearance.
+* Issuer personnel can configure badge designs within the BadgeKit application or can upload designs prepared elsewhere.
 
 <a name="earn"></a>**Earn**
 
-* When an [earner](#earner) meets the [criteria](#criteria) to be awarded with a badge, sometimes by submitting [evidence](#evidence).
+An [earner](#earner) meets the [criteria](#criteria) to be awarded with a badge, sometimes by submitting [evidence](#evidence).
 
 <a name="inactive"></a>**Inactive**
 
-* When a badge is [archived](#archive) it becomes inactive, and can no longer be earned.
+When a badge is [archived](#archive) it becomes inactive, and can no longer be earned - see also [state](#state).
 
 <a name="issue"></a>**Issue**
 
-* Connecting a badge to a person
- * Non-technical term: [award](#award)
+Connect a badge to a person - this happens when an [earner](#earner) makes a successful badge [application](#application).
+* Non-technical term: [award](#award)
 
 <a name="publish"></a>**Publish**
 
-* Make a [draft](#draft) badge [active](#active) 
- * Once a badge is active, [earners](#earner) can [apply](#apply) for it
- * Some attributes may not be editable when a badge is in published state.
+Make a [draft](#draft) badge [active](#active) - this can be done in BadgeKit.
+* Once a badge is active, [earners](#earner) can [apply](#apply) for it
+* Some attributes may not be editable when a badge is in published [state](#state).
 
 <a name="re-apply"></a>**Re-apply**
 
-* [Earners](#earner) can re-apply for badges if an initial [application](#application) is unsuccessful based on the badge [criteria](#criteria).
+[Earners](#earner) can re-apply for badges if an initial [application](#application) is unsuccessful based on the badge [criteria](#criteria).
 
 <a name="review"></a>**Review**
 
-* [Assessor](#reviewer) considers whether the [evidence](#evidence) in the badge [application](#application) meets the [criteria](#criteria) for the badge
- * sometimes based on a [rubric](#rubric).
+[Assessor](#reviewer) considers whether the [evidence](#evidence) in the badge [application](#application) meets the [criteria](#criteria) for the badge
+* Sometimes based on a [rubric](#rubric).
+* Reviewers can view badge applications in BadgeKit.
 
 <a name="share"></a>**Share**
 
@@ -250,8 +293,8 @@ The glossary is split into: [nouns/ adjectives](#badges) and [verbs](#badging). 
 
 <a name="verify"></a>**Verify**
 
-* Confirmation that a specific badge was [awarded](#award) by the [issuer](#issuer) to a specific person.
+Confirmation that a specific badge was [awarded](#award) by the [issuer](#issuer) to a specific person.
 
 <a name="visuals"></a>**Visuals**
 
-* [Issuers](#issuer) can determine the visuals for a [badge](#badge) by uploading an existing image or [designing](#design) the badge using a set of standard controls.
+In BadgeKit, [issuers](#issuer) can determine the visuals for a [badge](#badge) by uploading an existing image or [designing](#design) the badge using a set of standard controls.
