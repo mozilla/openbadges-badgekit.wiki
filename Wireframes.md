@@ -1,3 +1,10 @@
+***
+
+Note: latest ux/ui posted to [wiki/UI Mockups](https://github.com/mozilla/openbadges-badgekit/wiki/UI-Mockups)
+
+***
+
+
 * [Overview](#head1)
 * [Landing and Sign On](#head2)
 * [Directory](#head3)
