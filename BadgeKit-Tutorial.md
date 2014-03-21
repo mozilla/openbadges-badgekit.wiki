@@ -70,7 +70,7 @@ Once you have a set of published badges, you can use BadgeKit to manage them. Us
 
 As you can see, you can also carry out several _Actions_ on a published badge. 
 
-![Published Badge Actions](https://f.cloud.github.com/assets/6666370/2335219/bcf940da-a481-11e3-86ce-7ed0a04537fe.png)
+![Published Badge Actions](https://f.cloud.github.com/assets/6666370/2486986/62e7cee0-b12e-11e3-831e-fcdd07c4b3bd.png)
 
 You can share a badge, review any current applications for it, issue it, manage claim codes for it, copy it or archive it.
 
@@ -84,7 +84,7 @@ Navigate to your _Archived_ badges.
 
 As time passes, you may wish to archive badges. When you archive a badge, this stops it being issued to future applicants and also removes it from default display by the API. However, previous earners of the badge can continue to display and share it. 
 
-![Archived Badges](https://f.cloud.github.com/assets/6666370/2326727/94584b08-a3e6-11e3-8491-8926eb0ecf83.png)
+![Archived Badges](https://f.cloud.github.com/assets/6666370/2486988/62ecef74-b12e-11e3-8825-c016fb540ce7.png)
 
 When you archive a published badge, you can continue to access the data associated with it using BadgeKit. You can also copy the content of an archived badge into a new draft.
 
@@ -151,7 +151,7 @@ Last but not least, let's look at designing the _Visual_ aspect of a badge.
 
 ### Visual
 
-![Badge Visual Editing](https://f.cloud.github.com/assets/6666370/2326392/5cc0a644-a3e2-11e3-8529-7b9e33adc9ee.png)
+![Badge Visual Editing](https://f.cloud.github.com/assets/6666370/2486987/62ecbe8c-b12e-11e3-805b-08aca23b8502.png)
 
 BadgeKit includes the tools to design a new badge from scratch by combining various visual elements. You can alternatively upload a design image you prepared outside of BadgeKit, which should be in PNG format, ideally 90 pixels wide. 
 
