@@ -3,7 +3,7 @@ The most up to date UI mockups below.
 Jump to...
 * [Applications](#applications)
 * [Users & Settings](#usersettings)
-
+* [Single Badge Admin/Actions](#badgeactions)
 
 
 # Not - logged in: 
@@ -108,4 +108,39 @@ Templates:
 ## Issuer Participants
 
 ![badgekit-set_program partiicipants](https://f.cloud.github.com/assets/53411/2413561/823221e2-aadf-11e3-8b8b-7da872fb0a74.png)
+
+
+# <a name="badgeactions">Single Badge Admin/Actions</a>
+
+## Actions Shortcuts
+
+In the directory, published badges include a shortcut menu. Admins can jump from here to the Actions tab detailed below. 
+
+![badgekit-actions-shortcut](https://f.cloud.github.com/assets/53411/2485044/4d1d80e2-b114-11e3-9d75-b25e3c6fdd4a.png)
+
+* [published actions] (#actions-for-published)
+* [published view] (#view-of-single-badge)
+* [template actions](#actions-for-templates)
+* [archived actions] (#actions-for-archived)
+* [draft actions ] (#actions-for-draft)
+
+## Actions for Published
+
+![badgekit_actions published](https://f.cloud.github.com/assets/53411/2484977/5f44c6aa-b113-11e3-8778-297050296080.png)
+
+## View of Single Badge
+
+![badgekit_view](https://f.cloud.github.com/assets/53411/2484973/5f37048e-b113-11e3-851a-f37ba1fcdb91.png)
+
+## Actions for Templates
+
+![badgekit_action template](https://f.cloud.github.com/assets/53411/2484972/5f30883e-b113-11e3-8c22-39d58bc3d448.png)
+
+## Actions for Archived
+
+![badgekit_actions archived](https://f.cloud.github.com/assets/53411/2484975/5f402f0a-b113-11e3-9d7f-8ce719ac0707.png)
+
+## Actions for Draft
+
+![badgekit_actions draft](https://f.cloud.github.com/assets/53411/2484976/5f423fa2-b113-11e3-930f-8eb4e252e2b4.png)
 
