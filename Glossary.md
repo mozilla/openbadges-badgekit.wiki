@@ -33,6 +33,7 @@ An assertion is a JSON-structured representation of the data for a specific [bad
 * Required data items in an assertion include: a unique ID; the recipient; the badge URL; verification data; the issue date. 
 * Assertions can optionally also include: the badge image; an evidence URL; an expiry date.
 * An assertion can be stored in a hosted file or can comprise a signed JSON representation returned from the issuer API.
+* See the current [assertion specification](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md) for full details.
 
 <a name="available"></a>**Available**
 
@@ -92,6 +93,10 @@ Badges are accompanied by descriptions when they are listed, shared and displaye
 An interactive listing of badges
 * The BadgeKit application presents a badge directory when users log in.
 * Includes [templates](#template), [drafts](#draft), [published](#publish) and [archived](#archived).
+
+<a name="displayer"></a>**Displayer**
+
+A badge displayer accesses badges that are publicly available and displays them in an online context. The process involves [verification](#verify).
 
 <a name="draft"></a>**Draft**
 
@@ -243,6 +248,10 @@ Make a currently [active](#active) badge no longer active
 Non-technical term for [issuing](#issue)
 * Alternatives include Present, Confer, Grant.
 
+<a name"bake"></a>**Bake**
+
+Badge baking is the process of embedding [assertion](#assertion) data into a badge image.
+
 <a name="claim"></a>**Claim**
 
 [Earner](#earner) carries out necessary steps to connect an earned [badge](#badge) to their identity.
@@ -293,7 +302,7 @@ Make a [draft](#draft) badge [active](#active) - this can be done in BadgeKit.
 
 <a name="verify"></a>**Verify**
 
-Confirmation that a specific badge was [awarded](#award) by the [issuer](#issuer) to a specific person.
+Confirmation that a specific badge was [awarded](#award) by the [issuer](#issuer) to a specific person. Badge [displayers](#displayer) are responsible for verifying issued badges using badge [assertion](#assertion) data.
 
 <a name="visuals"></a>**Visuals**
 
