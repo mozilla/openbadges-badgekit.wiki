@@ -4,13 +4,17 @@ Check out the links below to get started with BadgeKit.
 
 ## BadgeKit for Developers
 
-If you're a developer looking to work with BadgeKit, the [API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction) is a good place to start. The [Resource list](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources) is also well worth a look.
+If you're a developer looking to work with BadgeKit, these pages will help you get started:
+* [API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction)
+* [Resource list](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources)
 
 We will shortly be adding an introduction to building your own instance of BadgeKit, which will be followed by material on using the BadgeKit API - lots more help is on the way!
 
 ## BadgeKit for Users
 
-If you're an issuer looking to use BadgeKit in your organization, you might find the [BadgeKit Help and FAQ](https://badgekit.org/help) and [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial) useful.
+If you're an issuer looking to use BadgeKit in your organization, these pages will help you get acquainted with the tools:
+* [BadgeKit Site Help and FAQ](https://badgekit.org/help)
+* [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial)
 
 ## BadgeKit Concepts
 
