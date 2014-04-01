@@ -4,7 +4,7 @@ Jump to...
 * [Applications](#applications)
 * [Users & Settings](#usersettings)
 * [Single Badge Admin/Actions](#badgeactions)
-
+* [Visual Design](#build--visual)
 
 # Not - logged in: 
 
@@ -40,13 +40,49 @@ On hover:
 
 # Build | Visual
 
-First view inside Visual offers option to Make or Upload
+First view inside Visual tab offers option to Make or Upload
 
-![make-upload](https://f.cloud.github.com/assets/53411/2233006/5b67a43a-9b24-11e3-8a09-6a545393ccec.png)
+## Start
 
-![build-ui-visual](https://f.cloud.github.com/assets/535012/2082594/756973de-8df2-11e3-9a40-1462b87fe16f.png)
+![badgestudio-viz_visual start](https://cloud.githubusercontent.com/assets/53411/2584176/d75c819e-b9da-11e3-9172-a0d063a5ffdd.png)
 
-Templates:
+Select make to launch a tool that fills the browser window.
+
+## Shape
+
+![badgestudio-viz_shape](https://cloud.githubusercontent.com/assets/53411/2584177/d75c9788-b9da-11e3-9357-a861b1df6111.png)
+
+## Background
+
+![badgestudio-viz_background](https://cloud.githubusercontent.com/assets/53411/2584175/d75c1ace-b9da-11e3-8348-8efe7cea3702.png)
+
+## Image
+
+![badgestudio-viz_image](https://cloud.githubusercontent.com/assets/53411/2584173/d7583da0-b9da-11e3-94fd-0c0d82722365.png)
+
+## Text
+
+![badgestudio-viz_text](https://cloud.githubusercontent.com/assets/53411/2584170/d73e81e4-b9da-11e3-97e2-f0d9d3fb3ddf.png)
+
+## Text disabled
+
+![badgestudio-viz_text disabled](https://cloud.githubusercontent.com/assets/53411/2584174/d75aa8ec-b9da-11e3-91ef-6ef4eb2497f5.png)
+
+## Icons
+
+![badgestudio-viz_icons](https://cloud.githubusercontent.com/assets/53411/2584172/d7515d50-b9da-11e3-83b8-11d071913b7b.png)
+
+## Icons 2
+
+![badgestudio-viz_icons 2](https://cloud.githubusercontent.com/assets/53411/2584171/d74d27da-b9da-11e3-881d-73bb1b9b9cec.png)
+
+## Color
+
+![badgestudio-viz_color](https://cloud.githubusercontent.com/assets/53411/2584169/d73831ae-b9da-11e3-9830-044cb0cc8e16.png)
+
+
+
+Templates from early iteration:
 
 ![badge-template1](https://f.cloud.github.com/assets/535012/2087209/9ead9908-8e67-11e3-9ce9-3cc17a179518.png)
 
