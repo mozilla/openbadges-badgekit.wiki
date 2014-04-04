@@ -29,6 +29,8 @@ This will copy the repo into your directory. Do the same for the BadgeKit repo:
 
 You will see that your new directory now contains two folders for the two repos - we will be using some of the files in the repos, and adding to them, as we go.
 
+If you would like to understand more about how the BadgeKit tools were developed, check out the [Twelve Factor App](http://12factor.net/), which will explain some of the decisions the team made during development.
+
 ## Set Up BadgeKit API
 
 Let's get the BadgeKit API set up first. Navigate to the `badgekit-api` directory in your terminal. The utility has a set of dependencies you will need to install - use the following command:
@@ -206,6 +208,8 @@ Initially your BadgeKit instance will naturally be empty, but you should be able
 __Tip: If your BadgeKit instance fails when you attempt to publish a badge or to view published/ archived badges, it is likely that BadgeKit and your BadgeKit API instance are not communicating correctly. Make sure the BadgeKit API is running when you run BadgeKit and ensure your shared secret matches in both configs (`MASTER_SECRET` in the API and `OPENBADGER_SECRET` in BadgeKit).__
 
 You may find it helpful to run a local instance of BadgeKit from one directory, with another in which your `badgekit-api` and `openbadges-badgekit` configs are set up for pushing to a remote server.
+
+If you missed the tech panel on installing BadgeKit, you can see the [video](https://www.youtube.com/watch?v=9Z14wttcSc8). The [etherpad](https://openbadges.etherpad.mozilla.org/TechPanelMarch26) also contains answers to some questions people asked during the panel.
 
 ## Next Steps
 
