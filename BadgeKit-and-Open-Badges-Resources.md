@@ -80,6 +80,9 @@ https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial
 See the API Introduction to see how you can build on top of BadgeKit:
 https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction
 
+If you want to create a self-hosted instance of BadgeKit, see the guide:
+https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide
+
 Read through the glossary if you're struggling with any of the terms or concepts Open Badges and BadgeKit use:
 https://github.com/mozilla/openbadges-badgekit/wiki/Glossary
 
