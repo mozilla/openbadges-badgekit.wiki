@@ -1,0 +1,226 @@
+To use BadgeKit you can either sign up for the private beta hosted version or you can build your own BadgeKit instance using the code repos from GitHub. In this guide we will work through the process of building a BadgeKit instance to host on your own server. You may wish to start by building a local instance to acquaint yourself with the setup, pushing to the Web later.
+
+## Before you start
+
+The BadgeKit tools use `node.js`, so if you have never used it before you might want to read up at least on the basics - don't worry if you're new to `node.js`, you really don't need to know much about it to get BadgeKit up and running. To try it out, you can set up a free account on Heroku and create the "Hello World" app in [this tutorial](https://devcenter.heroku.com/articles/getting-started-with-nodejs), which introduces you to some of the other utilities we will use in this guide, as well as getting them set up on your local environment. _These utilities include `express`, `npm` and `foreman` (included in the Heroku Toolbelt)._
+
+The BadgeKit repos are hosted on GitHub, and the instructions below outline using Git to clone them, so if you have no experience using Git or GitHub, you may also want to read up on it. Again, you won't need advanced knowledge to get BadgeKit set up - working through the [GitHub bootcamp tutorials](https://help.github.com/articles/set-up-git) is a great way to start.
+
+Other than that you should be able to follow this guide as long as you have basic terminal/ command line skills and a little MySQL (which we will be using for data storage).
+
+## Clone the Repos
+
+Let's get started! Create a directory on your computer for your BadgeKit instance. Open a command prompt/ terminal and navigate to the new directory. We will be using the following repos:
+
+* [BadgeKit API](https://github.com/mozilla/badgekit-api)
+* [BadgeKit](https://github.com/mozilla/openbadges-badgekit)
+
+BadgeKit is the Web app which allows issuers to create and manage badges. The BadgeKit API manages badge data and provides access to it - you can use the API to build front-end sites for badge earners.
+
+_Note: You can use the BadgeKit API without BadgeKit, but BadgeKit needs the API in order to function - BadgeKit itself doesn't store the data for active badges, this is all handled by the BadgeKit API._
+
+Clone the BadgeKit API repo into your new directory using:
+
+`git clone https://github.com/mozilla/badgekit-api.git`
+
+This will copy the repo into your directory. Do the same for the BadgeKit repo:
+
+`git clone https://github.com/mozilla/openbadges-badgekit.git`
+
+You will see that your new directory now contains two folders for the two repos - we will be using some of the files in the repos, and adding to them, as we go.
+
+## Set Up BadgeKit API
+
+Let's get the BadgeKit API set up first. Navigate to the `badgekit-api` directory in your terminal. The utility has a set of dependencies you will need to install - use the following command:
+
+`npm install`
+
+You should see the dependencies being installed - if you encounter any errors you will need to address them before you can continue. You can see the dependencies in the `package.json` file in the `badgekit-api` directory.
+
+### BadgeKit API Database
+
+Now we can create the BadgeKit API database. In your `badgekit-api` directory you will see a file named `schema.sql` - this will determine the structure of the database. It isn't necessary, but you can look in the file now to get a sense of the data structures used in the BadgeKit API if you like.
+
+You will need your login details for MySQL - use them in the following command:
+
+`mysql -uroot -ppassword`
+
+This would apply to the root user if you are testing locally - replace "root" with a username you use for MySQL access and replace "password" with your MySQL password for the specified user.
+
+Your system should start MySQL. You can then create the new database using the following:
+
+`CREATE DATABASE badgekitapi;`
+
+Give the database a name of your choice - you will need to use the name later. Now tell MySQL we are working with the new database:
+
+`use badgekitapi`
+
+Remember to replace the name with the one you chose. Exit the database for the moment:
+
+`exit;`
+
+Now we can instantiate the database with the structure in the schema:
+
+`mysql -uroot -ppassword badgekitapi < schema.sql`
+
+If necessary, replace "root" with your username, "password" with your password and "badgekitapi" with your database name. Once the SQL executes, you should be able to check your database content as follows:
+
+`show tables;`
+
+You should see the tables listed in the schema. 
+
+![Database Tables](https://cloud.githubusercontent.com/assets/6666370/2615952/8b8289ee-bc00-11e3-8f69-2d33dda79c27.png)
+
+Before we finish with the database, we need to add something to the _systems_ table. BadgeKit needs at least one system to work with, so insert it now:
+
+`INSERT INTO systems (slug, name) VALUES ('badgekit', 'Your System');`
+
+Replace "Your System" with your main badge issuing system name, which may be the name of your organization. For an overview of how BadgeKit models the issuing bodies in a badging application, see the [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary#system). You can now exit from the database:
+
+`exit;`
+
+### BadgeKit API Configuration
+
+The last thing we need to do to get the BadgeKit API running is set up some environment variables. You can use the `foreman` utility to read these from a file when the app runs (this also works if you are pushing your BadgeKit instance to Heroku). Create a file in your `badgekit-api` directory, naming it ".env" and entering the variables as follows:
+
+```
+DB_HOST=localhost
+DB_NAME=badgekitapi
+DB_PASSWORD=yourpassword
+DB_USER=root
+MASTER_SECRET=yoursecret
+PORT=8080
+```
+
+This would be a typical setup for a local instance - alter the database name if you chose a different one, set your own database username/ password and choose a secret. You will need to use the same secret later when we set up the BadgeKit app - the API and BadgeKit each have their own database, so we use a shared secret for authentication, digitally signing requests between the two parts of the application. You will also need to specify the port number for the API when we set up BadgeKit.
+
+If you use `foreman` to start the API, these environment variables will be used automatically. The configs are documented in the [BadgeKit API](https://github.com/mozilla/badgekit-api) GitHub repo.
+
+### Running BadgeKit API
+
+You should now be ready to run your BadgeKit API as follows:
+
+`foreman start`
+
+You should see an indicator that looks something like this (for running locally):
+
+```
+12:07:01 web.1  | started with pid 3972
+12:07:05 web.1  | badgekit-api listening at http://0.0.0.0:8080
+```
+
+You can now open a Web browser and navigate to the address your BadgeKit API is running at:
+
+![BadgeKit API Running](https://cloud.githubusercontent.com/assets/6666370/2615949/8b80d748-bc00-11e3-8930-c1655bffd373.png)
+
+If you see something like this - good news! BadgeKit API is running.
+
+## Set Up BadgeKit
+
+Now that BadgeKit API is up and running you can get the BadgeKit app set up. Back in your terminal/ command prompt, navigate to the directory for the `openbadges-badgekit` repo, which should be in the same directory as the `badgekit-api` repo if you cloned them in the same place - you may find it easier to open a second terminal window/ tab for BadgeKit, keeping the API in one and the app in another.
+
+### BadgeKit Config
+
+Let's start by setting the config details for when BadgeKit runs - we can do this either by creating a `config.json` file or by setting environment variables (you could alternatively pass them in on the command line when you start the app). You can see more details on the configuration in the [BadgeKit repo](https://github.com/mozilla/openbadges-badgekit). You should choose a config option that suits your needs and environment - the following demonstrates preparing the variables in a file, for example named "env_local", saved in the root `openbadges-badgekit` directory:
+
+```
+export COOKIE_SECRET=agoodsecret
+export PORT=3000
+export OPENBADGER_SYSTEM=badgekit
+export OPENBADGER_URL=http://localhost:8080
+export OPENBADGER_SECRET=yoursecret
+export DATABASE_DRIVER=mysql
+export DATABASE_HOST=localhost
+export DATABASE_USER=root
+export DATABASE_PASSWORD=yourpassword
+export DATABASE_DATABASE=badgekit
+export PERSONA_AUDIENCE=http://localhost:3000
+export ACCESS_LIST=[\"\^you@yourdomain.com\$\"]
+```
+
+This would reflect a local instance of BadgeKit. 
+* Choose a secret for the `COOKIE_SECRET`, which will facilitate authentication between the end user and BadgeKit. This will be used for encrypting data in the user client, so should be kept secure. _In the client there will be a cookie storing encrypted data - the secret will let the server encrypt the data securely._
+* `OPENBADGER` is a legacy term for BadgeKit, so we let the instance know we are using BadgeKit rather than the legacy API in `OPENBADGER_SYSTEM`. Set the `OPENBADGER_URL` to the URL your BadgeKit API is running on. The `OPENBADGER_SECRET` should match the `MASTER_SECRET` you set in your BadgeKit API instance. 
+* Set the database username and password to match yours - we will be creating the database soon, so choose the name you want to use for it and set it as `DATABASE_DATABASE`. 
+* BadgeKit uses Persona to manage user account login, for security you need to set the URL that your BadgeKit app is going to run on as `PERSONA_AUDIENCE`. 
+* In the `ACCESS_LIST` array you can use regular expressions to set email addresses for users who will be able to login as soon as the app runs. You may need to alter the use of escape characters in the email address regular expression array for your system to parse it reliably. _The access list is primarily useful for development and testing - you can set up user accounts using the database._
+
+Once you have your environment variables set in the file, you can source it as follows in your terminal:
+
+`source env_local`
+
+The configs will now be used when you run BadgeKit - you will need to do this whenever you run the app locally.
+
+### BadgeKit Dependencies
+
+Now install the dependencies as we did with the BadgeKit API:
+
+`npm install`
+
+Your dependencies should install - again, if you encounter any errors you will need to address them before continuing.
+
+### BadgeKit Database
+
+The BadgeKit app itself also has a database, so let's create it now - remember that we set the database name when we defined the config/ environment variables. Log into MySQL with your own username and password:
+
+`mysql -uroot -ppassword`
+
+Create the database:
+
+`create database badgekit;`
+
+The name should match what you set in the config. Tell your system to use this new database:
+
+`use badgekit`
+
+Exit from the database for now:
+
+`exit;`
+
+We are going to use a slightly different method to set this database up, using migrations (to let the database update with schema changes):
+
+`bin/db-migrate up`
+
+You can see `db-migrate` in the `openbadges-badgekit` `bin` directory. Your system should now make the necessary changes to get the database set up. You can check by going back into MySQL and running:
+
+`show tables;`
+
+![Database Tables](https://cloud.githubusercontent.com/assets/6666370/2615950/8b8125e0-bc00-11e3-8e46-587c174bd1ae.png)
+
+### Running BadgeKit
+
+You should now be able to start BadgeKit:
+
+`foreman start`
+
+You should again see an indicator of the location the app is at - open BadgeKit in the browser using the URL and port number:
+
+![BadgeKit Running](https://cloud.githubusercontent.com/assets/6666370/2615953/8b82e2ae-bc00-11e3-8b3c-d406e6905dbc.png)
+
+If you see this BadgeKit is running! For testing, log in using an address that matches what you set in your access list variable. On logging in, you should be presented with the BadgeKit directory:
+
+![BadgeKit Directory](https://cloud.githubusercontent.com/assets/6666370/2615951/8b817248-bc00-11e3-8f46-6f75dd05270a.png)
+
+Initially your BadgeKit instance will naturally be empty, but you should be able to create templates and badges, publishing and archiving them. _The Applications functionality is still under development._
+
+__Tip: If your BadgeKit instance fails when you attempt to publish a badge or to view published/ archived badges, it is likely that BadgeKit and your BadgeKit API instance are not communicating correctly. Make sure the BadgeKit API is running when you run BadgeKit and ensure your shared secret matches in both configs (`MASTER_SECRET` in the API and `OPENBADGER_SECRET` in BadgeKit).__
+
+You may find it helpful to run a local instance of BadgeKit from one directory, with another in which your `badgekit-api` and `openbadges-badgekit` configs are set up for pushing to a remote server.
+
+## Next Steps
+
+If all went well you should now have an instance of BadgeKit to play around with! __This documentation is still very much a work in progress.__ We will be adding more information to this guide and following it up soon with detailed instructions on using the API in your own front-end sites for badge earners. If you have any feedback on your experiences with BadgeKit or suggestions on how we can make it easier to use these tools, we'd love to hear them.
+
+In the meantime, you may find the following additional resources useful:
+
+* [BadgeKit API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction)
+* [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial)
+* [BadgeKit Introduction](https://wiki.mozilla.org/Badges/badgekit)
+* [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary)
+
+You will also find FAQs in the [Help](https://badgekit.org/help) section of BadgeKit. For additional support:
+
+* Post general questions in our [Community Google Groups](http://bit.ly/OBIGeneral) and post specific technical questions in our [Dev Google Group](http://bit.ly/OBIDev). 
+* Reach members of the Open Badges team directly on IRC in the #badges room. 
+* Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up directly.
+* Follow or tweet the Open Badges team [@OpenBadges](https://twitter.com/OpenBadges).
