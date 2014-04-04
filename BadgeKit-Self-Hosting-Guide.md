@@ -213,7 +213,15 @@ If you missed the tech panel on installing BadgeKit, you can see the [video](htt
 
 ## Next Steps
 
-If all went well you should now have an instance of BadgeKit to play around with! __This documentation is still very much a work in progress.__ We will be adding more information to this guide and following it up soon with detailed instructions on using the API in your own front-end sites for badge earners. If you have any feedback on your experiences with BadgeKit or suggestions on how we can make it easier to use these tools, we'd love to hear them.
+If all went well you should now have an instance of BadgeKit to play around with! 
+
+___This documentation is still very much a work in progress.___
+
+We will be adding more information to this guide on pushing a BadgeKit instance to your remote server and on keeping your BadgeKit instance updated. We will also follow up soon with detailed instructions on using the API in your own front-end sites for badge earners. 
+
+While the BadgeKit app handles badge creation/ publishing and application processing, you will be able to use the API to present available badges to your community of earners, to let them apply for badges and to communicate with them when badges are awarded.
+
+If you have any feedback on your experiences with BadgeKit or suggestions on how we can make it easier to use these tools, we'd love to hear them.
 
 In the meantime, you may find the following additional resources useful:
 
