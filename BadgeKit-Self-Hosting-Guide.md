@@ -150,6 +150,8 @@ If you use `foreman` to start the API, these environment variables will be used 
 
 > `heroku config:push`
 
+> See the [Heroku Configuration](https://devcenter.heroku.com/articles/config-vars) guide for more details.
+
 ---
 
 ### Running BadgeKit API
@@ -233,7 +235,7 @@ The configs will now be used when you run BadgeKit - you will need to do this wh
 
 > `heroku config:push`
 
-> To push the content of a local `.env` file.
+> To push the content of a local environment file.
 
 ---
 
