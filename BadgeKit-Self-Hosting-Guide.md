@@ -146,6 +146,10 @@ If you use `foreman` to start the API, these environment variables will be used 
 
 > `heroku config:set DB_HOST=host.cleardb.net`
 
+> Another option is to use the following to push from a local `.env` file:
+
+> `heroku config:push`
+
 ---
 
 ### Running BadgeKit API
@@ -221,11 +225,15 @@ Once you have your environment variables set in the file, you can source it as f
 The configs will now be used when you run BadgeKit - you will need to do this whenever you run the app locally.
 
 ---
-> Again, you will need to decide how best to set your config for a remote app - you can use the same technique outlined above for Heroku:
+> Again, you will need to decide how best to set your config for a remote app - you can use the same techniques outlined above for Heroku:
 
 > `heroku config:set COOKIE_SECRET=agoodsecret`
 
-> For each variable.
+> For each variable, or:
+
+> `heroku config:push`
+
+> To push the content of a local `.env` file.
 
 ---
 
