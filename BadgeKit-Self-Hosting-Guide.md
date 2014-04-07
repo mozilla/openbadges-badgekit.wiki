@@ -1,8 +1,10 @@
-To use BadgeKit you can either sign up for the private beta hosted version or you can build your own BadgeKit instance using the code repos from GitHub. In this guide we will work through the process of building a BadgeKit instance to host on your own server. You may wish to start by building a local instance to acquaint yourself with the setup, pushing to the Web later.
+To use BadgeKit you can either sign up for the private beta hosted version or you can build your own BadgeKit instance using the code repos from GitHub. In this guide we will work through the process of building a BadgeKit instance to host on your own server. You may wish to start by building a local instance to acquaint yourself with the setup, pushing to the Web later. 
 
 ## Before you start
 
 The BadgeKit tools use `node.js`, so if you have never used it before you might want to read up at least on the basics - don't worry if you're new to `node.js`, you really don't need to know much about it to get BadgeKit up and running. To try it out, you can set up a free account on Heroku and create the "Hello World" app in [this tutorial](https://devcenter.heroku.com/articles/getting-started-with-nodejs), which introduces you to some of the other utilities we will use in this guide, as well as getting them set up on your local environment. _These utilities include `express`, `npm` and `foreman` (included in the Heroku Toolbelt)._
+
+The bulk of the instructions below are on building a local instance, with notes throughout on additional steps to take if you are pushing to Heroku.
 
 The BadgeKit repos are hosted on GitHub, and the instructions below outline using Git to clone them, so if you have no experience using Git or GitHub, you may also want to read up on it. Again, you won't need advanced knowledge to get BadgeKit set up - working through the [GitHub bootcamp tutorials](https://help.github.com/articles/set-up-git) is a great way to start.
 
@@ -29,6 +31,22 @@ This will copy the repo into your directory. Do the same for the BadgeKit repo:
 
 You will see that your new directory now contains two folders for the two repos - we will be using some of the files in the repos, and adding to them, as we go.
 
+---
+> If you're using Heroku, you can use the following technique:
+> * Log into Heroku in your terminal.
+> * Clone the repos.
+> * Navigate to each repo directory in turn and enter `heroku create`.
+> * You should see something like this:
+```
+> Creating app-name-1111... done, stack is...
+> http://app-name-1111.herokuapp.com/ | git@heroku.com:app-name-1111.git
+> Git remote heroku added
+```
+
+> Heroku will then manage pushing from your repo directories straight to the corresponding remote apps.
+
+---
+
 If you would like to understand more about how the BadgeKit tools were developed, check out the [Twelve Factor App](http://12factor.net/), which will explain some of the decisions the team made during development.
 
 ## Set Up BadgeKit API
@@ -45,11 +63,11 @@ Now we can create the BadgeKit API database. In your `badgekit-api` directory yo
 
 You will need your login details for MySQL - use them in the following command:
 
-`mysql -uroot -ppassword`
+`mysql --user=root --password=pwd`
 
-This would apply to the root user if you are testing locally - replace "root" with a username you use for MySQL access and replace "password" with your MySQL password for the specified user.
+This would apply to the root user if you are testing locally - replace "root" with a username you use for MySQL access and replace "pwd" with your MySQL password for the specified user.
 
-Your system should start MySQL. You can then create the new database using the following:
+Your system should start MySQL. You can then create the new database (or use an existing database) using the following:
 
 `CREATE DATABASE badgekitapi;`
 
@@ -57,15 +75,40 @@ Give the database a name of your choice - you will need to use the name later. N
 
 `use badgekitapi`
 
-Remember to replace the name with the one you chose. Exit the database for the moment:
+Remember to replace the name with the one you chose. 
+
+---
+> If you use ClearDB on Heroku, you can get the databases for BadgeKit and BadgeKit API setup using virtually the same commands as a local setup. Add ClearDB to each app by running the following from its directory (you can do the same for `openbadges-badgekit` when you're setting it up later):
+
+> `heroku addons:add cleardb`
+
+> When the database has been added, if you then run:
+
+> `heroku config`
+
+> You should see the database details in this format:
+
+> `CLEARDB_DATABASE_URL: mysql://username:password@host.cleardb.net/heroku_db?reconnect=true`
+
+> You can retrieve the database host, name, username and password from this, or can access them via your Heroku dashboard (by navigating to the app, then selecting the ClearDB addon and choosing the _Endpoint Information_ tab). You can then connect to your remote database using the following syntax, altered to include your database details from the `CLEARDB_DATABASE_URL`:
+
+> `mysql --host=host.cleardb.net --user=username --password=pwd`
+
+> Then you can select the database using the following, with your database name:
+
+> `use heroku_db`
+
+---
+
+Exit the database for the moment:
 
 `exit;`
 
 Now we can instantiate the database with the structure in the schema:
 
-`mysql -uroot -ppassword badgekitapi < schema.sql`
+`mysql --user=root --password=pwd badgekitapi < schema.sql`
 
-If necessary, replace "root" with your username, "password" with your password and "badgekitapi" with your database name. Once the SQL executes, you should be able to check your database content as follows:
+If necessary, include the host name (for a remote app), replace "root" with your username, "pwd" with your password and "badgekitapi" with your database name. Once the SQL executes, you should be able to check your database content as follows:
 
 `show tables;`
 
@@ -98,6 +141,13 @@ This would be a typical setup for a local instance - alter the database name if 
 
 If you use `foreman` to start the API, these environment variables will be used automatically. The configs are documented in the [BadgeKit API](https://github.com/mozilla/badgekit-api) GitHub repo.
 
+---
+> You will need to choose a strategy for passing your config details into a remote app. For example, on Heroku you can pass each variable in via the terminal as follows:
+
+> `heroku config:set DB_HOST=host.cleardb.net`
+
+---
+
 ### Running BadgeKit API
 
 You should now be ready to run your BadgeKit API as follows:
@@ -116,6 +166,21 @@ You can now open a Web browser and navigate to the address your BadgeKit API is 
 ![BadgeKit API Running](https://cloud.githubusercontent.com/assets/6666370/2615949/8b80d748-bc00-11e3-8930-c1655bffd373.png)
 
 If you see something like this - good news! BadgeKit API is running.
+
+---
+> For Heroku, you can use Git to push your code to the remote server as follows:
+
+> `git add .`
+
+> `git commit -m "message"`
+
+> `git push heroku master`
+
+> Then you can open the app using:
+
+> `heroku open`
+
+---
 
 ## Set Up BadgeKit
 
@@ -153,6 +218,15 @@ Once you have your environment variables set in the file, you can source it as f
 
 The configs will now be used when you run BadgeKit - you will need to do this whenever you run the app locally.
 
+---
+> Again, you will need to decide how best to set your config for a remote app - you can use the same technique outlined above for Heroku:
+
+> `heroku config:set COOKIE_SECRET=agoodsecret`
+
+> For each variable.
+
+---
+
 ### BadgeKit Dependencies
 
 Now install the dependencies as we did with the BadgeKit API:
@@ -165,7 +239,7 @@ Your dependencies should install - again, if you encounter any errors you will n
 
 The BadgeKit app itself also has a database, so let's create it now - remember that we set the database name when we defined the config/ environment variables. Log into MySQL with your own username and password:
 
-`mysql -uroot -ppassword`
+`mysql --user=root --password=pwd`
 
 Create the database:
 
@@ -189,6 +263,11 @@ You can see `db-migrate` in the `openbadges-badgekit` `bin` directory. Your syst
 
 ![Database Tables](https://cloud.githubusercontent.com/assets/6666370/2615950/8b8125e0-bc00-11e3-8e46-587c174bd1ae.png)
 
+---
+> You can use the same technique for pushing to Heroku as outlined in the BadgeKit API section, adding ClearDB in your `openbadges-badgekit` directory, retrieving the database URL and using the host, database name, username and password to connect to MySQL before migrating the data.
+
+---
+
 ### Running BadgeKit
 
 You should now be able to start BadgeKit:
@@ -199,7 +278,16 @@ You should again see an indicator of the location the app is at - open BadgeKit 
 
 ![BadgeKit Running](https://cloud.githubusercontent.com/assets/6666370/2615953/8b82e2ae-bc00-11e3-8b3c-d406e6905dbc.png)
 
-If you see this BadgeKit is running! For testing, log in using an address that matches what you set in your access list variable. On logging in, you should be presented with the BadgeKit directory:
+If you see this BadgeKit is running! For testing, log in using an address that matches what you set in your access list variable. 
+
+---
+> You can again open the BadgeKit app on Heroku using the following:
+
+> `heroku open`
+
+---
+
+On logging in, you should be presented with the BadgeKit directory:
 
 ![BadgeKit Directory](https://cloud.githubusercontent.com/assets/6666370/2615951/8b817248-bc00-11e3-8f46-6f75dd05270a.png)
 
@@ -209,7 +297,10 @@ __Tip: If your BadgeKit instance fails when you attempt to publish a badge or to
 
 You may find it helpful to run a local instance of BadgeKit from one directory, with another in which your `badgekit-api` and `openbadges-badgekit` configs are set up for pushing to a remote server.
 
-If you missed the tech panel on installing BadgeKit, you can see the [video](https://www.youtube.com/watch?v=9Z14wttcSc8). The [etherpad](https://openbadges.etherpad.mozilla.org/TechPanelMarch26) also contains answers to some questions people asked during the panel.
+If you missed the tech panel on installing BadgeKit, you can see the video:
+[![Tech Panel Video](http://img.youtube.com/vi/9Z14wttcSc8/0.jpg)](http://www.youtube.com/watch?v=9Z14wttcSc8)
+
+The [etherpad](https://openbadges.etherpad.mozilla.org/TechPanelMarch26) also contains answers to some questions people asked during the panel.
 
 ## Next Steps
 
@@ -217,7 +308,7 @@ If all went well you should now have an instance of BadgeKit to play around with
 
 ___This documentation is still very much a work in progress.___
 
-We will be adding more information to this guide on pushing a BadgeKit instance to your remote server and on keeping your BadgeKit instance updated. We will also follow up soon with detailed instructions on using the API in your own front-end sites for badge earners. 
+We will be adding more information to this guide soon on keeping your BadgeKit instance updated and using the API in your own front-end sites for badge earners. 
 
 While the BadgeKit app handles badge creation/ publishing and application processing, you will be able to use the API to present available badges to your community of earners, to let them apply for badges and to communicate with them when badges are awarded.
 
