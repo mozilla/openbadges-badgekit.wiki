@@ -5,6 +5,7 @@ Jump to...
 * [Users & Settings](#usersettings)
 * [Single Badge Admin/Actions](#badgeactions)
 * [Visual Design](#build--visual)
+* [Badge Types](#badge-types)
 
 # Not - logged in: 
 
@@ -179,4 +180,15 @@ In the directory, published badges include a shortcut menu. Admins can jump from
 ## Actions for Draft
 
 ![badgekit_actions draft](https://f.cloud.github.com/assets/53411/2484976/5f423fa2-b113-11e3-930f-8eb4e252e2b4.png)
+
+
+# Badge Types
+
+## Set a Badge's Type
+
+![badgekit-badge-type](https://cloud.githubusercontent.com/assets/53411/2595286/dbae452a-ba98-11e3-9328-404ca1a1ae2a.png)
+
+## Config Types for a System
+
+![badgekit-type-settings](https://cloud.githubusercontent.com/assets/53411/2595285/dbae358a-ba98-11e3-8a67-51681259ed5d.png)
 
