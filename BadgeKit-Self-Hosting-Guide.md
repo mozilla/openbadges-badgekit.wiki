@@ -314,13 +314,43 @@ If you missed the tech panel on installing BadgeKit, you can see the video:
 
 The [etherpad](https://openbadges.etherpad.mozilla.org/TechPanelMarch26) also contains answers to some questions people asked during the panel.
 
+## Keeping your BadgeKit Instance Updated
+
+Cloning the BadgeKit tools from GitHub gives you a straightforward way to keep your instance updated. To update a local clone of either the BadgeKit API or the app, open a terminal and navigate to the directory storing the local copy (where you cloned to originally, so `badgekit-api` or `openbadges-badgekit`). You can see if any new changes are available using:
+
+```
+git remote show origin
+```
+
+Your terminal should show you the master branch (as well as other existing branches) with an overview of whether your local copy is up to date. If there are new changes, you can pull them using:
+
+```
+git pull origin master
+```
+
+Git will attempt to merge the changes with your local copy - you should see a rundown of the files changed as Git pulls them. You can alternatively use `fetch` to retrieve the latest code from GitHub without automatically merging with your local instance - you can then merge manually when you're ready. 
+
+_When you pull recent changes, it's worth checking for any corresponding changes to the docs, for example new information in the readme file, in case you need to take steps to keep your version of BadgeKit functional. You can also use the GitHub repo (including the wiki) to see any changes to our guidance on using BadgeKit, in case it relates to differences or additions you are pulling into your instance. If you watch the BadgeKit repos on GitHub, you will receive notification of the changes we make as they happen._
+
+Once you are happy that you are up to date with the latest version of BadgeKit, you can commit the changes and push to your remote server as follows (example for Heroku):
+
+```
+git add .
+git commit -m "update"
+git push heroku master
+```
+
+You can replace `heroku` with the name of your remote if necessary - use `git remote` to see the names of any remotes you have been working with; typically this will include the branch you cloned from (most likely `origin`) and the one your own online BadgeKit instance is hosted at (`heroku` in the above example).
+
+__BadgeKit is still under continual development, so it's worth updating your instance pretty regularly at this stage.__
+
 ## Next Steps
 
 If all went well you should now have an instance of BadgeKit to play around with! 
 
-___This documentation is still very much a work in progress.___
+___This documentation is a work in progress.___
 
-We will be adding more information to this guide soon on keeping your BadgeKit instance updated and using the API in your own front-end sites for badge earners. 
+We will be adding more information to the GitHub repos soon on using the API in your own front-end sites for badge earners. 
 
 While the BadgeKit app handles badge creation/ publishing and application processing, you will be able to use the API to present available badges to your community of earners, to let them apply for badges and to communicate with them when badges are awarded.
 
