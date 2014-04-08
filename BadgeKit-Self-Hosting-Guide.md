@@ -328,7 +328,7 @@ Your terminal should show you the master branch (as well as other existing branc
 git pull origin master
 ```
 
-Git will attempt to merge the changes with your local copy - you should see a rundown of the files changed as Git pulls them. You can alternatively use `fetch` to retrieve the latest code from GitHub without automatically merging with your local instance - you can then merge manually when you're ready. 
+Git will attempt to merge the changes with your local copy - you should see a rundown of the files changed as Git pulls them. If you experience conflicts merging with your local instance (for example if you have made changes to your local copy, which conflict with the updated version), you can call `git merge --abort` to return to your local version as it was before you attempted to pull. As an alternative to `pull`, you can use `fetch` to retrieve the latest code from GitHub without automatically merging with your local instance - you can then merge manually when you're ready. 
 
 _When you pull recent changes, it's worth checking for any corresponding changes to the docs, for example new information in the readme file, in case you need to take steps to keep your version of BadgeKit functional. You can also use the GitHub repo (including the wiki) to see any changes to our guidance on using BadgeKit, in case it relates to differences or additions you are pulling into your instance. If you watch the BadgeKit repos on GitHub, you will receive notification of the changes we make as they happen._
 
