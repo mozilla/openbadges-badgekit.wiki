@@ -224,7 +224,27 @@ Once you have your environment variables set in the file, you can source it as f
 
 `source env_local`
 
-The configs will now be used when you run BadgeKit - you will need to do this whenever you run the app locally.
+The configs will now be used when you run BadgeKit - you will need to do this whenever you run the app locally. To set your app configuration with a `config.json` file instead of environment variables, you can use the following structure:
+
+```
+{
+	"COOKIE_SECRET": "agoodsecret",
+	"PORT": "3000",
+	"OPENBADGER_SYSTEM": "badgekit",
+	"OPENBADGER_URL": "http://localhost:8080",
+	"OPENBADGER_SECRET": "yoursecret",
+	"DATABASE_DRIVER": "mysql",
+	"DATABASE_HOST": "localhost",
+	"DATABASE_USER": "root",
+	"DATABASE_PASSWORD": "yourpassword",
+	"DATABASE_DATABASE": "badgekit",
+	"PERSONA_AUDIENCE": "http://localhost:3000",
+	"API_SECRET": "jj54a590432qjj",
+	"ACCESS_LIST": ["^you@yourdomain.com$"]
+}
+```
+
+Alter the values to suit your own setup and save the file in the root of your `openbadges-badgekit` directory - the app will automatically attempt to read from it when it runs.
 
 ---
 > Again, you will need to decide how best to set your config for a remote app - you can use the same techniques outlined above for Heroku:
@@ -332,7 +352,9 @@ Git will attempt to merge the changes with your local copy - you should see a ru
 
 _When you pull recent changes, it's worth checking for any corresponding changes to the docs, for example new information in the readme file, in case you need to take steps to keep your version of BadgeKit functional. You can also use the GitHub repo (including the wiki) to see any changes to our guidance on using BadgeKit, in case it relates to differences or additions you are pulling into your instance. If you watch the BadgeKit repos on GitHub, you will receive notification of the changes we make as they happen._
 
-Once you are happy that you are up to date with the latest version of BadgeKit, you can commit the changes and push to your remote server as follows (example for Heroku):
+Once you have your local copy of BadgeKit updated with the latest code from GitHub, you can run `npm install` to install any outstanding dependencies.
+
+When you are happy that you are up to date with the latest version of BadgeKit and have checked that your app remains functional by running a local instance with the new code, you can commit the changes and push to your remote server as follows (example for Heroku):
 
 ```
 git add .
