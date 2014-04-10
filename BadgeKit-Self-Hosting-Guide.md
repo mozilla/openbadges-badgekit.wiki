@@ -370,7 +370,7 @@ __BadgeKit is still under continual development, so it's worth updating your ins
 
 If all went well you should now have an instance of BadgeKit to play around with! 
 
-___This documentation is a work in progress.___
+If you're having trouble getting BadgeKit setup, check out the [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit).
 
 We will be adding more information to the GitHub repos soon on using the API in your own front-end sites for badge earners. 
 
