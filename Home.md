@@ -38,7 +38,7 @@ This repo also contains a lot of historical material exploring the journey that 
 There are lots of ways to get involved with Open Badges/ BadgeKit and to find support using the tools:
 * Post general questions in our [Community Google Groups](http://bit.ly/OBIGeneral) and post specific technical questions in our [Dev Google Group](http://bit.ly/OBIDev). 
 * Reach members of the Open Badges team directly on IRC in the #badges room. 
-* Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up directly.
+* Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up.
 * Follow or tweet the Open Badges team [@OpenBadges](https://twitter.com/OpenBadges).
 
 Last but not least, you can get involved through this GitHub repo - please do report any issues or concerns you encounter, your feedback is always appreciated!
