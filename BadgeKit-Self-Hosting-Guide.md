@@ -118,7 +118,7 @@ You should see the tables listed in the schema.
 
 Before we finish with the database, we need to add something to the _systems_ table. BadgeKit needs at least one system to work with, so insert it now:
 
-`INSERT INTO systems (slug, name) VALUES ('badgekit', 'Your System');`
+`INSERT INTO systems (slug, name, url) VALUES ('badgekit', 'Your System', 'http://localhost:3000');`
 
 Replace "Your System" with your main badge issuing system name, which may be the name of your organization. For an overview of how BadgeKit models the issuing bodies in a badging application, see the [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary#system). You can now exit from the database:
 
