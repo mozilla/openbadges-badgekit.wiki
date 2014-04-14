@@ -10,13 +10,14 @@ If you're a developer looking to work with BadgeKit, these pages will help you g
 * [Troubleshooting BadgeKit](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit)
 * [Resource list](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources)
 
-We will shortly be adding an introduction to building your own instance of BadgeKit, which will be followed by material on using the BadgeKit API - lots more help is on the way!
+We will shortly be adding an introduction to building your own instance of BadgeKit, which will be followed by material on using the [BadgeKit API](https://github.com/mozilla/badgekit-api) - lots more help is on the way!
 
 ## BadgeKit for Users
 
 If you're an issuer looking to use BadgeKit in your organization, these pages will help you get acquainted with the tools:
 * [BadgeKit Site Help and FAQ](https://badgekit.org/help)
 * [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial)
+* [BadgeKit - MozillaWiki](https://wiki.mozilla.org/Badges/badgekit)
 
 ## BadgeKit Concepts
 
