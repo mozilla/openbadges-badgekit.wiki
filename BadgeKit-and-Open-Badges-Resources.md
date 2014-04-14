@@ -72,7 +72,10 @@ https://github.com/mozilla/openbadges
 
 https://github.com/mozilla/openbadges-backpack
 
-### Understanding and Using BadgeKit/ the APIs
+### Understanding and Using BadgeKit/ the API
+
+This repo is for the BadgeKit Web app - it works in conjunction with the API:
+https://github.com/mozilla/badgekit-api
 
 Check out the BadgeKit tutorial for an overview of using the hosted private beta version:
 https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial
@@ -83,6 +86,9 @@ https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction
 If you want to create a self-hosted instance of BadgeKit, see the guide:
 https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide
 
+If you're having trouble getting your own instance of BadgeKit working, see the troubleshooting guide:
+https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit
+
 Read through the glossary if you're struggling with any of the terms or concepts Open Badges and BadgeKit use:
 https://github.com/mozilla/openbadges-badgekit/wiki/Glossary
 
@@ -92,13 +98,25 @@ http://openbadges.tumblr.com/post/78863911882/badgekit-training-webinars
 Get answers to some of the most frequently asked questions in the BadgeKit Help section:
 https://badgekit.org/help
 
+For a general overview of BadgeKit, see the MozillaWiki page:
+https://wiki.mozilla.org/Badges/badgekit
+
 ### Understanding and Using Open Badges
+
+Getting Start with Open Badges on MozillaWiki:
+https://wiki.mozilla.org/Badges/GetStarted
 
 Badge issuing API (can be used to let earners to add an issuer's badges to their backpack):
 https://github.com/mozilla/openbadges/blob/development/docs/apis/issuer_api.md
 
+Issuer Onboarding on MozillaWiki:
+https://wiki.mozilla.org/Badges/Onboarding-Issuer
+
 Badge Displayer API (can be used to retrieve badge listings):
 https://github.com/mozilla/openbadges/wiki/Displayer-API
+
+Displayer Onboarding on MozillaWiki:
+https://wiki.mozilla.org/Badges/Onboarding-Displayer
 
 Read the Open Badges blog to keep up with developments:
 http://openbadges.tumblr.com/
