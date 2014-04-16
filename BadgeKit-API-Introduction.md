@@ -40,6 +40,8 @@ API access falls into the following categories:
 
 BadgeKit itself handles much of the badging process, including badge creation, review and issuing. In your own site, you can integrate with BadgeKit to provide a custom interface for your badge earners. This is made possible using webhooks through which you can respond to badging processes carried out by BadgeKit.
 
+The API provides endpoints through which you can interact with badge data and webhooks which you can configure to receive notification of badging events. By using these two in conjunction, you can control the earner experience while BadgeKit takes care of the admin back-end.
+
 ### Listing
 
 You can use the API to list available badges for potential earners. BadgeKit itself handles creating badges, so your application can simply retrieve the badge data and present it within your own environment. 
@@ -64,19 +66,21 @@ BadgeKit therefore supports the following processes:
 
 *Claim codes can optionally be multi-use or single use.*
 
-Your own site can detect issuing events from BadgeKit, letting you respond and tailor the issuing experience to your own earners. You can issue badges via a channel of your choice, for example email or SMS.
+Your own site can detect issuing events from BadgeKit via a webhook URL, letting you respond and tailor the issuing experience to your own earners. You can issue badges via a channel of your choice, for example email or SMS.
 
 ### Assessment and Review
 
-When a potential earner sees a badge listed that they decide to apply for, they can submit evidence. Within the BadgeKit app, the assessor can then review this evidence against the badge criteria (sometimes in the context of a rubric), before deciding whether to issue the badge to the applicant. The BadgeKit Web app handles submitted evidence from badge applicants and allows reviewers to submit assessment decisions. Your own site can detect and respond to assessment decisions being submitted.
+When a potential earner sees a badge listed that they decide to apply for, they can submit evidence. Within the BadgeKit app, the assessor can then review this evidence against the badge criteria (sometimes in the context of a rubric), before deciding whether to issue the badge to the applicant. The BadgeKit Web app handles submitted evidence from badge applicants and allows reviewers to submit assessment decisions. 
+
+Your own site can receive notification of reviewing events via the BadgeKit webhooks, responding to assessment decisions and connecting with your earners.
 
 ## Webhooks 
 
-To use the API, an application needs to be able to communicate with the BadgeKit processes. The API outputs messages when certain badging events occur, such as an assessment being completed or a badge being issued. Applications can implement callbacks to detect these messages. 
+To use the API, an issuer site needs to be able to communicate with the BadgeKit processes. To this end, the API outputs messages when certain badging events occur, such as an assessment being completed or a badge being issued. The issuer site can receive notification of these events by configuring a webhook URL for the system within the BadgeKit instance. __If you are using the hosted site, contact us to configure your webhook. If you are using a self-hosted instance of BadgeKit, you can configure this yourself.__
 
-An application can therefore respond to the badging actions facilitated by BadgeKit, integrating them with its own functionality.
+An issuer site can therefore respond to the badging actions facilitated by BadgeKit, integrating them with its own functionality.
 
-See the section below for an introduction to accessing the BadgeKit API and the API reference documentation for an overview of the endpoints you can use in your applications.
+See the section below for an introduction to accessing the BadgeKit API and the API reference documentation for an overview of the endpoints/ webhooks you can use in your applications.
 
 ## Authentication 
 
