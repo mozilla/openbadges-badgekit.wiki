@@ -92,6 +92,9 @@ https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide
 If you're having trouble getting your own instance of BadgeKit working, see the troubleshooting guide:
 https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit
 
+If you want to use the User API to manage BadgeKit user accounts, see the guide:
+https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API
+
 Read through the glossary if you're struggling with any of the terms or concepts Open Badges and BadgeKit use:
 https://github.com/mozilla/openbadges-badgekit/wiki/Glossary
 
