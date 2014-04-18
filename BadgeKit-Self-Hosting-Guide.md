@@ -219,7 +219,7 @@ This would reflect a local instance of BadgeKit.
 * `OPENBADGER` is a legacy term for BadgeKit, so we let the instance know we are using BadgeKit rather than the legacy API in `OPENBADGER_SYSTEM`. Set the `OPENBADGER_URL` to the URL your BadgeKit API is running on. The `OPENBADGER_SECRET` should match the `MASTER_SECRET` you set in your BadgeKit API instance. 
 * Set the database username and password to match yours - we will be creating the database soon, so choose the name you want to use for it and set it as `DATABASE_DATABASE`. 
 * BadgeKit uses Persona to manage user account login, for security you need to set the URL that your BadgeKit app is going to run on as `PERSONA_AUDIENCE`. 
-* `API_SECRET` should be a random string.  This is a shared secret used to add or delete Badgekit users without having to log into the site.
+* `API_SECRET` should be a random string.  This is a shared secret used to add or delete Badgekit users without having to log into the site (see the [User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API) for more info).
 * In the `ACCESS_LIST` array you can use regular expressions to set email addresses for users who will be able to login as soon as the app runs. You may need to alter the use of escape characters in the email address regular expression array for your system to parse it reliably. _The access list is primarily useful for development and testing - you can set up user accounts using the database._
 
 Once you have your environment variables set in the file, you can source it as follows in your terminal:
@@ -384,6 +384,7 @@ In the meantime, you may find the following additional resources useful:
 
 * [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API)
 * [BadgeKit API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction)
+* [BadgeKit User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API)
 * [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial)
 * [BadgeKit Introduction](https://wiki.mozilla.org/Badges/badgekit)
 * [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary)
