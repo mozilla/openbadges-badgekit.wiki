@@ -188,6 +188,8 @@ If you see something like this - good news! BadgeKit API is running.
 
 ---
 
+If you plan on using the BadgeKit API without the Web app, see the [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API) tutorial.
+
 ## Set Up BadgeKit
 
 Now that BadgeKit API is up and running you can get the BadgeKit app set up. Back in your terminal/ command prompt, navigate to the directory for the `openbadges-badgekit` repo, which should be in the same directory as the `badgekit-api` repo if you cloned them in the same place - you may find it easier to open a second terminal window/ tab for BadgeKit, keeping the API in one and the app in another.
@@ -380,6 +382,7 @@ If you have any feedback on your experiences with BadgeKit or suggestions on how
 
 In the meantime, you may find the following additional resources useful:
 
+* [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API)
 * [BadgeKit API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction)
 * [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial)
 * [BadgeKit Introduction](https://wiki.mozilla.org/Badges/badgekit)
