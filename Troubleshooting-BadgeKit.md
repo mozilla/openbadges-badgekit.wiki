@@ -20,9 +20,11 @@ If you're seeing `ResourceNotFound`, errors this may be the cause.
 
 BadgeKit won't run reliably if the URL and port configs aren't set correctly. Check that your BadgeKit `OPENBADGER_URL` matches the full URL you have the BadgeKit API running on (e.g. `http://badgekit.mydomain.com`) - by default it will expect port 8080. Your BadgeKit `PORT` and `PERSONA_AUDIENCE` values must also match the location you are running the BadgeKit app at. The `DATABASE_*` values in the BadgeKit config are for the BadgeKit database, NOT the BadgeKit API database, which is defined in its own configuration.
 
-### Check your secret.
+### Check your secrets.
 
-Running BadgeKit involves two secret values, one for BadgeKit to authenticate communication with the BadgeKit API and one for it to authenticate with the app user. Ensure that the value you specify as `MASTER_SECRET` in your BadgeKit API instance matches what you have for `OPENBADGER_SECRET` in your BadgeKit instance.
+Running BadgeKit typically involves two secret values, one for BadgeKit to authenticate communication with the BadgeKit API and one for it to authenticate with the app user. Ensure that the value you specify as `MASTER_SECRET` in your BadgeKit API instance matches what you have for `OPENBADGER_SECRET` in your BadgeKit instance.
+
+Additionally, if you plan on using the [User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API) to manage BadgeKit user accounts, you will need the value you specify as `API_SECRET` for your BadgeKit Web app instance.
 
 ### Source your configs.
 
