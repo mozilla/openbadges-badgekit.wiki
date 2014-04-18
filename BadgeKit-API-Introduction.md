@@ -15,6 +15,8 @@ To use the BadgeKit APIs via hosted private beta access:
 
 You can use the BadgeKit tools out of the box or can tailor them to fit your own requirements. Whether you want to provide one, some or all of the badging processes, you will find the tools here to build your system quickly and easily.
 
+For a general overview of what BadgeKit does and how the API and Web app fit together, read on. To get started using the API, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API).
+
 ## What are the component parts in BadgeKit?
 
 BadgeKit comprises two main components: a Web app and an API. The Web app provides a user interface through which issuers can create badges, publish them and manage the data for earner applications. Since the BadgeKit app is intended to provide back-end processing, with your own sites handling earner interaction, the API combines with the app to facilitate the remaining processes in a badging system. Your sites can use the API methods to deliver earner communication in a way that suits your own earner community.
@@ -56,15 +58,23 @@ The badge issuing process can vary:
   * earner gives an email address, issuer gives earner a badge
 2. badges can be issued using claim codes
   * e.g. instructor gives earner a code on completing a workshop
-  * earner enters the claim code to receive a badge.
+  * earner enters the claim code to receive a badge
+3. badges can be issued automatically
+  * e.g. a milestone badge, which is issued on completion of a set of other badges
+4. badges can be issued following assessment by a reviewer
+  * some badges require assessment by reviewers, sometimes involving submitted evidence and a rubric.
 
 BadgeKit therefore supports the following processes:
 
 * issuing badges directly
-* creating claim codes
+* creating claim codes*
 * earners entering claim codes to receive a badge
+* reviewing earner applications for badges
+* storing and viewing application evidence.
 
-*Claim codes can optionally be multi-use or single use.*
+*_Claim codes can optionally be multi-use or single use._
+
+The BadgeKit Web app also includes a series of administrative utilities to aid badging processes. For example, the creator of a badge can include a note for the reviewer. The interface also provides the ability to view badge evidence and rubrics when reviewing earner applications. The badge creation flow in BadgeKit is generally designed to prepare the issuer for assessment within the same environment.
 
 Your own site can detect issuing events from BadgeKit via a webhook URL, letting you respond and tailor the issuing experience to your own earners. You can issue badges via a channel of your choice, for example email or SMS.
 
