@@ -15,7 +15,7 @@ To use the BadgeKit APIs via hosted private beta access:
 
 You can use the BadgeKit tools out of the box or can tailor them to fit your own requirements. Whether you want to provide one, some or all of the badging processes, you will find the tools here to build your system quickly and easily.
 
-For a general overview of what BadgeKit does and how the API and Web app fit together, read on. To get started using the API, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API).
+For a general overview of what BadgeKit does and how the API and Web app fit together, read on. To get started using the API, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API). To access the User API (for managing user accounts for BadgeKit via API endpoints), see [BadgeKit User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API).
 
 ## What are the component parts in BadgeKit?
 
