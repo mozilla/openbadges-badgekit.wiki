@@ -1,35 +1,54 @@
 BadgeKit is a set of tools to help you use the Open Badges framework within your own sites and applications - to find out more about Open Badges see [OpenBadges.org](http://openbadges.org/).
 
-BadgeKit is currently available in private beta hosted form for partner organizations. You can integrate the hosted BadgeKit services with your site or can host your own instance of BadgeKit by grabbing the code from GitHub and installing it on your server - see the [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide) for step-by-step instructions on how to do this and the [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit) if you're having setup problems.
+BadgeKit is currently available through two channels: sign up for the private beta hosted version (for partner organizations), or download the code from GitHub and install it on your own server.
 
-To find out more about signing up for the hosted BadgeKit service - visit [BadgeKit.org](http://badgekit.org). To find out more about using the BadgeKit hosted service - see the [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial). For definitions of any badging terms you are unsure of - check out the [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary). If you're completely new to BadgeKit, the [MozillaWiki page](https://wiki.mozilla.org/Badges/badgekit) presents an overview. For a list of BadgeKit and Open Badges development utilities - see the [Resource Page](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources).
+To use BadgeKit:
 
-**_This document is for developers looking to integrate BadgeKit with an existing site or application._**
+* Setup your BadgeKit account or instance:
+ * Sign-up at [BadgeKit.org](http://badgekit.org) by entering your information. BadgeKit is currently aimed at supporting organizations who want to implement a full badging system within existing sites. In such cases you will receive a response including instructions for accessing your new BadgeKit account via Mozilla Persona. Otherwise your response will detail alternative options and outline our future plans for BadgeKit to accommodate lighter-weight badging systems.
+__OR__
+ * Download the code from GitHub and install it on your own server: [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide).
+* Connect to the BadgeKit API to manage badge access for your earners. The application handles badge creation, issuing and assessment - so much of the badging work is already done!
 
-BadgeKit makes badging easier. If you want to create a badge issuing application or to integrate an existing system with Mozilla's Open Badge Infrastructure (OBI), BadgeKit will help you to make that happen. The tools within BadgeKit support all of the processes in a badge issuing application, from designing and defining to reviewing and awarding. Read through the sections below to find out what you can do with the BadgeKit APIs in conjunction with the hosted service.
+BadgeKit comprises a Web app and an API. Whether you're using the hosted version or hosting your own, you need to integrate BadgeKit with your own earner-facing site using the API. 
 
-To use the BadgeKit APIs via hosted private beta access:
+If you are planning to self-host, see the following additional resources:
+* [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API) - _to get started using the API in your earner site_
+* [BadgeKit User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API) - _to access the User API (for managing user accounts for BadgeKit via API endpoints)_
+* [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit) - _if you're having setup problems_.
 
-1. Sign-up at [BadgeKit.org](http://badgekit.org) by entering your information. BadgeKit is currently aimed at supporting organizations who want to implement a full badging system within existing sites. In such cases you will receive a response including instructions for accessing your new BadgeKit account via Mozilla Persona. Otherwise your response will detail alternative options and outline our future plans for BadgeKit to accommodate lighter-weight badging systems.
-2. Connect to the BadgeKit API to manage badge access for your earners. The application handles badge creation, issuing and assessment - so much of the badging work is already done!
+### Using the Hosted Service:
+* For an overview of using the BadgeKit hosted service (for issuer admin users) - see the [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial). 
 
-You can use the BadgeKit tools out of the box or can tailor them to fit your own requirements. Whether you want to provide one, some or all of the badging processes, you will find the tools here to build your system quickly and easily.
+### Understanding BadgeKit
+* For definitions of any badging terms you are unsure of - check out the [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary). 
+* If you're completely new to BadgeKit, the [MozillaWiki page](https://wiki.mozilla.org/Badges/badgekit) presents an overview. 
+* For a list of BadgeKit and Open Badges development utilities - see the [Resource Page](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources).
 
-For a general overview of what BadgeKit does and how the API and Web app fit together, read on. To get started using the API, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API). To access the User API (for managing user accounts for BadgeKit via API endpoints), see [BadgeKit User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API).
+## What Is BadgeKit
+
+BadgeKit makes badging easier. If you want to create a badge issuing application or to integrate an existing system with Mozilla's Open Badge Infrastructure (OBI), BadgeKit will help you to make that happen. The tools within BadgeKit support all of the processes in a badge issuing application, from designing and defining to reviewing and awarding. 
+
+__You can use the BadgeKit tools out of the box or can tailor them to fit your own requirements. Whether you want to provide one, some or all of the badging processes, you will find the tools here to build your system quickly and easily.__
+
+For a general overview of what BadgeKit does and how the API and Web app fit together, read on. 
 
 ## What are the component parts in BadgeKit?
 
-BadgeKit comprises two main components: a Web app and an API. The Web app provides a user interface through which issuers can create badges, publish them and manage the data for earner applications. Since the BadgeKit app is intended to provide back-end processing, with your own sites handling earner interaction, the API combines with the app to facilitate the remaining processes in a badging system. Your sites can use the API methods to deliver earner communication in a way that suits your own earner community.
+BadgeKit comprises two main components: a Web app and an API. The Web app provides a user interface through which issuers can create badges, publish them and manage the data for earner applications. Since the BadgeKit app is intended to provide back-end processing, with your own sites handling earner interaction, the API combines with the app to facilitate the remaining processes in a badging system. Your sites can use the API methods to deliver earner communication in a way that suits your own community.
 
 ## What can I do with the BadgeKit API?
 
 Since BadgeKit handles much of the back-end processing in a badging application, you can focus your development efforts on the experience you want your badge earners to have. 
 
-* Issuer admins in a badging system can log into BadgeKit and create badges. They can then publish those badges, with the issuer website making the badges available to earners through the API. 
-* The issuer website presents a custom listing of the available badges, for example within an existing interface, with earners able to apply for badges and submit supporting evidence via the listing. 
+* Issuer admins in a badging system can log into BadgeKit and create badges. They can then publish those badges, with the issuer website making the badges available to earners through the API.
+ * The API provides endpoints for retrieving available badges. 
+* The issuer website can present a custom listing of the available badges, for example within an existing interface, with earners able to apply for badges and submit supporting evidence via the listing. 
+ * You can send application data to BadgeKit using the API.
 * Back in the BadgeKit app, assessors can access badge applications, review evidence and make awarding decisions, sometimes (hopefully for the earner!) resulting in a badge being issued.
 * The issuer site receives the awarding decision and customizes the badge-issuing experience for the earner.
-* The issuer site can also implement other badging processes such as pushing earner badges to backpacks, or communicating with the earners via SMS.
+ * You can configure a webhook URL in BadgeKit to receive notifications such as a badge being awarded.
+* The issuer site can optionally implement other badging processes such as pushing earner badges to backpacks, or communicating with the earners via SMS.
 
 ## What is the BadgeKit API?
 
@@ -40,7 +59,7 @@ API access falls into the following categories:
 * badge issuing
 * assessment and review
 
-BadgeKit itself handles much of the badging process, including badge creation, review and issuing. In your own site, you can integrate with BadgeKit to provide a custom interface for your badge earners. This is made possible using webhooks through which you can respond to badging processes carried out by BadgeKit.
+BadgeKit itself handles much of the badging process, including badge creation, review and issuing. In your own site, you can integrate with BadgeKit to provide a custom interface for your badge earners. 
 
 The API provides endpoints through which you can interact with badge data and webhooks which you can configure to receive notification of badging events. By using these two in conjunction, you can control the earner experience while BadgeKit takes care of the admin back-end.
 
@@ -48,7 +67,7 @@ The API provides endpoints through which you can interact with badge data and we
 
 You can use the API to list available badges for potential earners. BadgeKit itself handles creating badges, so your application can simply retrieve the badge data and present it within your own environment. 
 
-The API uses straightforward request calls and returns JSON data, which can readily be parsed by many of the technologies currently in use. See the sections below for more details plus examples of how you can query badge data and use it in your own projects.
+The API uses straightforward request calls and returns JSON data, which can readily be parsed by many of the technologies currently in use. 
 
 ### Issuing
 
@@ -82,7 +101,7 @@ Your own site can detect issuing events from BadgeKit via a webhook URL, letting
 
 When a potential earner sees a badge listed that they decide to apply for, they can submit evidence. Within the BadgeKit app, the assessor can then review this evidence against the badge criteria (sometimes in the context of a rubric), before deciding whether to issue the badge to the applicant. The BadgeKit Web app handles submitted evidence from badge applicants and allows reviewers to submit assessment decisions. 
 
-Your own site can receive notification of reviewing events via the BadgeKit webhooks, responding to assessment decisions and connecting with your earners.
+Your own site can also receive notification of reviewing events via the BadgeKit webhooks, responding to assessment decisions and connecting with your earners.
 
 ## Webhooks 
 
@@ -90,7 +109,7 @@ To use the API, an issuer site needs to be able to communicate with the BadgeKit
 
 An issuer site can therefore respond to the badging actions facilitated by BadgeKit, integrating them with its own functionality.
 
-See the section below for an introduction to accessing the BadgeKit API and the API reference documentation for an overview of the endpoints/ webhooks you can use in your applications.
+See the section below for an introduction to accessing the BadgeKit API and the [API reference documentation](https://github.com/mozilla/badgekit-api/wiki) for an overview of the endpoints/ webhooks you can use in your applications.
 
 ## Authentication 
 
@@ -99,8 +118,6 @@ Your  code can access the BadgeKit APIs anonymously or on behalf of  application
 ## How do I use the BadgeKit API?
 
 The BadgeKit API endpoints are accessed via request methods which return JSON data. Which methods you need to call will depend on the badging processes you want to carry out.
-
-__The BadgeKit tools are still under development - we will be publishing some detailed tutorials on using the API soon.__
 
 Here is a simplified BadgeKit API request to retrieve the list of badges:
 
@@ -162,7 +179,7 @@ Here is an example of what the response JSON might look like:
 }
 ```
 
-As you can see, a badge consists of an image and a range of data items. For more information about badge metadata, see the [Assertion Documentation](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md).
+As you can see, a badge consists of an image and a range of data items. For more information about badge metadata, see the [Assertion Documentation](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md). For a step-by-step guide to using the API endpoints, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API).
 
 ## More help is on the way!
 
