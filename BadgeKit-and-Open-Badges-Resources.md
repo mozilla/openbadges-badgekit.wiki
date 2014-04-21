@@ -98,8 +98,9 @@ https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API
 Read through the glossary if you're struggling with any of the terms or concepts Open Badges and BadgeKit use:
 https://github.com/mozilla/openbadges-badgekit/wiki/Glossary
 
-Join our BadgeKit webinar trainings for a full walk-through of the tools:
-http://openbadges.tumblr.com/post/78863911882/badgekit-training-webinars
+Watch our BadgeKit webinar trainings for a full walk-through of the tools:
+http://www.youtube.com/watch?v=gXhmMcXSysw
+http://www.youtube.com/watch?v=uvz-chEpi7Q
 
 Get answers to some of the most frequently asked questions in the BadgeKit Help section:
 https://badgekit.org/help
