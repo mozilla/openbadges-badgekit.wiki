@@ -1,18 +1,26 @@
 BadgeKit supports various parts of the badging process, from creating badges to assessing applications for them and ultimately issuing them. Badge creation is made easy using templates and drafts, so you can work on badges at your own pace and involve colleagues in the process. Assessors can review badge applications and make awarding decisions by referring to badge criteria or rubrics.
 
-This tutorial is aimed at helping people to use the hosted private beta BadgeKit site - sign up to request access at [BadgeKit.org](http://badgekit.org). If you're a developer and want to work with the BadgeKit API, have a look at the [BadgeKit API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction), [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide), [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API) tutorial and [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit). The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary) provides clear definitions of any badging terms you are unsure of. For answers to some Frequently Asked Questions about BadgeKit, visit the [BadgeKit Help section](https://badgekit.org/help).
+This tutorial is aimed at helping people to use the BadgeKit app (using a self-hosted instance or hosted private beta account) - sign up to request access to the private beta at [BadgeKit.org](http://badgekit.org). The app provides an admin user interface for badge issuing personnel (i.e. people who create and assess badges).
+
+If you're a developer and want to work with BadgeKit, see the following resources:
+* [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide)
+* [BadgeKit API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction)
+* [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API)
+* [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit)
+
+The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary) provides clear definitions of any badging terms you are unsure of. For answers to some Frequently Asked Questions about BadgeKit, visit the [BadgeKit Help section](https://badgekit.org/help).
 
 ## Login
 
 Login to BadgeKit to begin. When you click Log In you will be prompted to sign in using Mozilla Persona - if you do not have a [Persona](http://www.mozilla.org/en-US/persona/) account, create one now.
 
-![BadgeKit Directory Templates](https://f.cloud.github.com/assets/6666370/2335204/96f63f78-a481-11e3-8203-717d68c88dbe.png)
+![BadgeKit Directory Templates](https://cloud.githubusercontent.com/assets/6666370/2757230/973dddda-c982-11e3-9e9e-f8f16f6c874c.png)
 
 Once logged in you will see your BadgeKit directory. Here you can access your badges, including drafts and templates. Initially you will see some sample templates.
 
 Using the menu items, you can manage badges and applications, access help information and administer your account settings.
 
-![BadgeKit Badges Menu](https://f.cloud.github.com/assets/6666370/2326384/5c97a492-a3e2-11e3-86cf-6d1788865b57.png)
+![BadgeKit Badges Menu](https://cloud.githubusercontent.com/assets/6666370/2757252/e0b08f30-c982-11e3-9bd7-3635ac66a71d.png)
 
 ## Badges
 
@@ -28,13 +36,13 @@ Navigate to your badge _Templates_.
 
 <img src="https://f.cloud.github.com/assets/53411/2347702/998b4f8e-a54f-11e3-9da8-4fcda45a6d39.png" alt="Templates" width="200px"/>
 
-Templates are among the key features in BadgeKit - check out [Templates make Open Badges even more open](http://notebook.ideapublic.org/2014/03/badge-templates/) for an exploration of what templates can bring to badging!
+Templates are among the key features in BadgeKit - check out [Templates make Open Badges even more open](http://notebook.ideapublic.org/2014/03/badge-templates/) for an exploration of what templates can bring to badging.
 
 Templates allow you to remix badges, re-using badge elements and speeding up the badge creation process. You can also use templates to work on badges collaboratively. A good way to get started using BadgeKit is to browse some of the templates you see listed. Click _View_ to see the details for a template and _Edit_ to reconfigure these details yourself. When you begin creating your own badges, the templates can provide a helpful starting point. Think of a template as a badge stencil or cookie-cutter - you use it to create a badge.
 
 For example, you might create a template based on the type of skill the badge represents, such as soft-skills or achievements. Or you might create a template for a particular subject, such as art or science. With a template you only need to use those fields you plan on re-using, unlike a finished badge in which your data needs to be complete.
 
-![BadgeKit Directory Sort](https://f.cloud.github.com/assets/6666370/2335194/87ac1d76-a481-11e3-99f9-538b85e33d5f.png)
+![BadgeKit Directory Sort](https://cloud.githubusercontent.com/assets/6666370/2757311/4de7828e-c983-11e3-9e5f-97194072cca2.png)
 
 When you approach the task of creating a new badge, you can either base it on an existing template or create a new template by clicking _Start_. You will then be able to use the template ingredients in future badges. View and edit some of the templates you see now.
 
@@ -50,11 +58,13 @@ Now let's look at draft badges - use the _Badges_ menu to browse yours now.
 
 Creating a new badge can take time and, as with templates, you may want to involve your colleagues in the process. Draft badges allow you to work on badges at a pace that suits you, adding and editing elements as you go along. You can share a draft badge for input from other people and don't need to publish it until you're completely happy with it.
 
-![BadgeKit Directory Drafts](https://f.cloud.github.com/assets/6666370/2335209/a48acffa-a481-11e3-8ffe-5ea123b39121.png)
+![BadgeKit Directory Drafts](https://cloud.githubusercontent.com/assets/6666370/2757336/9ce39210-c983-11e3-9cf9-b6375bfdf53a.png)
 
 The following diagram represents the badge creation process in BadgeKit, from template, to draft and finally published badge:
 
 ![The Birth of a Badge](https://f.cloud.github.com/assets/53411/2347706/998d3998-a54f-11e3-92b8-84cab2776e1c.png)
+
+_You do not need to follow this badge creation process - you can alternatively publish a new badge from a template or start a new draft badge without a template._
 
 You will see some initial draft badges in the Drafts section in BadgeKit. Here you can _View_ and _Edit_ draft badges, or create a new draft by clicking _Start_.
 
@@ -64,9 +74,9 @@ Now browse to _Published_ badges using the menu.
 
 <img src="https://f.cloud.github.com/assets/53411/2347704/998cd3a4-a54f-11e3-8d16-ce0e2573542b.png" alt="Published" width="200px"/>
 
-Once you have a set of published badges, you can use BadgeKit to manage them. Use the links to _Edit_ or _View_ a published badge. 
+Published badges are available to earners, so in your own site you may present a listing of published badges which earners can apply got. You can use BadgeKit to publish badges and manage them, including reviewing applications for them. Use the links to _Edit_ or _View_ a published badge. 
 
-![BadgeKit Published Badges](https://f.cloud.github.com/assets/6666370/2335215/b0f6313a-a481-11e3-8d75-5904c70e2061.png)
+![BadgeKit Published Badges](https://cloud.githubusercontent.com/assets/6666370/2757395/027aa85c-c984-11e3-8c2f-e710ffec6d87.png)
 
 As you can see, you can also carry out several _Actions_ on a published badge. 
 
@@ -165,35 +175,21 @@ To access any outstanding badge applications, choose _Pending_.
 
 ### Pending
 
-![BadgeKit Applications Menu](https://f.cloud.github.com/assets/6666370/2326393/5cc0f306-a3e2-11e3-9c90-65a5f400482b.png)
+![BadgeKit Applications Menu](https://cloud.githubusercontent.com/assets/6666370/2757604/0a8e6e8c-c986-11e3-9248-e8c3c04e0b53.png)
 
 You can manage pending badge applications within BadgeKit, sorting applications by badge, earner, or application date.
 
-To view badge applications already awarded, choose _Awarded_.
-
-### Awarded
-
-The awarded badges list allows you to access historical information about badges already awarded to earners. You can sort the awarded badges by badge, earner or date.
-
 ## Account Settings
 
-The login/account menu lets you configure your account settings and log out of BadgeKit. If you browse to your _Settings_, you will see that you can set your profile information, notification settings, privacy options and permissions.
+The login/account menu lets you configure your account settings and log out of BadgeKit. If you browse to your _Settings_, you will see that you can manage BadgeKit user accounts.
 
-In the _Profile_ section, you can configure your personal settings, including name, email, SMS and language options:
+![Account Settings](https://cloud.githubusercontent.com/assets/6666370/2757519/2bc347f4-c985-11e3-8761-0d1d9c879ce0.png)
 
-![Account Settings](https://f.cloud.github.com/assets/6666370/2359330/55507cbe-a616-11e3-83d5-7b2e8b983700.png)
+To manage user accounts, select a System, Issuer and Program (if you are using these admin levels).
 
-In the _Notification_ settings, you can set how you would like to receive account information:
+![Account Systems](https://cloud.githubusercontent.com/assets/6666370/2757539/5c8b9cd8-c985-11e3-8f6c-baea603a697c.png)
 
-![Notification Settings](https://f.cloud.github.com/assets/6666370/2359332/55a938e0-a616-11e3-9b9f-a702dc1713b3.png)
-
-Your _Privacy_ settings let you choose who can contact you as well as who can access your BadgeKit data:
-
-![Privacy Settings](https://f.cloud.github.com/assets/6666370/2359331/55638f52-a616-11e3-84f6-ea963ab5a6e0.png)
-
-The _Permissions_ section is key to enable collaboration in your BadgeKit projects. Use these settings to invite people to take part in shared programs and configure their access details:
-
-![Permissions Settings](https://f.cloud.github.com/assets/6666370/2359333/55a954a6-a616-11e3-87d8-eb0574a0d1f3.png)
+Select _System Users_, _Issuer Users_ or _Program Users_ to manage accounts and permission levels.
 
 ## Help
 
