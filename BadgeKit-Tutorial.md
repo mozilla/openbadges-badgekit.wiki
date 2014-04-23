@@ -78,11 +78,11 @@ Published badges are available to earners, so in your own site you may present a
 
 ![BadgeKit Published Badges](https://cloud.githubusercontent.com/assets/6666370/2757395/027aa85c-c984-11e3-8c2f-e710ffec6d87.png)
 
-As you can see, you can also carry out several _Actions_ on a published badge. 
+As you can see, you can also carry out various _Actions_ on a published badge. 
 
-![Published Badge Actions](https://f.cloud.github.com/assets/6666370/2486986/62e7cee0-b12e-11e3-831e-fcdd07c4b3bd.png)
+![Published Badge Actions](https://cloud.githubusercontent.com/assets/6666370/2780041/77cad4e0-cb02-11e3-9268-f35968a7bd23.png)
 
-You can share a badge, review any current applications for it, issue it, manage claim codes for it, copy it or archive it.
+You can issue the badge, copy its content into a new draft badge or archive it. _When a badge is published, you can no longer edit it. BadgeKit will continue to save badges you work on as drafts until you publish, so you can work on them at a pace that suits you. If you want to create a slightly different badge based on a published badge, you can copy it into a new draft and make your changes there, before publishing the new badge._
 
 The share option will provide you with linking or embedding code for the badge. Copying a badge will start a new draft initially populated with the content of the current badge. You can archive a badge if you no longer want it to be issued.
 
@@ -133,9 +133,9 @@ Next switch to the _Options_ tab.
 
 ### Options
 
-![Badge Options Editing](https://f.cloud.github.com/assets/6666370/2326388/5cac6a12-a3e2-11e3-9ae2-c41a1503df70.png)
+![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/2780124/6788e990-cb03-11e3-9c61-0a2437cced67.png)
 
-In the _Options_ section, you can configure various properties and constraints on your badge. You can group badges, set time estimates and expiry dates from which a badge can no longer be considered valid. You can specify licences and claim codes for a badge - your claim codes can be either single-use or multi-use. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
+In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates and types for the badge. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
 
 Now let's look at the _Criteria_ tab.
 
@@ -175,9 +175,9 @@ To access any outstanding badge applications, choose _Pending_.
 
 ### Pending
 
-![BadgeKit Applications Menu](https://cloud.githubusercontent.com/assets/6666370/2757604/0a8e6e8c-c986-11e3-9248-e8c3c04e0b53.png)
+![BadgeKit Applications Menu](https://cloud.githubusercontent.com/assets/6666370/2780166/e9d213a4-cb03-11e3-84ec-47c0c3eda779.png)
 
-You can manage pending badge applications within BadgeKit, sorting applications by badge, earner, or application date.
+You can manage pending badge applications within BadgeKit, managing applications for each published badge.
 
 ## Account Settings
 
