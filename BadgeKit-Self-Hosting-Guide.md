@@ -218,7 +218,7 @@ This would reflect a local instance of BadgeKit.
 * Choose a secret for the `COOKIE_SECRET`, which will facilitate authentication between the end user and BadgeKit. This will be used for encrypting data in the user client, so should be kept secure. _In the client there will be a cookie storing encrypted data - the secret will let the server encrypt the data securely._
 * `OPENBADGER` is a legacy term for BadgeKit, so we let the instance know we are using BadgeKit rather than the legacy API in `OPENBADGER_SYSTEM`. Set the `OPENBADGER_URL` to the URL your BadgeKit API is running on. The `OPENBADGER_SECRET` should match the `MASTER_SECRET` you set in your BadgeKit API instance. 
 * Set the database username and password to match yours - we will be creating the database soon, so choose the name you want to use for it and set it as `DATABASE_DATABASE`. 
-* BadgeKit uses Persona to manage user account login, for security you need to set the URL that your BadgeKit app is going to run on as `PERSONA_AUDIENCE`. 
+* BadgeKit uses [Persona](https://www.mozilla.org/en-US/persona/) to manage user account login, for security you need to set the URL that your BadgeKit app is going to run on as `PERSONA_AUDIENCE`. 
 * `API_SECRET` should be a random string.  This is a shared secret used to add or delete Badgekit users without having to log into the site (see the [User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API) for more info).
 * In the `ACCESS_LIST` array you can use regular expressions to set email addresses for users who will be able to login as soon as the app runs. You may need to alter the use of escape characters in the email address regular expression array for your system to parse it reliably. _The access list is primarily useful for development and testing - you can set up user accounts using the database._
 
@@ -291,7 +291,7 @@ We are going to use a slightly different method to set this database up, using m
 
 `bin/db-migrate up`
 
-You can see `db-migrate` in the `openbadges-badgekit` `bin` directory. Your system should now make the necessary changes to get the database set up. You can check by going back into MySQL and running:
+You can see `db-migrate` in the `openbadges-badgekit` `bin` directory, so should be able to run this command from the app's root directory. Your system should now make the necessary changes to get the database set up. You can check by going back into MySQL and running:
 
 `show tables;`
 
