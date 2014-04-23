@@ -354,7 +354,7 @@ Git will attempt to merge the changes with your local copy - you should see a ru
 
 _When you pull recent changes, it's worth checking for any corresponding changes to the docs, for example new information in the readme file, in case you need to take steps to keep your version of BadgeKit functional. You can also use the GitHub repo (including the wiki) to see any changes to our guidance on using BadgeKit, in case it relates to differences or additions you are pulling into your instance. If you watch the BadgeKit repos on GitHub, you will receive notification of the changes we make as they happen._
 
-Once you have your local copy of BadgeKit updated with the latest code from GitHub, you can run `npm install` to install any outstanding dependencies.
+Once you have your local copy of BadgeKit updated with the latest code from GitHub, you can run `npm install` to install any outstanding dependencies. You may also need to update your databases if the data structures have changed - you will be able to do this using the scripts in the repos.
 
 When you are happy that you are up to date with the latest version of BadgeKit and have checked that your app remains functional by running a local instance with the new code, you can commit the changes and push to your remote server as follows (example for Heroku):
 
