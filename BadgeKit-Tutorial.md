@@ -58,7 +58,7 @@ Now let's look at draft badges - use the _Badges_ menu to browse yours now.
 
 Creating a new badge can take time and, as with templates, you may want to involve your colleagues in the process. Draft badges allow you to work on badges at a pace that suits you, adding and editing elements as you go along. You can share a draft badge for input from other people and don't need to publish it until you're completely happy with it.
 
-![BadgeKit Directory Drafts](https://cloud.githubusercontent.com/assets/6666370/2757336/9ce39210-c983-11e3-9cf9-b6375bfdf53a.png)
+![BadgeKit Directory Drafts](https://cloud.githubusercontent.com/assets/6666370/2793369/8be9bbbc-cbde-11e3-9f00-011f622f9db5.png)
 
 The following diagram represents the badge creation process in BadgeKit, from template, to draft and finally published badge:
 
