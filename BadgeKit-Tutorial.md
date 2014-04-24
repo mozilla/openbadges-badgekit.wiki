@@ -171,13 +171,17 @@ Choosing the _Design from Scratch_ option will take you to the badge design stud
 
 Once a badge is published, people will be able to apply for it. You can review badge applications within BadgeKit using the _Applications_ menu.
 
+Badges you publish are made available for listing on your own site via the BadgeKit API. You can then allow earners to apply for a badge through your site, forwarding their application data to the API. At this point the application will appear in the BadgeKit app, in the _Applications_ section.
+
 To access any outstanding badge applications, choose _Pending_.
 
 ### Pending
 
 ![BadgeKit Applications Menu](https://cloud.githubusercontent.com/assets/6666370/2780166/e9d213a4-cb03-11e3-84ec-47c0c3eda779.png)
 
-You can manage pending badge applications within BadgeKit, managing applications for each published badge.
+Assessors can review badge applications in BadgeKit, viewing evidence and rubrics for the badge, as well as the optional notes you can define when you create a badge. A reviewer can then submit their badge review, at which point your own site can receive notification via the API webhooks. You can then communicate with the earner - hopefully offering them a badge following a successful application!
+
+What a BadgeKit user sees in the _Applications_ section depends on their account settings. Users can see applications for whatever systems, issuers or programs they have permissions for.
 
 ## Account Settings
 
@@ -189,7 +193,7 @@ To manage user accounts, select a System, Issuer and Program (if you are using t
 
 ![Account Systems](https://cloud.githubusercontent.com/assets/6666370/2757539/5c8b9cd8-c985-11e3-8f6c-baea603a697c.png)
 
-Select _System Users_, _Issuer Users_ or _Program Users_ to manage accounts and permission levels.
+Select _System Users_, _Issuer Users_ or _Program Users_ to manage accounts and permission levels. You can add user's emails to any admin levels they need access to, which will determine what they see when they log into BadgeKit.
 
 ## Help
 
