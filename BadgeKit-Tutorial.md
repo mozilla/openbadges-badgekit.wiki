@@ -195,6 +195,10 @@ To manage user accounts, select a System, Issuer and Program (if you are using t
 
 Select _System Users_, _Issuer Users_ or _Program Users_ to manage accounts and permission levels. You can add user's emails to any admin levels they need access to, which will determine what they see when they log into BadgeKit.
 
+You can also configure permissions for each user within their System context - users can draft, publish and review.
+
+![User Permissions](https://cloud.githubusercontent.com/assets/6666370/2793653/958beb6e-cbe2-11e3-9a2f-4cfc80aebd1c.png)
+
 ## Help
 
 Navigate to the _Help_ section in BadgeKit for additional information. Support is available through a variety of channels, just choose the option that suits you best!
