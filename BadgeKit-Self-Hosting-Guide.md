@@ -338,7 +338,7 @@ The [etherpad](https://openbadges.etherpad.mozilla.org/TechPanelMarch26) also co
 
 ## Keeping your BadgeKit Instance Updated
 
-Cloning the BadgeKit tools from GitHub gives you a straightforward way to keep your instance updated. To update a local clone of either the BadgeKit API or the app, open a terminal and navigate to the directory storing the local copy (where you cloned to originally, so `badgekit-api` or `openbadges-badgekit`). You can see if any new changes are available using:
+Cloning the BadgeKit tools from GitHub gives you a straightforward way to keep your instance updated. To update a local clone of either the BadgeKit API or the app, open a terminal and navigate to the directory storing the local copy (where you cloned to originally - `badgekit-api` or `openbadges-badgekit`). You can see if any new changes are available using:
 
 ```
 git remote show origin
@@ -352,9 +352,15 @@ git pull origin master
 
 Git will attempt to merge the changes with your local copy - you should see a rundown of the files changed as Git pulls them. If you experience conflicts merging with your local instance (for example if you have made changes to your local copy, which conflict with the updated version), you can call `git merge --abort` to return to your local version as it was before you attempted to pull. As an alternative to `pull`, you can use `fetch` to retrieve the latest code from GitHub without automatically merging with your local instance - you can then merge manually when you're ready. 
 
-_When you pull recent changes, it's worth checking for any corresponding changes to the docs, for example new information in the readme file, in case you need to take steps to keep your version of BadgeKit functional. You can also use the GitHub repo (including the wiki) to see any changes to our guidance on using BadgeKit, in case it relates to differences or additions you are pulling into your instance. If you watch the BadgeKit repos on GitHub, you will receive notification of the changes we make as they happen._
+_When you pull recent changes, it's worth checking for any corresponding changes to the docs (for example new information in the readme file), in case you need to take steps to keep your version of BadgeKit functional. You can also use the GitHub repo (including the wiki) to see any changes to our guidance on using BadgeKit, in case it relates to differences or additions you are pulling into your instance. If you watch the BadgeKit repos on GitHub, you will receive notification of the changes we make as they happen._
 
-Once you have your local copy of BadgeKit updated with the latest code from GitHub, you can run `npm install` to install any outstanding dependencies. You may also need to update your databases if the data structures have changed - you will be able to do this using the scripts in the repos.
+Once you have your local copy of BadgeKit updated with the latest code from GitHub, you can install any outstanding dependencies as follows:
+
+```
+npm install
+```
+
+You may also need to update your databases if the data structures have changed - you will be able to do this using the scripts we used when we created the databases above (`schema.sql` and `db-migrate`) - _you may wish to backup your data before you do this, but bear in mind that your values may no longer match the table structures_.
 
 When you are happy that you are up to date with the latest version of BadgeKit and have checked that your app remains functional by running a local instance with the new code, you can commit the changes and push to your remote server as follows (example for Heroku):
 
