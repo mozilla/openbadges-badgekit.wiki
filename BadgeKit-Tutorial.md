@@ -14,7 +14,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
 
 Login to BadgeKit to begin. When you click Log In you will be prompted to sign in using Mozilla Persona - if you do not have a [Persona](http://www.mozilla.org/en-US/persona/) account, create one now.
 
-![BadgeKit Directory Templates](https://cloud.githubusercontent.com/assets/6666370/2757230/973dddda-c982-11e3-9e9e-f8f16f6c874c.png)
+![BadgeKit Directory Templates](https://cloud.githubusercontent.com/assets/6666370/2821480/a90b8344-cf06-11e3-8e7e-8823750f5a0c.png)
 
 Once logged in you will see your BadgeKit directory. Here you can access your badges, including drafts and templates. Initially you will see some sample templates.
 
@@ -108,11 +108,11 @@ You may find it easiest to start by editing an existing template, as some of the
 
 ## Editing Badges
 
-![Editing in BadgeKit](https://f.cloud.github.com/assets/6666370/2326386/5cabd11a-a3e2-11e3-89a0-c20853303737.png)
-
 You can give a name to each draft badge or template you work on. BadgeKit will save your edits as you work. Once you are happy with the content of a draft badge, you can _Publish_ straight from the editing area.
 
-A badge includes several ingredients. As you can see, BadgeKit divides the parts of any badge you are working on into a few broad sections: _Description_; _Options_; _Criteria_; _Milestone_; _Visual_. You can access each of these using the tabs you see while editing.
+A badge includes several ingredients. As you can see, BadgeKit divides the parts of any badge you are working on into a few broad sections: _Description_; _Options_; _Criteria_; _Visual_. You can access each of these using the tabs you see while editing.
+
+<!--_Milestone_;-->
 
 If you need any additional guidance on any of the badge creation fields, refer to the information displayed and linked to throughout the editing area.
 
@@ -120,7 +120,7 @@ Let's look at each of these in turn, starting with the badge _Description_.
 
 ### Description
 
-![Badge Description Editing](https://f.cloud.github.com/assets/6666370/2335226/c72b011a-a481-11e3-98ea-9585b3336864.png)
+![Badge Description Editing](https://cloud.githubusercontent.com/assets/6666370/2821530/216b02c4-cf07-11e3-880f-0f158800b773.png)
 
 Description fields provide information about what a badge represents. The Description fields include: the badge issuer; a short tagline-style description; any relevant tags; a description for the badge earner; a description for the badge consumer.
 
@@ -133,22 +133,22 @@ Next switch to the _Options_ tab.
 
 ### Options
 
-![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/2780124/6788e990-cb03-11e3-9c61-0a2437cced67.png)
+![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/2821403/a83d10aa-cf05-11e3-9309-bbd1de5e8e12.png)
 
-In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates and types for the badge. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
+In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates for the badge, as well as selecting from a predefined set of types and categories. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
 
 Now let's look at the _Criteria_ tab.
 
 ### Criteria
 
-![Badge Criteria Editing](https://f.cloud.github.com/assets/6666370/2335231/d138af22-a481-11e3-8a8d-fe151a2f3a12.png)
+![Badge Criteria Editing](https://cloud.githubusercontent.com/assets/6666370/2821431/2b561eb4-cf06-11e3-97b7-5e0a06fded39.png)
 
 The _Criteria_ for a badge define the requirements for earning it. The criteria you enter may be viewed by potential applicants and by reviewers assessing applications for the badge. 
 
 You can specify the type of evidence applicants must submit in order to apply for the badge. You can include notes for assessors to help them when they review applications. You can also include links to align with educational standards related to the badge, as well as links to rubric material relevant to the badge's assessment. 
 
 Use the drop-down list to configure the number of criteria items you want to define for a badge.
-
+<!--
 Next switch to the _Milestone_ tab.
 
 ### Milestone
@@ -156,16 +156,54 @@ Next switch to the _Milestone_ tab.
 ![Badge Milestones](https://f.cloud.github.com/assets/6666370/2326391/5cad5e90-a3e2-11e3-9ea0-c6cceed2101f.png)
 
 You can define milestones for badge earners. When an earner successfully acquires a particular set of badges, they can be automatically issued a milestone badge. This allows you to acknowledge higher-level experiences and skills. Conversely, a milestone badge allows you to create smaller, more granular badges that culminate in this badge. 
-
+-->
 Last but not least, let's look at designing the _Visual_ aspect of a badge.
 
 ### Visual
 
-![Badge Visual Editing](https://f.cloud.github.com/assets/6666370/2486987/62ecbe8c-b12e-11e3-805b-08aca23b8502.png)
+![Badge Visual Editing](https://cloud.githubusercontent.com/assets/6666370/2820846/f171506c-cefe-11e3-8d0b-6879708f3c3d.png)
 
-BadgeKit includes the tools to design a new badge from scratch by combining various visual elements. You can alternatively upload a design image you prepared outside of BadgeKit, which should be in PNG format, ideally 90 pixels wide. 
+BadgeKit includes the tools to design a new badge from scratch by combining various visual elements - we've made it easy to create an effective, eye-catching badge so you don't need to be an expert designer! However, if you do have a badge design prepared outside of BadgeKit that you want to use, you can upload it (images should be in PNG format, ideally 90 pixels wide).
 
-Choosing the _Design from Scratch_ option will take you to the badge design studio. By configuring the shapes, background, text, icon and colors, you can tailor your design to reflect the nature of the badge as well as any existing visual styling approach you are working with.
+Choosing _Upload_ will allow you to select a file from your computer. Choosing the _Design from Scratch_ option will take you to the badge design studio. 
+
+By configuring the shapes, background, text, icon and colors, you can tailor your design to reflect the nature of the badge as well as any existing visual styling approach you are working with. You can work on your design at your own pace, seeing the visual preview update as you make choices from the panel below.
+
+![Badge Design Studio](https://cloud.githubusercontent.com/assets/6666370/2820847/f171f4e0-cefe-11e3-9585-8257f7fdc6fe.png)
+
+The first tab you will see is the _Shape_ tab, via which you can select from a series of typical badge shapes.
+
+Selecting the _Background_ tab will allow you to upload a background image if you plan on using one - this isn't necessary, but some issuers use consistent backgrounds to keep their badges in line with their overall branding look and feel.
+
+![Badge Background](https://cloud.githubusercontent.com/assets/6666370/2820845/f165e182-cefe-11e3-9d98-34165bbe6c72.png)
+
+In the _Graphic_ tab, you can choose from an extensive selection of meaningful icon images to clearly define the nature and purpose of your badge.
+
+![Badge Graphics](https://cloud.githubusercontent.com/assets/6666370/2820844/f161ad1a-cefe-11e3-8477-0b1ee7d2fedf.png)
+
+The _Color_ tab can be particularly useful if you aren't working with an existing color palette and want to create a visually appealing badge design. Here you can choose from a range of carefully selected color sets, safe in the knowledge that the colors will complement one another successfully!
+
+![Badge Colors](https://cloud.githubusercontent.com/assets/6666370/2820843/f1610270-cefe-11e3-8d7d-d1cd9301a8e0.png)
+
+While editing your badge, you can move and resize the graphic to suit. Use the handle at the top to move the graphic around the badge area:
+
+![Badge Graphic Moving](https://cloud.githubusercontent.com/assets/6666370/2820842/f160c152-cefe-11e3-94b6-e4cd4aa77a12.png)
+
+Use the handles you can see around the graphic to scale and resize it:
+
+![Badge Scale](https://cloud.githubusercontent.com/assets/6666370/2820840/f15f7aea-cefe-11e3-9274-fb19ebc4f9c3.png)
+
+Finally, the _Branding_ tab allows organizations (such as cities) to assert consistent branding across a set of badges, using ribbons:
+
+![Badge Branding](https://cloud.githubusercontent.com/assets/6666370/2820841/f15fe50c-cefe-11e3-8e85-c9de5e7c8da2.png)
+
+If you want to start your badge design over again, just click the _Clear Design_ button. To save your design, choose _Save and Exit_. As with all other aspects of your badge, you can return to work on the design anytime until you're ready to publish.
+
+![Badge Design Preview](https://cloud.githubusercontent.com/assets/6666370/2820839/f15f6bfe-cefe-11e3-87a5-fb4cc9b11eab.png)
+
+When you navigate back to the directory for badge _Drafts_, you will see a preview of your design in the listing.
+
+![Badge Design Directory](https://cloud.githubusercontent.com/assets/6666370/2820838/f1527246-cefe-11e3-9e11-2c3cbff15cbc.png)
 
 ## Applications
 
@@ -181,7 +219,39 @@ To access any outstanding badge applications, choose _Pending_.
 
 Assessors can review badge applications in BadgeKit, viewing evidence and rubrics for the badge, as well as the optional notes you can define when you create a badge. A reviewer can then submit their badge review, at which point your own site can receive notification via the API webhooks. You can then communicate with the earner - hopefully offering them a badge following a successful application!
 
-What a BadgeKit user sees in the _Applications_ section depends on their account settings. Users can see applications for whatever systems, issuers or programs they have permissions for.
+What a BadgeKit user sees in the _Applications_ section depends on their account settings. Users can see applications for whatever systems, issuers or programs they have been granted permissions for. The pending application list displays each badge name, together with a link to its details, and links to any outstanding applications for it.
+
+![Pending Applications](https://cloud.githubusercontent.com/assets/6666370/2820593/f9aab988-cefb-11e3-8615-9171695fc509.png)
+
+Clicking a user application in the badge list will take you to the review section of BadgeKit. The first page displays the badge description. You can see the user email address at all times while reviewing. BadgeKit will save the review automatically if you leave the page idle.
+
+![Application Description](https://cloud.githubusercontent.com/assets/6666370/2820594/f9ab2602-cefb-11e3-99e9-c23a62f6c9b9.png)
+
+The _Evidence_ tab is key to the application review - here you can see evidence submitted by the potential badge earner in support of their application.
+
+![Badge Application Evidence](https://cloud.githubusercontent.com/assets/6666370/2820592/f9aa69d8-cefb-11e3-9128-4901f86ddff8.png)
+
+The page displays an overview of what the applicant submitted when they applied for the badge, so that you can review whether or not they meet the badge requirements. Issuer sites connected to BadgeKit API will forward earner evidence when someone applies for a badge, with the evidence then visible within the pending application in BadgeKit.
+
+The _Criteria_ tab streamlines the process of reviewing a badge application by listing the badge criteria, each accompanied by a radio button to affirm or deny that the applicant meets the requirement and an indicator of whether or not the criteria is required.
+
+![Badge Application Criteria](https://cloud.githubusercontent.com/assets/6666370/2820591/f9a9ed8c-cefb-11e3-998c-988e688b7f18.png)
+
+You can opt to provide comments on individual criteria. If you mark each required criteria as being met by the applicant, BadgeKit will automatically process the badge application review as a successful one. In such cases you will see a graphic indicator of this via the little tick icon above the editable sections.
+
+The _Finish_ tab in the application review section of BadgeKit allows you to provide detailed feedback to the badge applicant, before submitting your review. You can cancel and exit at any time instead.
+
+![Application Finish](https://cloud.githubusercontent.com/assets/6666370/2820590/f9a9aeb2-cefb-11e3-895b-b6c945a967a8.png)
+
+What happens next depends on how your own site is plugged into BadgeKit. The API notifies issuer sites via the webhook URL when an application is submitted. At this point you will likely want to forward the application review result to the earner, offering them the badge if the application was successful, forwarding feedback either way. As you will notice, when you submit a review, BadgeKit keeps the application in the pending list until the badge is actually awarded - this happens when the earner agrees to accept the badge. 
+
+For example, the following email is sent to successful applicants for badges that are part of the Open Badges project itself:
+
+![Application Email](https://cloud.githubusercontent.com/assets/6666370/2820589/f9a6762a-cefb-11e3-9037-c9a9f87f926b.png)
+
+The earner can then click to accept the badge, at which point the issuer site again communicates with BadgeKit API, this time to award the badge - the application will stop appearing in the pending list when this occurs. The API outputs another message when an issuer site makes the call to actually award the badge, at which point you can again respond to the event by contacting the earner directly. __These API steps are in place so that you remain in control over all earner interaction with your badging system__.
+
+As you can see from the example email, a typical follow-up task is offering to let the earner push their new badge to their backpack - the Open Badges team is currently working on a new federated backpack, so watch this space for developments on that!
 
 ## Account Settings
 
