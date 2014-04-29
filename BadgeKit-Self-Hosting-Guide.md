@@ -1,6 +1,21 @@
 To use BadgeKit you can either sign up for the private beta hosted version or you can build your own BadgeKit instance using the code repos from GitHub. In this guide we will work through the process of building a BadgeKit instance to host on your own server. You may wish to start by building a local instance to acquaint yourself with the setup, pushing to the Web later. 
 
-## Before you start
+### Contents
+* [Before you Start](#before-you-start)
+* [Clone the Repos](#clone-the-repos)
+* [Set Up BadgeKit API](#set-up-badgekit-api)
+ * [BadgeKit API Database](#badgekit-api-database)
+ * [BadgeKit API Configuration](#badgekit-api-configuration)
+ * [Running BadgeKit API](#running-badgekit-api)
+* [Set Up BadgeKit](#set-up-badgekit)
+ * [BadgeKit Config](#badgekit-config)
+ * [BadgeKit Dependencies](#badgekit-dependencies)
+ * [BadgeKit Database](#badgekit-database)
+ * [Running BadgeKit](#running-badgekit)
+* [Keeping your BadgeKit Instance Updated](#keeping-your-badgekit-instance-updated)
+* [Next Steps](#next-steps)
+
+## Before you Start
 
 The BadgeKit tools use `node.js`, so if you have never used it before you might want to read up at least on the basics - don't worry if you're new to `node.js`, you really don't need to know much about it to get BadgeKit up and running. To try it out, you can set up a free account on Heroku and create the "Hello World" app in [this tutorial](https://devcenter.heroku.com/articles/getting-started-with-nodejs), which introduces you to some of the other utilities we will use in this guide, as well as getting them set up on your local environment. _These utilities include `express`, `npm` and `foreman` (included in the Heroku Toolbelt)._
 
