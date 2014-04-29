@@ -159,9 +159,13 @@ In the _Options_ section, you can configure various properties and constraints o
 
 #### <a name="types"></a>Types and Categories
 
-The Types and Categories you will see in the Options section in BadgeKit allow issuers to apply additional layers of classification to their badges. These are entirely optional and can be used to reflect your own badge issuing context.
+The types and categories you see in the BadgeKit _Options_ section allow issuers to apply additional layers of classification to their badges. These are entirely optional and can be used to reflect your own badge issuing context.
 
-As you will see from the drop-down list, the badge _Type_ is a way to define the type of skill or achievement that the badge represents. Current types include _Community_, _Skill_, _Knowledge_ and _Showcase_. The _Category_ list allows you to categorise the area of life or education to which the skill or achievement represented by the badge applies. Current categories include _Exploring Earth and Space_, _Work & Career_, _Community Action_, _Sport & Wellness_, _Design & Making_, _Media & Music_, _Performing Arts_, _Storytelling_, _Coding & Gaming_, _Numbers_ and _Zoology_. These have been developed in consultation with partner organizations and will be developed to suit an increased range of issuers on an ongoing basis.
+As you will see from the drop-down list, the badge _Type_ is a way to define the type of skill or achievement that the badge represents. Current types include _Community_, _Skill_, _Knowledge_ and _Showcase_. 
+
+The _Category_ list allows you to categorise the area of life or education to which the achievement represented by the badge applies. Current categories include _Exploring Earth and Space_, _Work & Career_, _Community Action_, _Sport & Wellness_, _Design & Making_, _Media & Music_, _Performing Arts_, _Storytelling_, _Coding & Gaming_, _Numbers_ and _Zoology_. 
+
+The types and categories have been defined in consultation with partner organizations and will be developed to suit an increased range of issuers on an ongoing basis.
 
 Now let's look at the _Criteria_ tab.
 
