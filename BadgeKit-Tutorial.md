@@ -10,7 +10,27 @@ If you're a developer and want to work with BadgeKit, see the following resource
 
 The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary) provides clear definitions of any badging terms you are unsure of. For answers to some Frequently Asked Questions about BadgeKit, visit the [BadgeKit Help section](https://badgekit.org/help).
 
-## Login
+### Contents
+* [Login](#login)
+* [Badges](#Badges)
+ * [Templates](#templates)
+ * [Drafts](#drafts)
+ * [Published](#published)
+ * [Archived](#archived)
+ * [Create New](#create)
+* [Editing Badges](#editing)
+ * [Description](#description)
+ * [Options](#options)
+   * [Types and Categories](#types)<sup><em>NEW</em></sup>
+ * [Criteria](#criteria)
+ * [Visual](#visual)<sup><em>NEW</em></sup>
+* [Applications](#applications)
+ * [Pending](#pending)
+ * [Review](#review)<sup><em>NEW</em></sup>
+* [Account Settings](#account)<sup><em>NEW</em></sup>
+* [Help](#help)
+
+## <a name="login"></a>Login
 
 Login to BadgeKit to begin. When you click Log In you will be prompted to sign in using Mozilla Persona - if you do not have a [Persona](http://www.mozilla.org/en-US/persona/) account, create one now.
 
@@ -22,7 +42,7 @@ Using the menu items, you can manage badges and applications, access help inform
 
 ![BadgeKit Badges Menu](https://cloud.githubusercontent.com/assets/6666370/2757252/e0b08f30-c982-11e3-9bd7-3635ac66a71d.png)
 
-## Badges
+## <a name="badges"></a>Badges
 
 The Badges menu provides quick links to badge templates and drafts, published badges and archived badges. You can start creating a new draft badge or template straight away. Notice that in each part of the directory, you can sort your badges in various ways to help find what you are looking for.
 
@@ -32,7 +52,7 @@ As you will see throughout this tutorial, BadgeKit models both badge templates a
 
 Navigate to your badge _Templates_. 
 
-### Templates
+### <a name="templates"></a>Templates
 
 <img src="https://f.cloud.github.com/assets/53411/2347702/998b4f8e-a54f-11e3-9da8-4fcda45a6d39.png" alt="Templates" width="200px"/>
 
@@ -52,7 +72,7 @@ Later we will look at badge editing in more detail.
 
 Now let's look at draft badges - use the _Badges_ menu to browse yours now.
 
-### Drafts
+### <a name="drafts"></a>Drafts
 
 <img src="https://f.cloud.github.com/assets/53411/2347703/998b8756-a54f-11e3-8637-7b212f79b0b7.png" alt="Drafts" width="200px"/>
 
@@ -70,7 +90,7 @@ You will see some initial draft badges in the Drafts section in BadgeKit. Here y
 
 Now browse to _Published_ badges using the menu.
 
-### Published
+### <a name="published"></a>Published
 
 <img src="https://f.cloud.github.com/assets/53411/2347704/998cd3a4-a54f-11e3-8d16-ce0e2573542b.png" alt="Published" width="200px"/>
 
@@ -88,7 +108,7 @@ The share option will provide you with linking or embedding code for the badge. 
 
 Navigate to your _Archived_ badges.
 
-### Archive
+### <a name="archived"></a>Archived
 
 <img src="https://f.cloud.github.com/assets/53411/2347705/998ce858-a54f-11e3-8fe6-cb49c110369d.png" alt="Archived" width="200px"/>
 
@@ -100,13 +120,13 @@ When you archive a published badge, you can continue to access the data associat
 
 Notice the _Create New_ option in the Badges menu - you can also use this to create a new badge at any time.
 
-### Create New
+### <a name="create"></a>Create New
 
 Whether you create a new draft badge, edit a draft badge or work on a template, you will see the same broad categories in which you define your badge elements. Let's look at these sections in more detail now.
 
 You may find it easiest to start by editing an existing template, as some of the fields will already be filled in.
 
-## Editing Badges
+## <a name="editing"></a>Editing Badges
 
 You can give a name to each draft badge or template you work on. BadgeKit will save your edits as you work. Once you are happy with the content of a draft badge, you can _Publish_ straight from the editing area.
 
@@ -118,7 +138,7 @@ If you need any additional guidance on any of the badge creation fields, refer t
 
 Let's look at each of these in turn, starting with the badge _Description_.
 
-### Description
+### <a name="description"></a>Description
 
 ![Badge Description Editing](https://cloud.githubusercontent.com/assets/6666370/2821530/216b02c4-cf07-11e3-880f-0f158800b773.png)
 
@@ -131,15 +151,21 @@ Description fields provide information about what a badge represents. The Descri
 
 Next switch to the _Options_ tab.
 
-### Options
+### <a name="options"></a>Options
 
 ![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/2821403/a83d10aa-cf05-11e3-9309-bbd1de5e8e12.png)
 
-In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates for the badge, as well as selecting from a predefined set of types and categories. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
+In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates for the badge, as well as selecting types and categories. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
+
+#### <a name="types"></a>Types and Categories
+
+The Types and Categories you will see in the Options section in BadgeKit allow issuers to apply additional layers of classification to their badges. These are entirely optional and can be used to reflect your own badge issuing context.
+
+As you will see from the drop-down list, the badge _Type_ is a way to define the type of skill or achievement that the badge represents. Current types include _Community_, _Skill_, _Knowledge_ and _Showcase_. The _Category_ list allows you to categorise the area of life or education to which the skill or achievement represented by the badge applies. Current categories include _Exploring Earth and Space_, _Work & Career_, _Community Action_, _Sport & Wellness_, _Design & Making_, _Media & Music_, _Performing Arts_, _Storytelling_, _Coding & Gaming_, _Numbers_ and _Zoology_. These have been developed in consultation with partner organizations and will be developed to suit an increased range of issuers on an ongoing basis.
 
 Now let's look at the _Criteria_ tab.
 
-### Criteria
+### <a name="criteria"></a>Criteria
 
 ![Badge Criteria Editing](https://cloud.githubusercontent.com/assets/6666370/2821431/2b561eb4-cf06-11e3-97b7-5e0a06fded39.png)
 
@@ -159,7 +185,7 @@ You can define milestones for badge earners. When an earner successfully acquire
 -->
 Last but not least, let's look at designing the _Visual_ aspect of a badge.
 
-### Visual
+### <a name="visual"></a>Visual
 
 ![Badge Visual Editing](https://cloud.githubusercontent.com/assets/6666370/2820846/f171506c-cefe-11e3-8d0b-6879708f3c3d.png)
 
@@ -205,7 +231,7 @@ When you navigate back to the directory for badge _Drafts_, you will see a previ
 
 ![Badge Design Directory](https://cloud.githubusercontent.com/assets/6666370/2820838/f1527246-cefe-11e3-9e11-2c3cbff15cbc.png)
 
-## Applications
+## <a name="applications"></a>Applications
 
 Once a badge is published, people will be able to apply for it. You can review badge applications within BadgeKit using the _Applications_ menu.
 
@@ -213,7 +239,7 @@ Badges you publish are made available for listing on your own site via the Badge
 
 To access any outstanding badge applications, choose _Pending_.
 
-### Pending
+### <a name="pending"></a>Pending
 
 ![BadgeKit Applications Menu](https://cloud.githubusercontent.com/assets/6666370/2780166/e9d213a4-cb03-11e3-84ec-47c0c3eda779.png)
 
@@ -222,6 +248,8 @@ Assessors can review badge applications in BadgeKit, viewing evidence and rubric
 What a BadgeKit user sees in the _Applications_ section depends on their account settings. Users can see applications for whatever systems, issuers or programs they have been granted permissions for. The pending application list displays each badge name, together with a link to its details, and links to any outstanding applications for it.
 
 ![Pending Applications](https://cloud.githubusercontent.com/assets/6666370/2820593/f9aab988-cefb-11e3-8615-9171695fc509.png)
+
+### <a name="review"></a>Review
 
 Clicking a user application in the badge list will take you to the review section of BadgeKit. The first page displays the badge description. You can see the user email address at all times while reviewing. BadgeKit will save the review automatically if you leave the page idle.
 
@@ -253,7 +281,7 @@ The earner can then click to accept the badge, at which point the issuer site ag
 
 As you can see from the example email, a typical follow-up task is offering to let the earner push their new badge to their backpack - the Open Badges team is currently working on a new federated backpack, so watch this space for developments on that!
 
-## Account Settings
+## <a name="account"></a>Account Settings
 
 The login/account menu lets you configure your account settings and log out of BadgeKit. If you browse to your _Settings_, you will see that you can manage BadgeKit user accounts.
 
@@ -269,7 +297,7 @@ You can also configure permissions for each user within their System context - u
 
 ![User Permissions](https://cloud.githubusercontent.com/assets/6666370/2793653/958beb6e-cbe2-11e3-9a2f-4cfc80aebd1c.png)
 
-## Help
+## <a name="help"></a>Help
 
 Navigate to the _Help_ section in BadgeKit for additional information. Support is available through a variety of channels, just choose the option that suits you best!
 
