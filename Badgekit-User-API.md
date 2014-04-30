@@ -9,7 +9,7 @@ The endpoints are:
 
 Requests should be sent as `application/json`.
 
-```
+```json
 HTTP/1.1
 
 Content-Type: application/json
@@ -31,7 +31,7 @@ Notes:
 
 The auth parameter of the request should be encoded as a JWT token using the BadgeKit User API's secret (note that this is NOT the same as BadgeKit API's secrets). Supported algorithms are HS256, HS384, HS512 and RS256. The decoded JWT should be structured as follows:
 
-```
+```json
 {
   "prn": {
     "email": "edogg@example.org",
