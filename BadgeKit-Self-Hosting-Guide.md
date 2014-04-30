@@ -84,11 +84,15 @@ This would apply to the root user if you are testing locally - replace "root" wi
 
 Your system should start MySQL. You can then create the new database (or use an existing database) using the following:
 
-`CREATE DATABASE badgekitapi;`
+```sql
+CREATE DATABASE badgekitapi;
+```
 
 Give the database a name of your choice - you will need to use the name later. Now tell MySQL we are working with the new database:
 
-`use badgekitapi`
+```sql
+use badgekitapi
+```
 
 Remember to replace the name with the one you chose. 
 
@@ -125,7 +129,9 @@ Now we can instantiate the database with the structure in the schema:
 
 If necessary, include the host name (for a remote app), replace "root" with your username, "pwd" with your password and "badgekitapi" with your database name. Once the SQL executes, you should be able to check your database content as follows:
 
-`show tables;`
+```sql
+show tables;
+```
 
 You should see the tables listed in the schema. 
 
@@ -133,7 +139,9 @@ You should see the tables listed in the schema.
 
 Before we finish with the database, we need to add something to the _systems_ table. BadgeKit needs at least one system to work with, so insert it now using the following structure:
 
-`INSERT INTO systems (slug, name, url) VALUES ('badgekit', 'Your System', 'http://localhost:3000');`
+```sql
+INSERT INTO systems (slug, name, url) VALUES ('badgekit', 'Your System', 'http://localhost:3000');
+```
 
 Replace the values for name and URL - the name should be your main badge issuing system name, which may be the name of your organization. For an overview of how BadgeKit models the issuing bodies in a badging application, see the [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary#system). You can now exit from the database:
 
@@ -243,7 +251,7 @@ Once you have your environment variables set in the file, you can source it as f
 
 The configs will now be used when you run BadgeKit - you will need to do this whenever you run the app locally. To set your app configuration with a `config.json` file instead of environment variables, you can use the following structure:
 
-```
+```json
 {
 	"COOKIE_SECRET": "agoodsecret",
 	"PORT": "3000",
@@ -292,11 +300,15 @@ The BadgeKit app itself also has a database, so let's create it now - remember t
 
 Create the database:
 
-`create database badgekit;`
+```sql
+CREATE DATABASE badgekit;
+```
 
 The name should match what you set in the config. Tell your system to use this new database:
 
-`use badgekit`
+```sql
+use badgekit
+```
 
 Exit from the database for now:
 
@@ -308,7 +320,9 @@ We are going to use a slightly different method to set this database up, using m
 
 You can see `db-migrate` in the `openbadges-badgekit` `bin` directory, so should be able to run this command from the app's root directory. Your system should now make the necessary changes to get the database set up. You can check by going back into MySQL and running:
 
-`show tables;`
+```sql
+show tables;
+```
 
 ![Database Tables](https://cloud.githubusercontent.com/assets/6666370/2615950/8b8125e0-bc00-11e3-8e46-587c174bd1ae.png)
 
