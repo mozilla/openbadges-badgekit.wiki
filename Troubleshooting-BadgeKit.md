@@ -30,7 +30,7 @@ Additionally, if you plan on using the [User API](https://github.com/mozilla/ope
 
 If you're specifying your configurations for BadgeKit as environment variables in a file, make sure you source the file before you attempt to run the app. You can do this as follows:
 
-```
+```sh
 source env_file
 ```
 
@@ -42,7 +42,7 @@ _At the moment BadgeKit config is only pulled from `config.json` or the environm
 
 After cloning the BadgeKit repos (or updating them from GitHub), make sure you install dependencies before you attempt to run. You can do this using the Node Package Manager by running the following in the repo directory:
 
-```
+```sh
 npm install
 ```
 
@@ -52,7 +52,7 @@ If you see any errors installing dependencies, you will need to resolve them bef
 
 If you're having trouble logging in with Persona, you may need to alter the syntax you use in the BadgeKit `ACCESS_LIST` config. For example, in some environments you need to escape certain characters, as in:
 
-```
+```sh
 "ACCESS_LIST": [\"\^you@yourdomain.com\$\"]
 ```
 
