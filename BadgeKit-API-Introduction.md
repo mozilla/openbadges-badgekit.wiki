@@ -87,8 +87,10 @@ BadgeKit therefore supports the following processes:
 
 * issuing badges directly
 * creating claim codes*
-* earners entering claim codes to receive a badge
+* submitting claim codes to receive a badge
+ * issuer sites can issue using claim codes via the API
 * reviewing earner applications for badges
+ * issuer sites can plug into the API to issue following application review
 * storing and viewing application evidence.
 
 *_Claim codes can optionally be multi-use or single use._
