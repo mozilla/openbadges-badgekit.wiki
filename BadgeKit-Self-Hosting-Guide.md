@@ -38,11 +38,15 @@ _Note: You can use the BadgeKit API without BadgeKit, but BadgeKit needs the API
 
 Clone the BadgeKit API repo into your new directory using:
 
-`git clone https://github.com/mozilla/badgekit-api.git`
+```sh
+git clone https://github.com/mozilla/badgekit-api.git
+```
 
 This will copy the repo into your directory. Do the same for the BadgeKit repo:
 
-`git clone https://github.com/mozilla/openbadges-badgekit.git`
+```sh
+git clone https://github.com/mozilla/openbadges-badgekit.git
+```
 
 You will see that your new directory now contains two folders for the two repos - we will be using some of the files in the repos, and adding to them, as we go.
 
@@ -68,7 +72,9 @@ If you would like to understand more about how the BadgeKit tools were developed
 
 Let's get the BadgeKit API set up first. Navigate to the `badgekit-api` directory in your terminal. The utility has a set of dependencies you will need to install - use the following command:
 
-`npm install`
+```sh
+npm install
+```
 
 You should see the dependencies being installed - if you encounter any errors you will need to address them before you can continue. You can see the dependencies in the `package.json` file in the `badgekit-api` directory.
 
@@ -78,7 +84,9 @@ Now we can create the BadgeKit API database. In your `badgekit-api` directory yo
 
 You will need your login details for MySQL - use them in the following command:
 
-`mysql --user=root --password=pwd`
+```sh
+mysql --user=root --password=pwd
+```
 
 This would apply to the root user if you are testing locally - replace "root" with a username you use for MySQL access and replace "pwd" with your MySQL password for the specified user.
 
@@ -121,11 +129,15 @@ Remember to replace the name with the one you chose.
 
 Exit the database for the moment:
 
-`exit;`
+```sql
+exit;
+```
 
 Now we can instantiate the database with the structure in the schema:
 
-`mysql --user=root --password=pwd badgekitapi < schema.sql`
+```sh
+mysql --user=root --password=pwd badgekitapi < schema.sql
+```
 
 If necessary, include the host name (for a remote app), replace "root" with your username, "pwd" with your password and "badgekitapi" with your database name. Once the SQL executes, you should be able to check your database content as follows:
 
@@ -145,13 +157,15 @@ INSERT INTO systems (slug, name, url) VALUES ('badgekit', 'Your System', 'http:/
 
 Replace the values for name and URL - the name should be your main badge issuing system name, which may be the name of your organization. For an overview of how BadgeKit models the issuing bodies in a badging application, see the [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary#system). You can now exit from the database:
 
-`exit;`
+```sql
+exit;
+```
 
 ### BadgeKit API Configuration
 
 The last thing we need to do to get the BadgeKit API running is set up some environment variables. You can use the `foreman` utility to read these from a file when the app runs (this also works if you are pushing your BadgeKit instance to Heroku). Create a file in your `badgekit-api` directory, naming it ".env" and entering the variables as follows:
 
-```
+```sh
 DB_HOST=localhost
 DB_NAME=badgekitapi
 DB_PASSWORD=yourpassword
@@ -181,11 +195,13 @@ If you use `foreman` to start the API, these environment variables will be used 
 
 You should now be ready to run your BadgeKit API as follows:
 
-`foreman start`
+```sh
+foreman start
+```
 
 You should see an indicator that looks something like this (for running locally):
 
-```
+```sh
 12:07:01 web.1  | started with pid 3972
 12:07:05 web.1  | badgekit-api listening at http://0.0.0.0:8080
 ```
@@ -221,7 +237,7 @@ Now that BadgeKit API is up and running you can get the BadgeKit app set up. Bac
 
 Let's start by setting the config details for when BadgeKit runs - we can do this either by creating a `config.json` file or by setting environment variables (you could alternatively pass them in on the command line when you start the app). You can see more details on the configuration in the [BadgeKit repo](https://github.com/mozilla/openbadges-badgekit). You should choose a config option that suits your needs and environment - the following demonstrates preparing the variables in a file, for example named "env_local", saved in the root `openbadges-badgekit` directory:
 
-```
+```sh
 export COOKIE_SECRET=agoodsecret
 export PORT=3000
 export OPENBADGER_SYSTEM=badgekit
@@ -247,7 +263,9 @@ This would reflect a local instance of BadgeKit.
 
 Once you have your environment variables set in the file, you can source it as follows in your terminal:
 
-`source env_local`
+```sh
+source env_local
+```
 
 The configs will now be used when you run BadgeKit - you will need to do this whenever you run the app locally. To set your app configuration with a `config.json` file instead of environment variables, you can use the following structure:
 
@@ -288,7 +306,9 @@ Alter the values to suit your own setup and save the file in the root of your `o
 
 Now install the dependencies as we did with the BadgeKit API:
 
-`npm install`
+```sh
+npm install
+```
 
 Your dependencies should install - again, if you encounter any errors you will need to address them before continuing.
 
@@ -296,7 +316,9 @@ Your dependencies should install - again, if you encounter any errors you will n
 
 The BadgeKit app itself also has a database, so let's create it now - remember that we set the database name when we defined the config/ environment variables. Log into MySQL with your own username and password:
 
-`mysql --user=root --password=pwd`
+```sh
+mysql --user=root --password=pwd
+```
 
 Create the database:
 
@@ -312,11 +334,15 @@ use badgekit
 
 Exit from the database for now:
 
-`exit;`
+```sql
+exit;
+```
 
 We are going to use a slightly different method to set this database up, using migrations (to let the database update with schema changes):
 
-`bin/db-migrate up`
+```sh
+bin/db-migrate up
+```
 
 You can see `db-migrate` in the `openbadges-badgekit` `bin` directory, so should be able to run this command from the app's root directory. Your system should now make the necessary changes to get the database set up. You can check by going back into MySQL and running:
 
@@ -335,7 +361,9 @@ show tables;
 
 You should now be able to start BadgeKit:
 
-`foreman start`
+```sh
+foreman start
+```
 
 You should again see an indicator of the location the app is at - open BadgeKit in the browser using the URL and port number:
 
@@ -369,13 +397,13 @@ The [etherpad](https://openbadges.etherpad.mozilla.org/TechPanelMarch26) also co
 
 Cloning the BadgeKit tools from GitHub gives you a straightforward way to keep your instance updated. To update a local clone of either the BadgeKit API or the app, open a terminal and navigate to the directory storing the local copy (where you cloned to originally - `badgekit-api` or `openbadges-badgekit`). You can see if any new changes are available using:
 
-```
+```sh
 git remote show origin
 ```
 
 Your terminal should show you the master branch (as well as other existing branches) with an overview of whether your local copy is up to date. If there are new changes, you can pull them using:
 
-```
+```sh
 git pull origin master
 ```
 
@@ -385,7 +413,7 @@ _When you pull recent changes, it's worth checking for any corresponding changes
 
 Once you have your local copy of BadgeKit updated with the latest code from GitHub, you can install any outstanding dependencies as follows:
 
-```
+```sh
 npm install
 ```
 
@@ -393,7 +421,7 @@ You may also need to update your databases if the data structures have changed -
 
 When you are happy that you are up to date with the latest version of BadgeKit and have checked that your app remains functional by running a local instance with the new code, you can commit the changes and push to your remote server as follows (example for Heroku):
 
-```
+```sh
 git add .
 git commit -m "update"
 git push heroku master
