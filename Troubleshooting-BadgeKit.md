@@ -10,7 +10,7 @@ If you're having trouble running the BadgeKit app or parts of it are failing, pa
 
 When you set the BadgeKit API up, you need to add at least one system to the database. You can use the following for MySQL:
 
-```
+```sql
 INSERT INTO systems (slug, name) VALUES ('badgekit', 'Your System');
 ```
 
