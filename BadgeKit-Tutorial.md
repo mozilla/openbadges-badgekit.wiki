@@ -27,7 +27,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
  * [Pending](#pending)
  * [Review](#review)<sup><em>NEW</em></sup>
 * [Account Settings](#account-settings)<sup><em>NEW</em></sup>
-* [Help](#help)
+* [Additional Info](#additional-info)
 
 ## Login
 
@@ -300,12 +300,6 @@ You can also configure permissions for each user within their System context - u
 
 ![User Permissions](https://cloud.githubusercontent.com/assets/6666370/2793653/958beb6e-cbe2-11e3-9a2f-4cfc80aebd1c.png)
 
-## Help
+## Additional Info
 
-Navigate to the _Help_ section in BadgeKit for additional information. Support is available through a variety of channels, just choose the option that suits you best!
-
-* Post general questions in our [Community Google Groups](http://bit.ly/OBIGeneral) and post specific technical questions in our [Dev Google Group](http://bit.ly/OBIDev). 
-* Reach members of the Open Badges team directly on IRC in the #badges room. 
-* Watch our [BadgeKit webinar trainings](http://www.youtube.com/watch?v=uvz-chEpi7Q) for a full walk-through of the tools.
-* Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up.
-* Follow or tweet the Open Badges team [@OpenBadges](https://twitter.com/OpenBadges).
+Navigate to the _Help_ section in BadgeKit for additional information. Support is available through a variety of channels, just choose the option that suits you best! You may also like to watch our [BadgeKit webinar trainings](http://www.youtube.com/watch?v=uvz-chEpi7Q) for a full walk-through of the tools.
