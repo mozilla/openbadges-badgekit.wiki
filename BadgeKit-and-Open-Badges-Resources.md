@@ -137,14 +137,3 @@ You can get involved in the Open Badges projects in a number of ways (including 
 * Check out the Open Badges community site: http://community.openbadges.org/
 
  * ...and source: https://github.com/mozilla/community.openbadges.org
-
-* Join the Community Google Group: https://groups.google.com/forum/#!forum/openbadges
-
-* Join the Dev Google Group: https://groups.google.com/forum/#!forum/openbadges-dev
-
-* Chat to the Open Badges team directly on IRC in the #badges room.
-
-* Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up directly.
-
-* Follow or tweet the Open Badges team [@OpenBadges](https://twitter.com/OpenBadges).
-
