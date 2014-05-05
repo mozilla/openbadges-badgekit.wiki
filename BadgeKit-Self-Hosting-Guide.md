@@ -452,9 +452,4 @@ In the meantime, you may find the following additional resources useful:
 * [BadgeKit Introduction](https://wiki.mozilla.org/Badges/badgekit)
 * [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary)
 
-You will also find FAQs in the [Help](https://badgekit.org/help) section of BadgeKit. For additional support:
-
-* Post general questions in our [Community Google Groups](http://bit.ly/OBIGeneral) and post specific technical questions in our [Dev Google Group](http://bit.ly/OBIDev). 
-* Reach members of the Open Badges team directly on IRC in the #badges room. 
-* Email questions directly to badges@mozillafoundation.org and a member of the team will follow-up.
-* Follow or tweet the Open Badges team [@OpenBadges](https://twitter.com/OpenBadges).
+You will also find FAQs in the [Help](https://badgekit.org/help) section of BadgeKit.
