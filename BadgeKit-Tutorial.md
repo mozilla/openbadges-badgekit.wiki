@@ -139,9 +139,9 @@ Let's look at each of the sections in turn, starting with the badge _Description
 
 ### Description
 
-![Badge Description Editing](https://cloud.githubusercontent.com/assets/6666370/2821530/216b02c4-cf07-11e3-880f-0f158800b773.png)
+![Badge Description Editing](https://cloud.githubusercontent.com/assets/6666370/2987148/103a08dc-dc4b-11e3-8e07-657975f6c2c3.png)
 
-Description fields provide information about what a badge represents. The Description fields include: the badge issuer; a short tagline-style description; a description for the badge earner; a description for the badge consumer.
+Description fields provide information about what a badge represents. The Description fields include: the badge issuer; a short tagline-style description; tags for keywords related to the badge; a description for the badge earner; a description for the badge consumer.
 
 *Notes on description fields*:
 
@@ -299,6 +299,16 @@ Select _System Users_, _Issuer Users_ or _Program Users_ to manage accounts and 
 You can also configure permissions for each user within their System context - users can draft, publish and review.
 
 ![User Permissions](https://cloud.githubusercontent.com/assets/6666370/2793653/958beb6e-cbe2-11e3-9a2f-4cfc80aebd1c.png)
+
+## Account Context
+
+When you are logged into BadgeKit, what you see will depend on your current context. For example, if the same login gives you access to more than one system, issuer or program, you can toggle between them using the control at the top of BadgeKit. 
+
+![System Context](https://cloud.githubusercontent.com/assets/6666370/2987251/30ff8d98-dc4c-11e3-8184-04160e59c95f.png)
+
+This lets you browse badges and applications for particular systems, issuers and programs.
+
+![Context Switching](https://cloud.githubusercontent.com/assets/6666370/2987260/475474be-dc4c-11e3-813c-1c4770a147fb.png)
 
 ## Additional Info
 
