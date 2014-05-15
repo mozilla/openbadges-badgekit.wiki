@@ -27,6 +27,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
  * [Pending](#pending)
  * [Review](#review)<sup><em>NEW</em></sup>
 * [Account Settings](#account-settings)<sup><em>NEW</em></sup>
+* [Account Context](#account-context)<sup><em>NEW</em></sup>
 * [Additional Info](#additional-info)
 
 ## Login
