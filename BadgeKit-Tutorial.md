@@ -22,6 +22,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
  * [Options](#options)
    * [Types and Categories](#types-and-categories)<sup><em>NEW</em></sup>
  * [Criteria](#criteria)
+ * [Milestone](#milestone)
  * [Visual](#visual)<sup><em>NEW</em></sup>
 * [Applications](#applications)
  * [Pending](#pending)
@@ -130,9 +131,7 @@ You may find it easiest to start by editing an existing template, as some of the
 
 You can give a name to each draft badge or template you work on. BadgeKit will save your edits as you work. Once you are happy with the content of a draft badge, you can _Publish_ straight from the editing area.
 
-A badge includes several ingredients. As you can see, BadgeKit divides the parts of any badge you are working on into a few broad sections: _Description_; _Options_; _Criteria_; _Visual_. You can access each of these using the tabs you see while editing.
-
-<!--_Milestone_;-->
+A badge includes several ingredients. As you can see, BadgeKit divides the parts of any badge you are working on into a few broad sections: _Description_; _Options_; _Criteria_; _Milestone_; _Visual_. You can access each of these using the tabs you see while editing.
 
 The information displayed throughout the editing area provides additional guidance on the data items that make up a finished badge.
 
@@ -140,7 +139,7 @@ Let's look at each of the sections in turn, starting with the badge _Description
 
 ### Description
 
-![Badge Description Editing](https://cloud.githubusercontent.com/assets/6666370/2987148/103a08dc-dc4b-11e3-8e07-657975f6c2c3.png)
+![Badge Description Editing](https://cloud.githubusercontent.com/assets/6666370/3014237/45f25526-df55-11e3-8ddb-0cf3276cd116.png)
 
 Description fields provide information about what a badge represents. The Description fields include: the badge issuer; a short tagline-style description; tags for keywords related to the badge; a description for the badge earner; a description for the badge consumer.
 
@@ -153,7 +152,7 @@ Next switch to the _Options_ tab.
 
 ### Options
 
-![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/2821403/a83d10aa-cf05-11e3-9309-bbd1de5e8e12.png)
+![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/3014249/8572c118-df55-11e3-9001-38c7ca13ba16.png)
 
 In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates for the badge, as well as selecting types and categories. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
 
@@ -171,27 +170,35 @@ Now let's look at the _Criteria_ tab.
 
 ### Criteria
 
-![Badge Criteria Editing](https://cloud.githubusercontent.com/assets/6666370/2821431/2b561eb4-cf06-11e3-97b7-5e0a06fded39.png)
+![Badge Criteria Editing](https://cloud.githubusercontent.com/assets/6666370/3014260/baef6684-df55-11e3-873b-2c22af3001f0.png)
 
 The _Criteria_ for a badge define the requirements for earning it. The criteria you enter may be viewed by potential applicants and by reviewers assessing applications for the badge. 
 
 You can specify the evidence applicants must submit in order to apply for the badge. You can include notes for assessors to help them when they review applications. You can also include links to align with educational standards related to the badge, or rubric material relevant to the badge's assessment. 
 
 Use the drop-down list to configure the number of criteria items you want to define for a badge and define whether or not each item is required to earn the badge.
-<!--
+
 Next switch to the _Milestone_ tab.
 
 ### Milestone
 
-![Badge Milestones](https://f.cloud.github.com/assets/6666370/2326391/5cad5e90-a3e2-11e3-9ea0-c6cceed2101f.png)
+![Badge Editing Milestone](https://cloud.githubusercontent.com/assets/6666370/3014290/1d80aa88-df56-11e3-92c9-be242474dd97.png)
 
 You can define milestones for badge earners. When an earner successfully acquires a particular set of badges, they can be automatically issued a milestone badge. This allows you to acknowledge higher-level experiences and skills. Conversely, a milestone badge allows you to create smaller, more granular badges that culminate in this badge. 
--->
+
+In BadgeKit, select the _Yes_ radio button to classify a draft as a milestone badge. The editor will then present a field in which you can specify how many badges are required to earn this milestone badge. You can then click the + button to choose existing badges which will count towards this milestone badge.
+
+![Milestone Badge Chooser](https://cloud.githubusercontent.com/assets/6666370/3014311/78772b7e-df56-11e3-84af-89e91d7a1c0a.png)
+
+Select badges using the checkbokes that appear next to them in the list. Closing the pop-up will show the badges you selected within the _Milestone_ section of the editor.
+
+![BadgeKit Milestone Editing](https://cloud.githubusercontent.com/assets/6666370/3014358/fff840c4-df56-11e3-8427-e2c52a64c37b.png)
+
 Last but not least, let's look at designing the _Visual_ aspect of a badge.
 
 ### Visual
 
-![Badge Visual Editing](https://cloud.githubusercontent.com/assets/6666370/2820846/f171506c-cefe-11e3-8d0b-6879708f3c3d.png)
+![Badge Visual Editing](https://cloud.githubusercontent.com/assets/6666370/3014373/3fb02e16-df57-11e3-8380-86027c86ff10.png)
 
 BadgeKit includes the tools to design a new badge from scratch by combining various visual elements - we've made it easy to create an effective, eye-catching badge, so you don't need to be an expert designer! However, if you do have a badge design prepared outside of BadgeKit that you want to use, you can upload it (images should be in PNG format, ideally 90 pixels wide).
 
@@ -229,7 +236,7 @@ Finally, the _Branding_ tab allows organizations (such as cities) to assert cons
 
 If you want to start your badge design over again, just click the _Clear Design_ button. To save your design, choose _Save and Exit_. As with all other aspects of your badge, you can return to work on the design anytime until you're ready to publish.
 
-![Badge Design Preview](https://cloud.githubusercontent.com/assets/6666370/2820839/f15f6bfe-cefe-11e3-87a5-fb4cc9b11eab.png)
+![Badge Design Preview](https://cloud.githubusercontent.com/assets/6666370/3014414/bbedc678-df57-11e3-9666-ce934956e91e.png)
 
 When you navigate back to the directory for badge _Drafts_, you will see a preview of your design in the listing.
 
