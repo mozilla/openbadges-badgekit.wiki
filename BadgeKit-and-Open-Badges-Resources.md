@@ -86,6 +86,9 @@ https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction
 The guide to using BadgeKit API takes you through the steps you need to get started accessing the API endpoints:
 https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API
 
+Overview of how assessment works with BadgeKit:
+https://github.com/mozilla/openbadges-badgekit/wiki/Assessment-with-BadgeKit
+
 If you want to create a self-hosted instance of BadgeKit, see the guide:
 https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide
 
