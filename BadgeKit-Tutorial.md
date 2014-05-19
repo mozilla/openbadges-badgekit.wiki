@@ -22,7 +22,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
  * [Options](#options)
    * [Types and Categories](#types-and-categories)<sup><em>NEW</em></sup>
  * [Criteria](#criteria)
- * [Milestone](#milestone)
+ * [Milestone](#milestone)<sup><em>NEW</em></sup>
  * [Visual](#visual)<sup><em>NEW</em></sup>
 * [Applications](#applications)
  * [Pending](#pending)
