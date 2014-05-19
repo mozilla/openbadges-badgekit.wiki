@@ -181,7 +181,7 @@ Here is an example of what the response JSON might look like:
 }
 ```
 
-As you can see, a badge consists of an image and a range of data items. For more information about badge metadata, see the [Assertion Documentation](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md). For a step-by-step guide to using the API endpoints, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API).
+As you can see, a badge consists of an image and a range of data items. For more information about badge metadata, see the [Assertion Documentation](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md). For a step-by-step guide to using the API endpoints, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API). For an explanation of how assessment works in BadgeKit, see [Assessment with BadgeKit](https://github.com/mozilla/openbadges-badgekit/wiki/Assessment-with-BadgeKit).
 
 ## More help is on the way!
 
