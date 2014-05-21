@@ -250,6 +250,7 @@ export DATABASE_PASSWORD=yourpassword
 export DATABASE_DATABASE=badgekit
 export PERSONA_AUDIENCE=http://localhost:3000
 export API_SECRET=jj54a590432qjj
+export BRANDING=abc
 export ACCESS_LIST=[\"\^you@yourdomain.com\$\"]
 ```
 
@@ -259,6 +260,7 @@ This would reflect a local instance of BadgeKit.
 * Set the database username and password to match yours - we will be creating the database soon, so choose the name you want to use for it and set it as `DATABASE_DATABASE`. 
 * BadgeKit uses [Persona](https://www.mozilla.org/en-US/persona/) to manage user account login, for security you need to set the URL that your BadgeKit app is going to run on as `PERSONA_AUDIENCE`. 
 * `API_SECRET` should be a random string.  This is a shared secret used to add or delete Badgekit users without having to log into the site (see the [User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API) for more info).
+* `BRANDING` is an optional short string you can use to add branding to badge ribbons in the visual design tool.
 * In the `ACCESS_LIST` array you can use regular expressions to set email addresses for users who will be able to login as soon as the app runs. You may need to alter the use of escape characters in the email address regular expression array for your system to parse it reliably. _The access list is primarily useful for development and testing - you can set up user accounts using the database._
 
 Once you have your environment variables set in the file, you can source it as follows in your terminal:
@@ -283,6 +285,7 @@ The configs will now be used when you run BadgeKit - you will need to do this wh
 	"DATABASE_DATABASE": "badgekit",
 	"PERSONA_AUDIENCE": "http://localhost:3000",
 	"API_SECRET": "jj54a590432qjj",
+	"BRANDING": "abc",
 	"ACCESS_LIST": ["^you@yourdomain.com$"]
 }
 ```
