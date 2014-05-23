@@ -7,12 +7,15 @@ The glossary is split into: [nouns/ adjectives](#badges) and [verbs](#badging). 
 
 <a name="actions"></a>**Actions**
 
-In BadgeKit, you can carry out various actions on [published](#publish) badges, you can:
+In BadgeKit, you can carry out various actions on badges and templates, you can:
 * [review](#review) [applications](#application) for the badge
 * [issue](#issue) the badge by email or [claim code](#claim-code)
 * view claim codes
+* edit the badge
 * copy the content of the badge into a new [draft](#draft)
-* [archive](#archive) the badge.
+* [archive](#archive) the badge
+* delete the badge.
+The visible actions are determined by the [state](#state) of the badge or template you are viewing.
 
 <a name="active"></a>**Active**
 
@@ -63,7 +66,7 @@ BadgeKit is a set of tools to make it easier for organizations to work with Open
  * The BadgeKit API lets issuer sites respond to events/ state changes that take place in BadgeKit, so that the issuer can customize the experience their badge earning community has, as well as handling the data for their own badge earners.
 
 BadgeKit can be used in two ways:
-* You can sign up for the private beta hosted service at [BadgeKit.org](http://badgekit.org).
+* The private beta hosted service at [BadgeKit.org](http://badgekit.org) (sign-up has now ended).
 * You can host BadgeKit on your own server - the code is all on [GitHub](https://github.com/mozilla/openbadges-badgekit).
 
 <a name="claim-code"></a>**Claim code**
@@ -197,6 +200,7 @@ A collection of issuers, programs and badges connected by a plan/ goal/ idea
 * A system can have multiple [issuers](#issuer), with each issuer potentially issuing badges under multiple [programs](#program).
 * A server running BadgeKit could cater to one or more systems.
 * An example system could be a city running an education project in which various institutions act as issuers, e.g. "Chicago Summer of Learning" which could include multiple issuers such as "Chicago Public Libary", which could have multiple programs including "Rahm's Readers".
+* BadgeKit users are given permissions for particular systems - users with access to more than one system can toggle between system contexts using the control at the top of the page whenever logged in.
 
 <a name="tags"></a>**Tags**
 
@@ -211,6 +215,7 @@ A generic [badge](#badge) used to initiate a new [draft](#draft) badge - you can
 * Templates can include all and only the fields you want to re-use, unlike a finished badge in which the data must be complete.
 * A template, like a draft, can be saved in any state of completion.
 * When you use a template, BadgeKit creates a new draft badge.
+* You can share templates between systems, by copying the share URL in the Action section for a template, then copying it into the templates directory for another system.
 
 <a name="time"></a>**Time**
 
