@@ -123,7 +123,9 @@ As you can see, you can also carry out various _Actions_ on a published badge.
 
 You can issue the badge, copy its content into a new draft badge or archive it. _When a badge is published, you can no longer edit it. BadgeKit will continue to save badges you work on as drafts until you publish, so you can work on them at a pace that suits you. If you want to create a slightly different badge based on a published badge, you can copy it into a new draft and make your changes there, before publishing the new badge._
 
-The share option will provide you with linking or embedding code for the badge. Copying a badge will start a new draft initially populated with the content of the current badge. You can archive a badge if you no longer want it to be issued.
+Copying a badge will start a new draft initially populated with the content of the current badge. You can archive a badge if you no longer want it to be issued.
+
+The _Issue by Email_ option allows you to issue a badge directly to an earner email address. When you issue a badge in this way, BadgeKit will create a new badge instance associated with the earner email. __Note that BadgeKit will not communicate with the earner when you issue a badge. The BadgeKit API will send notification to the issuer webhook when the badge is issued, including the badge assertion URL. At this point you can communicate with the earner in a manner of your choosing.__
 
 Navigate to your _Archived_ badges.
 
