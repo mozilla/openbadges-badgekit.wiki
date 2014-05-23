@@ -1,6 +1,6 @@
 BadgeKit supports various parts of the badging process, from creating badges to assessing applications for them and ultimately issuing them. Badge creation is made easy using templates and drafts, so you can work on badges at your own pace and involve colleagues in the process. Assessors can review badge applications and make awarding decisions by referring to badge criteria or rubrics.
 
-This tutorial is aimed at helping people to use the BadgeKit app (using a self-hosted instance or hosted private beta account) - sign up to request access to the private beta at [BadgeKit.org](http://badgekit.org). The app provides an admin user interface for badge issuing personnel (i.e. people who create and assess badges).
+This tutorial is aimed at helping people to use the BadgeKit app (using a self-hosted instance or hosted private beta account) at [BadgeKit.org](http://badgekit.org). The app provides an admin user interface for badge issuing personnel (i.e. people who create and assess badges).
 
 If you're a developer and want to work with BadgeKit, see the following resources:
 * [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide)
