@@ -79,6 +79,8 @@ BadgeKit facilitates collaborative badging - a key feature in this regard is the
 
 ![Share Action](https://cloud.githubusercontent.com/assets/6666370/3066171/a77645d4-e26e-11e3-861d-9d26372abf60.png)
 
+_From the Action tab you can also edit, use or delete the template._
+
 You will see a URL you can copy to import the template into a different system. Once you have copied the URL, switch systems, selecting the one you want to import the template into. Once in the other system, navigate to the _Templates_ directory again. You will see the _Import a template_ button near the top of the directory:
 
 ![Import Template Button](https://cloud.githubusercontent.com/assets/6666370/3066196/31408a2c-e26f-11e3-8c1b-b35cfbfc2cd4.png)
@@ -106,6 +108,10 @@ The following diagram represents the badge creation process in BadgeKit, from te
 _You do not need to follow this badge creation process - you can alternatively publish a new badge from a template or start a new draft badge without a template._
 
 You will see some initial draft badges in the Drafts section in BadgeKit. Here you can _View_ and _Edit_ draft badges, or create a new draft by clicking _Start_.
+
+Notice that in the directory, or when you choose _View_ for a template, draft or published badge you can access various _Actions_. Actions for draft badges include _Edit_, _Publish_ and _Delete_.
+
+![Draft Actions](https://cloud.githubusercontent.com/assets/6666370/3069248/f900308e-e298-11e3-80cb-33fbda33d7b3.png)
 
 Now browse to _Published_ badges using the menu.
 
