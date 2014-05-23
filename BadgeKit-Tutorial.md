@@ -14,6 +14,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
 * [Login](#login)
 * [Badges](#badges)
  * [Templates](#templates)
+   * [Sharing](#sharing)<sup><em>NEW</em></sup>
  * [Drafts](#drafts)
  * [Published](#published)
  * [Archived](#archived)
@@ -38,7 +39,7 @@ Login to BadgeKit to begin. When you click Log In you will be prompted to sign i
 
 ![BadgeKit Directory Templates](https://cloud.githubusercontent.com/assets/6666370/2821480/a90b8344-cf06-11e3-8e7e-8823750f5a0c.png)
 
-Once logged in you will see your BadgeKit directory. Here you can access your badges, including drafts and templates. Initially you will see some sample templates.
+Once logged in you will see your BadgeKit directory. Here you can access your badges, including drafts and templates.
 
 Using the menu items, you can manage badges and applications, access help information and administer your account settings.
 
@@ -71,6 +72,22 @@ When you approach the task of creating a new badge, you can either base it on an
 To create a new draft badge based on an existing template, click _Use_. You can then edit the details and save your new draft. 
 
 Later we will look at badge editing in more detail.
+
+#### Sharing
+
+BadgeKit facilitates collaborative badging - a key feature in this regard is the ability to share templates between systems. From the _Templates_ directory, click to _View_ a badge and switch to the _Action_ tab.
+
+![Share Action](https://cloud.githubusercontent.com/assets/6666370/3066171/a77645d4-e26e-11e3-861d-9d26372abf60.png)
+
+You will see a URL you can copy to import the template into a different system. Once you have copied the URL, switch systems, selecting the one you want to import the template into. Once in the other system, navigate to the _Templates_ directory again. You will see the _Import a template_ button near the top of the directory:
+
+![Import Template Button](https://cloud.githubusercontent.com/assets/6666370/3066196/31408a2c-e26f-11e3-8c1b-b35cfbfc2cd4.png)
+
+When you click the button a pop-up will appear - paste your share URL in there.
+
+![Import Popup](https://cloud.githubusercontent.com/assets/6666370/3066217/911eaab4-e26f-11e3-91f9-b4aaad4562ae.png)
+
+Click _Import_ and the template will now appear in your _Templates_ directory.
 
 Now let's look at draft badges - use the _Badges_ menu to browse yours now.
 
