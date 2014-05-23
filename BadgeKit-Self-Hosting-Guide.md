@@ -1,4 +1,4 @@
-To use BadgeKit you can either sign up for the private beta hosted version or you can build your own BadgeKit instance using the code repos from GitHub. In this guide we will work through the process of building a BadgeKit instance to host on your own server. You may wish to start by building a local instance to acquaint yourself with the setup, pushing to the Web later. 
+To use BadgeKit you can either access the private beta hosted version (sign-up has now ended) or you can build your own BadgeKit instance using the code repos from GitHub. In this guide we will work through the process of building a BadgeKit instance to host on your own server. You may wish to start by building a local instance to acquaint yourself with the setup, pushing to the Web later. 
 
 ### Contents
 * [Before you Start](#before-you-start)
