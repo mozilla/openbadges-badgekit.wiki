@@ -370,7 +370,7 @@ foreman start
 
 You should again see an indicator of the location the app is at - open BadgeKit in the browser using the URL and port number:
 
-![BadgeKit Running](https://cloud.githubusercontent.com/assets/6666370/2615953/8b82e2ae-bc00-11e3-8b3c-d406e6905dbc.png)
+![BadgeKit Running](https://cloud.githubusercontent.com/assets/6666370/3222968/392486d8-f01d-11e3-88bd-d22fac0ba564.png)
 
 If you see this BadgeKit is running! For testing, log in using an address that matches what you set in your access list variable. 
 
