@@ -22,8 +22,8 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
 * [Editing Badges](#editing-badges)
  * [Description](#description)
  * [Options](#options)
-   * [Types and Categories](#types-and-categories)<sup><em>NEW</em></sup>
-   * [Standards Alignment](#standards-alignment)<sup><em>NEW</em></sup>
+    * [Types and Categories](#types-and-categories)<sup><em>NEW</em></sup>
+    * [Standards Alignment](#standards-alignment)<sup><em>NEW</em></sup>
  * [Criteria](#criteria)
  * [Milestone](#milestone)<sup><em>NEW</em></sup>
  * [Visual](#visual)<sup><em>NEW</em></sup>
