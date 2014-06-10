@@ -23,6 +23,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
  * [Description](#description)
  * [Options](#options)
    * [Types and Categories](#types-and-categories)<sup><em>NEW</em></sup>
+   * [Standards Alignment](#standards-alignment)<sup><em>NEW</em></sup>
  * [Criteria](#criteria)
  * [Milestone](#milestone)<sup><em>NEW</em></sup>
  * [Visual](#visual)<sup><em>NEW</em></sup>
@@ -157,6 +158,10 @@ You may find it easiest to start by editing an existing template, as some of the
 
 You can give a name to each draft badge or template you work on. BadgeKit will save your edits as you work. Once you are happy with the content of a draft badge, you can _Publish_ straight from the editing area.
 
+![Publish Warning](https://cloud.githubusercontent.com/assets/6666370/3228733/6aaa57ce-f08a-11e3-8868-2e04f95a7677.png)
+
+_Notice that you can't edit a badge once it's published, however you can copy it into a new draft._
+
 A badge includes several ingredients. As you can see, BadgeKit divides the parts of any badge you are working on into a few broad sections: _Description_; _Options_; _Criteria_; _Milestone_; _Visual_. You can access each of these using the tabs you see while editing.
 
 The information displayed throughout the editing area provides additional guidance on the data items that make up a finished badge.
@@ -178,9 +183,9 @@ Next switch to the _Options_ tab.
 
 ### Options
 
-![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/3014249/8572c118-df55-11e3-9001-38c7ca13ba16.png)
+![Badge Options Editing](https://cloud.githubusercontent.com/assets/6666370/3228775/f5c40418-f08a-11e3-811d-3d8791c89d4c.png)
 
-In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates for the badge, as well as selecting types and categories. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
+In the _Options_ section, you can configure various properties and constraints on your badge. You can set time estimates for the badge, as well as selecting types, categories and standards. You can also optionally apply restrictions on your badge. For example, you may wish to limit how many people can earn the badge or how many times the same person can earn it.
 
 #### Types and Categories
 
@@ -192,15 +197,21 @@ The _Category_ list allows you to categorise the area of life or education to wh
 
 The types and categories have been defined in consultation with partner organizations and will be developed to suit an increased range of issuers on an ongoing basis.
 
+#### Standards Alignment
+
+Notice that you can specify standards that a badge aligns to. You can add a name, URL and description for each standard:
+
+![Standards Alignment](https://cloud.githubusercontent.com/assets/6666370/3228796/48275f3e-f08b-11e3-9ef1-c487c3eab044.png)
+
 Now let's look at the _Criteria_ tab.
 
 ### Criteria
 
-![Badge Criteria Editing](https://cloud.githubusercontent.com/assets/6666370/3014260/baef6684-df55-11e3-873b-2c22af3001f0.png)
+![Badge Criteria Editing](https://cloud.githubusercontent.com/assets/6666370/3228811/84137320-f08b-11e3-99b3-ba43ee7853a3.png)
 
 The _Criteria_ for a badge define the requirements for earning it. The criteria you enter may be viewed by potential applicants and by reviewers assessing applications for the badge. 
 
-You can specify the evidence applicants must submit in order to apply for the badge. You can include notes for assessors to help them when they review applications. You can also include links to align with educational standards related to the badge, or rubric material relevant to the badge's assessment. 
+You can specify the evidence applicants must submit in order to apply for the badge, choosing an optional type of evidence (which can be URL, Text, Video, Photo or Sound). You can include notes for assessors to help them when they review applications, as well as links to rubric material relevant to the badge's assessment. 
 
 Use the drop-down list to configure the number of criteria items you want to define for a badge and define whether or not each item is required to earn the badge.
 
