@@ -91,9 +91,9 @@ export MASTER_SECRET=yoursecret
 export PORT=8080
 ```
 
-This would be a typical setup for a local instance - alter the database name if you like, set your own database username/ password and choose a secret. You will need to use the same secret later when we set up the BadgeKit app - the API and BadgeKit each have their own database, so we use a shared secret for authentication, digitally signing requests between the two parts of the application. You will also need to specify the port number for the API when we set up BadgeKit.
+This would be a typical setup for a local instance - alter the database name if you like, set your own local MySQL database username/ password and choose a secret. You will need to use the same secret later when we set up the BadgeKit app - the API and BadgeKit each have their own database, so we use a shared secret for authentication, digitally signing requests between the two parts of the application. You will also need to specify the port number for the API when we set up BadgeKit.
 
-When you run the app, or the migration script later, use this command first:
+When you run the API, or the database migration script, use this command first:
 
 ```sh
 source env_local
@@ -107,10 +107,6 @@ The configs are documented in the [BadgeKit API](https://github.com/mozilla/badg
 > You will need to choose a strategy for passing your config details into a remote app. For example, on Heroku you can pass each variable in via the terminal as follows:
 
 > `heroku config:set DB_HOST=host.cleardb.net`
-
-> Another option is to use the following to push from a local `.env` file:
-
-> `heroku config:push`
 
 > See the [Heroku Configuration](https://devcenter.heroku.com/articles/config-vars) guide for more details.
 
