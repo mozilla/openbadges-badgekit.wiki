@@ -109,9 +109,11 @@ See [Application Review Webhooks](https://github.com/mozilla/badgekit-api/wiki/A
 
 Whether you decide to issue a badge as soon as an approved review is received by the webhook or following earner interaction to accept an offered badge, the process is the same. The issuer site is required to carry out two actions when issuing a badge following assessment: creating a badge instance and marking the application as processed.
 
+__Note that BadgeKit will not carry out any communication with the earner when a badge is issued. Instead, the API sends notification to your webhook URL when a badge is issued - you can then contact the earner directly.__
+
 ### Creating Badge Instances
 
-BadgeKit API includes an endpoint for creating a badge instance (this is how you actually issue a badge following assessment using the API). Issuer sites can pass the earner email address to the endpoint for a particular badge to create an instance for it. The API returns information about the new badge instance as confirmation that the badge has been issued.
+BadgeKit API includes an endpoint for creating a badge instance (this is how you actually issue a badge following assessment using the API). Issuer sites can pass the earner email address to the endpoint for a particular badge to create an instance for it. The API returns information about the new badge instance as confirmation that the badge has been issued - by which we mean that a badge instance has been created for the earner email. _The API also sends notification to the webhook URL._
 
 ### Processing Applications
 
@@ -121,7 +123,7 @@ See [Awarding Badges](https://github.com/mozilla/badgekit-api/wiki/Awarding-Badg
 
 ## Follow-Up Tasks
 
-When a badge is issued, BadgeKit API sends another notification to the issuer webhook including the assertion data for the new badge. The issuer can then contact the earner to carry out any follow-up tasks such as offering to push the new badge to a backpack. The badge issued notification occurs when a badge is issued using any route (i.e. it doesn't just fire for badge issuing following assessment, but for any badges issued via BadgeKit).
+When a badge is issued, BadgeKit API sends another notification to the issuer webhook including the assertion data for the new badge. The issuer can then contact the earner to carry out any follow-up tasks such as offering to push the new badge to a backpack. The badge issued notification occurs when a badge is issued using any route (i.e. it doesn't just fire for badge issuing following assessment, but for any badges issued via BadgeKit, for example using claim codes or the "Issue by Email" option).
 
 ## Overview
 
