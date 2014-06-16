@@ -281,8 +281,9 @@ When a badge is [archived](#archive) it becomes inactive, and can no longer be e
 
 <a name="issue"></a>**Issue**
 
-Connect a badge to a person - this happens when an [earner](#earner) makes a successful badge [application](#application).
+Connect a badge to a person - this happens when an [earner](#earner) makes a successful badge [application](#application). 
 * Non-technical term: [award](#award)
+* Note that in BadgeKit, issuing a badge simply means creating a badge instance for a particular earner email. BadgeKit will not actually contact the earner at any stage - this is left to issuers to remain in control over interaction with their own communities.
 
 <a name="publish"></a>**Publish**
 
