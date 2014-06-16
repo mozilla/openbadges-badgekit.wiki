@@ -85,19 +85,21 @@ The badge issuing process can vary:
 
 BadgeKit therefore supports the following processes:
 
-* issuing badges directly
-* creating claim codes*
+* issuing badges directly*
+* creating claim codes**
 * submitting claim codes to receive a badge
  * issuer sites can issue using claim codes via the API
 * reviewing earner applications for badges
  * issuer sites can plug into the API to issue following application review
 * storing and viewing application evidence.
 
-*_Claim codes can optionally be multi-use or single use._
+*_Note that however you issue a badge, BadgeKit will not carry out any earner communication. Instead, the API sends notification to your webhook URL when a badge is issued - you can then contact the earner._
+
+**_Claim codes can optionally be multi-use or single use._
 
 The BadgeKit Web app also includes a series of administrative utilities to aid badging processes. For example, the creator of a badge can include a note for the reviewer. The interface also provides the ability to view badge evidence and rubrics when reviewing earner applications. The badge creation flow in BadgeKit is generally designed to prepare the issuer for assessment within the same environment.
 
-Your own site can detect issuing events from BadgeKit via a webhook URL, letting you respond and tailor the issuing experience to your own earners. You can issue badges via a channel of your choice, for example email or SMS.
+Your own site can detect issuing events from BadgeKit via a webhook URL, letting you respond and tailor the issuing experience to your own earners.
 
 ### Assessment and Review
 
