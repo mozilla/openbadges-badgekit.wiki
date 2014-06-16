@@ -1,5 +1,7 @@
 To use BadgeKit you can either access the private beta hosted version (sign-up has now ended) or you can build your own BadgeKit instance using the code repos from GitHub. In this guide we will work through the process of building a BadgeKit instance to host on your own server. You may wish to start by building a local instance to acquaint yourself with the setup, pushing to the Web later. 
 
+__The BadgeKit API and Web app provide back-end badge issuing management - you can complement BadgeKit with your own front-end site for earners. BadgeKit does not handle any of the earner interaction, leaving this to issuers - to make sure you have control over the data for, and interaction with, your own community of earners. For this reason, when you use BadgeKit to "issue" a badge, by default no interaction with the earner will take place automatically. Instead, you can plug into BadgeKit API to detect issuing (and other events), communicating with the earner via your own site.__
+
 ### Contents
 * [Before you Start](#before-you-start)
 * [Clone the Repos](#clone-the-repos)
@@ -426,7 +428,24 @@ If all went well you should now have an instance of BadgeKit to play around with
 
 If you're having trouble getting BadgeKit setup, check out the [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit).
 
-While the BadgeKit app handles badge creation/ publishing and application processing, you will be able to use the API to present available badges to your community of earners, to let them apply for badges and to communicate with them when badges are awarded.
+While the BadgeKit app handles badge creation/ publishing and application processing, you can able to use the API to present available badges to your community of earners, to let them apply for badges and to communicate with them when badges are awarded.
+
+Once you have BadgeKit set up, you can build an earner-facing site, or plug your existing site into the API. If you aren't looking to build a bespoke site from scratch yourself, check out these available front-ends you can use:
+
+* https://github.com/mozilla/openbadges-badges
+* https://github.com/tgs/django-badgekit-webhooks
+
+The following represents a typical badging flow with BadgeKit:
+
+* Issuer admins use BadgeKit Web app to create and publish badges.
+* Issuer site uses BadgeKit API to retrieve the details for published badges and list them for earners.
+* Issuer site accepts earner applications for badges, forwarding the data to the API.
+* Pending applications appear in BadgeKit Web app, where assessors can review them.
+* Issuer site receives notification from BadgeKit API at the issuer webhook URL when an application is reviewed. Issuer site then contacts the earner (hopefully offering them the badge).
+* Earner accepts badge via issuer site - issuer then uses the API to "issue" the badge, creating a badge instance for the earner email.
+* Issuer site receives notification from the API of badge being issued via the webhook URL - issuer can then follow up with the earner if necessary.
+
+__The above flow relates to badges issued via the assessment process. You can also issue badges using claim codes or direct from within the BadgeKit Web app, using the "Issue by Email" option. Note that whichever issuing approach you use, BadgeKit will not carry out any communication with your earners. Instead the API sends notification that a badge has been awarded - you can receive this notification at your webhook URL and contact the earner as required.__
 
 If you have any feedback on your experiences with BadgeKit or suggestions on how we can make it easier to use these tools, we'd love to hear them.
 
