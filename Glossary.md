@@ -52,6 +52,7 @@ A tool used to [collect](#collect), [share](#share) and display earned [badges](
 A digital representation of a skill, learning achievement or experience. Badges can represent competencies and involvements recognized in online or offline life. Each badge is associated with an image and some [metadata](#metadata). The metadata provides information about what the badge represents and the evidence used to support it.
 * [Earners](#earner) can display their badges online and can [share](#share) badge information through social networks.
 * In BadgeKit, badge [issuers](#issuer) can create badges, then use the BadgeKit API to present them within their own sites - earners can then choose to apply for the badges.
+* A badge awarded to a specific earner is a badge instance.
 
 <a name="badgekit"></a>**BadgeKit**
 
@@ -281,9 +282,9 @@ When a badge is [archived](#archive) it becomes inactive, and can no longer be e
 
 <a name="issue"></a>**Issue**
 
-Connect a badge to a person - this happens when an [earner](#earner) makes a successful badge [application](#application). 
+Connect a badge to a person - this happens when an [earner](#earner) makes a successful badge [application](#application). Badges can also be issued by submitting claim codes, or directly by the issuer to the earner email address. Issuing a badge means creating a badge instance for the earner email address.
 * Non-technical term: [award](#award)
-* Note that in BadgeKit, issuing a badge simply means creating a badge instance for a particular earner email. BadgeKit will not actually contact the earner at any stage - this is left to issuers to remain in control over interaction with their own communities.
+* Note that in BadgeKit, issuing a badge simply means creating a badge instance for a particular earner email in the data store. BadgeKit will not actually contact the earner at any stage - this is left to issuers to remain in control over interaction with their own communities.
 
 <a name="publish"></a>**Publish**
 
