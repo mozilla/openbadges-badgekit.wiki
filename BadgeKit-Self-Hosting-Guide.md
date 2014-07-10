@@ -165,27 +165,6 @@ show tables;
 
 You should see the tables listed in the schema. 
 
-* 'alignments'
-* 'applications'
-* 'badgeInstances'
-* 'badges'
-* 'categories'
-* 'claimCodes'
-* 'consumers'
-* 'criteria'
-* 'evidence'
-* 'images'
-* 'issuers'
-* 'migrations'
-* 'milestoneBadges'
-* 'milestones'
-* 'programs'
-* 'reviewItems'
-* 'reviews'
-* 'systems'
-* 'tags'
-* 'webhooks'
-
 Before we finish with the database, we need to add something to the _systems_ table. __BadgeKit needs at least one system__ to work with, so insert it now using the following structure:
 
 ```sql
@@ -359,18 +338,6 @@ You can also see `db-migrate` in the `openbadges-badgekit` `bin` directory, so s
 ```sql
 show tables;
 ```
-
-* '_badgeCategory'
-* 'account'
-* 'accountPermission'
-* 'alignment'
-* 'badge'
-* 'badgeCategory'
-* 'badgeTag'
-* 'criteria'
-* 'image'
-* 'migrations'
-* 'supportBadge'
 
 ---
 > You can use the same technique for pushing to Heroku as outlined in the BadgeKit API section, adding ClearDB in your `openbadges-badgekit` directory, retrieving the database URL and using the host, database name, username and password in your config before migrating the data.
