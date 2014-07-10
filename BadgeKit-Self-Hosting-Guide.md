@@ -165,7 +165,26 @@ show tables;
 
 You should see the tables listed in the schema. 
 
-![Database Tables](https://cloud.githubusercontent.com/assets/6666370/2615952/8b8289ee-bc00-11e3-8f69-2d33dda79c27.png)
+* 'alignments'
+* 'applications'
+* 'badgeInstances'
+* 'badges'
+* 'categories'
+* 'claimCodes'
+* 'consumers'
+* 'criteria'
+* 'evidence'
+* 'images'
+* 'issuers'
+* 'migrations'
+* 'milestoneBadges'
+* 'milestones'
+* 'programs'
+* 'reviewItems'
+* 'reviews'
+* 'systems'
+* 'tags'
+* 'webhooks'
 
 Before we finish with the database, we need to add something to the _systems_ table. __BadgeKit needs at least one system__ to work with, so insert it now using the following structure:
 
