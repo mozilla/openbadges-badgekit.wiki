@@ -360,7 +360,17 @@ You can also see `db-migrate` in the `openbadges-badgekit` `bin` directory, so s
 show tables;
 ```
 
-![Database Tables](https://cloud.githubusercontent.com/assets/6666370/2615950/8b8125e0-bc00-11e3-8e46-587c174bd1ae.png)
+* '_badgeCategory'
+* 'account'
+* 'accountPermission'
+* 'alignment'
+* 'badge'
+* 'badgeCategory'
+* 'badgeTag'
+* 'criteria'
+* 'image'
+* 'migrations'
+* 'supportBadge'
 
 ---
 > You can use the same technique for pushing to Heroku as outlined in the BadgeKit API section, adding ClearDB in your `openbadges-badgekit` directory, retrieving the database URL and using the host, database name, username and password in your config before migrating the data.
