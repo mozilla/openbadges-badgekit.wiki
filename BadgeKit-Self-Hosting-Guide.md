@@ -163,7 +163,7 @@ Once the SQL executes, you should be able to check your database content as foll
 show tables;
 ```
 
-You should see the tables listed in the schema. 
+You should see the tables listed. 
 
 Before we finish with the database, we need to add something to the _systems_ table. __BadgeKit needs at least one system__ to work with, so insert it now using the following structure:
 
