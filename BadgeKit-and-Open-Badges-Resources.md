@@ -74,8 +74,8 @@ Baked badges are image files with badge assertion data embedded in their metadat
 This command line tool is an Open Badges image baking library that works with PNGs and SVGs:
 https://github.com/mozilla/openbadges-bakery
 
-The Web baker tool also bakes badges using the URL of a badge assertion: 
-http://backpack.openbadges.org/baker
+The Web baker interface also bakes badges using the URL of a badge assertion: 
+http://bakery.openbadges.org/
 
 You can use the baker via the API:
 https://github.com/mozilla/openbadges/wiki/Badge-Baking
