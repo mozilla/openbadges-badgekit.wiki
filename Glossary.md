@@ -19,7 +19,7 @@ The visible actions are determined by the [state](#state) of the badge or templa
 
 <a name="active"></a>**Active**
 
-Active is the name given to one of the [states](#state) a badge can be in in BadgeKit. An active badge a [published](#publish) badge [available](#available) for earning.
+Active is the name given to one of the [states](#state) a badge can be in in BadgeKit. An active badge is a [published](#publish) badge [available](#available) for earning.
 * Other states a badge can be in include [draft](#draft) and [archived](#archived).
 
 <a name="application"></a>**Application**
