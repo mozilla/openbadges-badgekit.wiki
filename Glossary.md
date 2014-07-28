@@ -1,4 +1,4 @@
-Welcome to the glossary! Below you will find definitions of terms related to Open Badges and applications, including BadgeKit and the Mozilla Backpack.
+Welcome to the BadgeKit glossary! Below you will find definitions of terms related to badge issuing with the BadgeKit application.
 
 The glossary is split into: [nouns/ adjectives](#badges) and [verbs](#badging). Definitions link to each other, so you can explore the meanings of related terms in a logical way.
 
@@ -43,18 +43,10 @@ An assertion is a JSON-structured representation of the data for a specific [bad
 An available badge is one [earners](#earner) can [apply](#apply) for.
 * Badge [issuers](#issuer) can use BadgeKit to create badges they want earners to be able to apply for. In BadgeKit, you can design a badge and define the data within it. When you are ready to make the badge available, you can then [publish](#publish) it from a [draft](#draft) in BadgeKit. In order to provide earners with access to available badges, an issuer can implement a badge listing within their own site using the [BadgeKit](#badgekit) API.
 
-<a name="backpack"></a>**Backpack**
-
-A tool used to [collect](#collect), [share](#share) and display earned [badges](#badge). One example is the [Mozilla Backpack](#mozilla-backpack) - a [federated backpack](https://github.com/mozilla/badgekit-backpack/) is also under development.
-
-<a name="backpack-connect"></a>**Backpack Connect**
-
-[Backpack Connect](https://github.com/mozilla/openbadges/wiki/Using-the-Backpack-Connect-API) is an API provided within the [Mozilla Backpack](#mozilla-backpack). With Backpack Connect, badge [issuers](#issuer) can utilize persistent access to the earner's Mozilla Backpack, pushing awarded badges to it without having to request the earner's permission each time. Issuer access can be managed by the [earner](#earner) within their Mozilla Backpack account.
-
 <a name="badge"></a>**Badge**
 
 A digital representation of a skill, learning achievement or experience. Badges can represent competencies and involvements recognized in online or offline life. Each badge is associated with an image and some [metadata](#metadata). The metadata provides information about what the badge represents and the evidence used to support it.
-* [Earners](#earner) can display their badges online and can [share](#share) badge information through social networks.
+* [Earners](#earner) can display their badges online and can share badge information through social networks.
 * In BadgeKit, badge [issuers](#issuer) can create badges, then use the BadgeKit API to present them within their own sites - earners can then choose to apply for the badges.
 * A badge awarded to a specific earner is a badge instance.
 
@@ -100,20 +92,6 @@ A definition of the requirements for earning a [badge](#badge)
 Badges are accompanied by descriptions when they are listed, shared and displayed.
 * Each [badge](#badge) can include a short tag-line, a description for [earners](#earner) and one for [consumers](#consumer).
 
-<a name="directory"></a>**Directory**
-
-An interactive listing of badges
-* The BadgeKit application presents a badge directory when users log in.
-* Includes [templates](#template), [drafts](#draft), [published](#publish) and [archived](#archived).
-
-<a name="displayer"></a>**Displayer**
-
-A badge displayer accesses badges that are publicly available and displays them in an online context. The process involves [verification](#verify).
-
-<a name="displayer-api"></a>**Displayer API**
-
-The [Displayer API](https://github.com/mozilla/openbadges/wiki/Using-the-Displayer-API) is a tool provided within the [Mozilla Backpack](#mozilla-backpack). Badge [displayers](#displayer) can use the API to retrieve badges associated with an earner's email address. Displayers can only retrieve badges the earner has designated as public.
-
 <a name="draft"></a>**Draft**
 
 Draft is one of the [states](#state) a badge can be in in BadgeKit. A draft badge is a saved [badge](#badge) that's not yet [active](#active).
@@ -146,14 +124,6 @@ Person or organization who creates/ offers badges and [issues](#issue) them to [
 * An issuer can use BadgeKit to create badges. The issuer will typically have their own website for interacting with badge earners. This website can communicate with BadgeKit through the API. The issuer site can list available badges and let earners [apply](#apply) for them. Those badge [applications](#application) can then be accessed and [reviewed](#review) in BadgeKit. When a badge is [issued](#issue) in BadgeKit, the issuer website can detect this and respond, communicating with the earner.
 * An example issuer could be "Chicago Public Library", within the system "Chicago Summer of Learning" and with multiple programs including "Rahm's Readers".
 
-<a name="issuer-api"></a>**Issuer API**
-
-The [Issuer API](https://github.com/mozilla/openbadges/wiki/Using-the-Issuer-API) is a resource provided within the [Mozilla Backpack](#mozilla-backpack). With the Issuer API, badge [issuers](#issuer) can push the badges they [award](#award) earners to the earner's Mozilla Backpack. The [earner](#earner) can then manage visibility of the badge, optionally making it available for public display.
-
-<a name="issuer-organization"></a>**Issuer Organization**
-
-When an [issuer](#issuer) creates badge classes, they include a link to another JSON file including information about the issuer organization. The information includes the issuer web address, which is used to [verify](#verify) the badge award.
-
 <a name="limit"></a>**Limit**
 
 [Optional](#options) maximum number of times a badge can be [awarded](#award).
@@ -169,10 +139,6 @@ Information contained within a [badge](#badge) that defines it
 When someone earns a specific set of [badges](#badge), they can be [awarded](#award) a milestone badge representing this collective achievement.
 * This allows [issuer](#issuer) to acknowledge higher-level experiences and skills. Conversely, a milestone badge allows issuer to create smaller, more granular badges that culminate in this badge.
 * BadgeKit will allow issuers to manage milestone badges.
-
-<a name="mozilla-backpack"></a>**Mozilla Backpack**
-
-The [Mozilla Backpack](https://github.com/mozilla/openbadges) is a tool for earners to collect, share and display the badges they have been awarded. [Earners](#earner) can import badges into the Mozilla Backpack and [issuers](#issuer) can offer to push the badges they award to the Backpack. Once a badge is in the earner's Mozilla Backpack, they can organize it into groups and control visibility. Public badges are discoverable by badge [displayers](#displayer).
 
 <a name="multi-use"></a>**Multi-use**
 
@@ -278,18 +244,10 @@ Make a currently [active](#active) badge no longer active
 Non-technical term for [issuing](#issue)
 * Alternatives include Present, Confer, Grant.
 
-<a name"bake"></a>**Bake**
-
-Badge baking is the process of embedding [assertion](#assertion) data into a badge image. The Mozilla Backpack includes a tool for [baking](https://github.com/mozilla/openbadges/wiki/Badge-Baking) badges.
-
 <a name="claim"></a>**Claim**
 
 [Earner](#earner) carries out necessary steps to connect an earned [badge](#badge) to their identity.
 * Follows receipt of [claim code](#claim-code).
-
-<a name="collect"></a>**Collect**
-
-[Earners](#earner) can collect [awarded](#award) badges and display them in [backpacks](#backpack).
 
 <a name="design"></a>**Design**
 
@@ -327,19 +285,6 @@ Make a [draft](#draft) badge [active](#active) - this can be done in BadgeKit.
 [Assessor](#reviewer) considers whether the [evidence](#evidence) in the badge [application](#application) meets the [criteria](#criteria) for the badge
 * Sometimes based on a [rubric](#rubric).
 * Reviewers can view badge applications in BadgeKit.
-
-<a name="revoke"></a>**Revoke**
-
-A badge issuer can decide to revoke a badge they issued. Badge [displayers](#displayers) are required not to display badges that have been revoked.
-
-<a name="share"></a>**Share**
-
-* [Earners](#earner) can share [awarded](#award) badges through social media.
-* [Issuers](#issuer) can share [draft](#draft) badges for input from colleagues or other parties.
-
-<a name="verify"></a>**Verify**
-
-Confirmation that a specific badge was [awarded](#award) by the [issuer](#issuer) to a specific person. Badge [displayers](#displayer) are responsible for verifying issued badges using badge [assertion](#assertion) data.
 
 <a name="visuals"></a>**Visuals**
 
