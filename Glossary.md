@@ -41,7 +41,6 @@ An assertion is a JSON-structured representation of the data for a specific [bad
 The assertion for a badge includes various data items required by the Open Badges Specification. 
 * Required data items in an assertion include: a unique ID; the recipient; the badge URL; verification data; the issue date. 
 * Assertions can optionally also include: the badge image; an evidence URL; an expiry date.
-* An assertion can be stored in a hosted file or can comprise a signed JSON representation returned from the issuer API.
 * See the current [assertion specification](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md) for full details.
 
 <a name="assessment"></a>**Assessment**, **Assess**
