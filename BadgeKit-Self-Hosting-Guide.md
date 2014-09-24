@@ -184,6 +184,11 @@ You should now be ready to run your BadgeKit API as follows:
 ```sh
 foreman start
 ```
+Note that if you are not using the Heroku Toolbelt, (node) foreman may be [addressed differently](https://www.npmjs.org/package/foreman):
+
+```sh
+nf start
+```
 
 You should see an indicator that looks something like this (for running locally):
 
