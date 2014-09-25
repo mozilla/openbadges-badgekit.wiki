@@ -5,9 +5,9 @@ BadgeKit is currently available through two channels: the private beta hosted ve
 To use BadgeKit:
 
 * Setup your BadgeKit account or instance:
- * __Sign-up at [BadgeKit.org](http://badgekit.org) has now ended.__ BadgeKit is currently aimed at supporting organizations who want to implement a full badging system within existing sites. In such cases you will receive a response including instructions for accessing your new BadgeKit account via Mozilla Persona. Otherwise your response will detail alternative options and outline our future plans for BadgeKit to accommodate lighter-weight badging systems.
+ * __Sign-up at [BadgeKit.org](http://badgekit.org) has now ended.__ _BadgeKit is currently aimed at supporting organizations who want to implement a full badging system within existing sites. In such cases you will receive a response including instructions for accessing your new BadgeKit account via Mozilla Persona. Otherwise your response will detail alternative options and outline our future plans for BadgeKit to accommodate lighter-weight badging systems._
 __OR__
- * Download the code from GitHub and install it on your own server: [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide).
+ * __Download the code from GitHub and install it on your own server__: [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide).
 * Connect to the BadgeKit API to manage badge access for your earners. The application handles badge creation, issuing and assessment - so much of the badging work is already done!
 
 BadgeKit comprises a Web app and an API. Whether you're using the hosted version or hosting your own, you need to integrate BadgeKit with your own earner-facing site using the API. 
@@ -35,20 +35,29 @@ For a general overview of what BadgeKit does and how the API and Web app fit tog
 
 ## What are the component parts in BadgeKit?
 
-BadgeKit comprises two main components: a Web app and an API. The Web app provides a user interface through which issuers can create badges, publish them and manage the data for earner applications. Since the BadgeKit app is intended to provide back-end processing, with your own sites handling earner interaction, the API combines with the app to facilitate the remaining processes in a badging system. Your sites can use the API methods to deliver earner communication in a way that suits your own community.
+BadgeKit comprises two main components: 
+* a Web app
+* an API 
+
+The Web app provides a user interface through which issuers can create badges, publish them and manage the data for earner applications. Since the BadgeKit app is intended to provide back-end processing, with your own sites handling earner interaction, the API combines with the app to facilitate the remaining processes in a badging system. Your sites can use the API methods to deliver earner communication in a way that suits your own community.
 
 ## What can I do with the BadgeKit API?
 
 Since BadgeKit handles much of the back-end processing in a badging application, you can focus your development efforts on the experience you want your badge earners to have. 
 
-* Issuer admins in a badging system can log into BadgeKit and create badges. They can then publish those badges, with the issuer website making the badges available to earners through the API.
- * The API provides endpoints for retrieving available badges. 
-* The issuer website can present a custom listing of the available badges, for example within an existing interface, with earners able to apply for badges and submit supporting evidence via the listing. 
- * You can send application data to BadgeKit using the API.
-* Back in the BadgeKit app, assessors can access badge applications, review evidence and make awarding decisions, sometimes (hopefully for the earner!) resulting in a badge being issued.
-* The issuer site receives the awarding decision and customizes the badge-issuing experience for the earner.
- * You can configure a webhook URL in BadgeKit to receive notifications such as a badge being awarded.
-* The issuer site can optionally implement other badging processes such as pushing earner badges to backpacks, or communicating with the earners via SMS.
+Issuers can use BadgeKit and the API in conjunction with their own sites as follows:
+
+* __Web app__: create and publish badges
+* __API__: retrieve available badges
+ * __Issuer site__: _present available badges to earners_
+* __Issuer site__: allow earners to apply for badges
+ * __API__: forward application data
+   * _can include earner evidence_
+* __Web app__: review applications (including evidence)
+ * _making awarding decisions_
+* __API__: receive award data at webhook
+ * __Issuer site__: interact with earner regarding award
+   * _optional steps include offering to push badge to a backpack_
 
 ## What is the BadgeKit API?
 
@@ -74,32 +83,29 @@ The API uses straightforward request calls and returns JSON data, which can read
 The badge issuing process can vary:
 
 1. badges can be issued directly
-  * earner gives an email address, issuer gives earner a badge
+  * _earner gives an email address, issuer gives earner a badge_
 2. badges can be issued using claim codes
-  * e.g. instructor gives earner a code on completing a workshop
-  * earner enters the claim code to receive a badge
+  * _e.g. instructor gives earner a code on completing a workshop_
+  * _earner enters the claim code to receive a badge_
 3. badges can be issued automatically
-  * e.g. a milestone badge, which is issued on completion of a set of other badges
+  * _e.g. a milestone badge, which is issued on completion of a set of other badges_
 4. badges can be issued following assessment by a reviewer
-  * some badges require assessment by reviewers, sometimes involving submitted evidence and a rubric.
+  * _some badges require assessment by reviewers, sometimes involving submitted evidence and a rubric_
 
 BadgeKit therefore supports the following processes:
 
-* issuing badges directly*
-* creating claim codes**
+* issuing badges directly
 * submitting claim codes to receive a badge
- * issuer sites can issue using claim codes via the API
+ * _issuer sites can issue using claim codes via the API_
 * reviewing earner applications for badges
- * issuer sites can plug into the API to issue following application review
+ * _issuer sites can plug into the API to issue following application review_
 * storing and viewing application evidence.
 
-*_Note that however you issue a badge, BadgeKit will not carry out any earner communication. Instead, the API sends notification to your webhook URL when a badge is issued - you can then contact the earner._
-
-**_Claim codes can optionally be multi-use or single use._
+___Note that however you issue a badge, BadgeKit will not carry out any earner communication. Instead, the API sends notification to your webhook URL when a badge is issued - you can then contact the earner.___
 
 The BadgeKit Web app also includes a series of administrative utilities to aid badging processes. For example, the creator of a badge can include a note for the reviewer. The interface also provides the ability to view badge evidence and rubrics when reviewing earner applications. The badge creation flow in BadgeKit is generally designed to prepare the issuer for assessment within the same environment.
 
-Your own site can detect issuing events from BadgeKit via a webhook URL, letting you respond and tailor the issuing experience to your own earners.
+Your own site can detect issuing events from BadgeKit via a webhook URL, letting you respond and tailor the issuing experience to your earners.
 
 ### Assessment and Review
 
@@ -117,7 +123,7 @@ See the section below for an introduction to accessing the BadgeKit API and the 
 
 ## Authentication 
 
-Your  code can access the BadgeKit APIs anonymously or on behalf of  application users. If you want to carry out an API call on behalf of a  user, you must include a JSON Web Token auth parameter. This must be  signed by an established shared secret between client and host.
+When you access the BadgeKit API endpoints, you must include a JSON Web Token auth parameter. This must be signed by an established shared secret between client and host.
 
 ## How do I use the BadgeKit API?
 
@@ -127,7 +133,7 @@ Here is a simplified BadgeKit API request to retrieve the list of badges:
 
 **GET** /badges
 
-You could include an optional parameter if you only wished to retrieve active or inactive badges (badges become inactive when they are archived) - default is to return all badges regardless of their archived status.
+Many of the endpoints accept parameters to configure the results.
 
 Here is an example of what the response JSON might look like:
 
