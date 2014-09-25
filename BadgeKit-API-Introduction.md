@@ -1,6 +1,6 @@
 BadgeKit is a set of tools to help you use the Open Badges framework within your own sites and applications - to find out more about Open Badges see [OpenBadges.org](http://openbadges.org/).
 
-BadgeKit is currently available through two channels: the private beta hosted version (for partner organizations - sign-up has now ended), or download the code from GitHub and install it on your own server.
+BadgeKit is currently available through two channels: the private beta hosted version (_for partner organizations - sign-up has now ended_), or download the code from GitHub and install it on your own server.
 
 To use BadgeKit:
 
@@ -15,14 +15,14 @@ BadgeKit comprises a Web app and an API. Whether you're using the hosted version
 If you are planning to self-host, see the following additional resources:
 * [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API) - _to get started using the API in your earner site_
 * [BadgeKit User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API) - _to access the User API (for managing user accounts for BadgeKit via API endpoints)_
-* [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit) - _if you're having setup problems_.
+* [Troubleshooting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit) - _if you're having setup problems_
 
 ### Using the Hosted Service:
 * For an overview of using the BadgeKit hosted service (for issuer admin users) - see the [BadgeKit Tutorial](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Tutorial). 
 
 ### Understanding BadgeKit
 * For definitions of any badging terms you are unsure of - check out the [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glossary). 
-* If you're completely new to BadgeKit, the [MozillaWiki page](https://wiki.mozilla.org/Badges/badgekit) presents an overview. 
+* If you're a new issuer - see the Open Badges [Issuer Onboarding](https://github.com/mozilla/openbadges/wiki/Open-Badges-Onboarding:-Issuers) docs.
 * For a list of BadgeKit and Open Badges development utilities - see the [Resource Page](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources).
 
 ## What Is BadgeKit
@@ -185,8 +185,6 @@ Here is an example of what the response JSON might look like:
 
 As you can see, a badge consists of an image and a range of data items. For more information about badge metadata, see the [Assertion Documentation](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md). For a step-by-step guide to using the API endpoints, see [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API). For an explanation of how assessment works in BadgeKit, see [Assessment with BadgeKit](https://github.com/mozilla/openbadges-badgekit/wiki/Assessment-with-BadgeKit).
 
-## More help is on the way!
-
-As BadgeKit progresses the documentation will be continually developed to provide additional guidance on using the API - keep checking back for updates!
+## Next Steps
 
 If you want to start building a self-hosted BadgeKit instance now, see the [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide) and video from the [Self-Hosting Tech Panel](https://www.youtube.com/watch?v=9Z14wttcSc8).
