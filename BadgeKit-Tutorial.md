@@ -14,7 +14,7 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
 * [Login](#login)
 * [Badges](#badges)
  * [Templates](#templates)
-   * [Sharing](#sharing)<sup><em>NEW</em></sup>
+   * [Sharing](#sharing)
  * [Drafts](#drafts)
  * [Published](#published)
  * [Archived](#archived)
@@ -22,16 +22,16 @@ The [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/Glos
 * [Editing Badges](#editing-badges)
  * [Description](#description)
  * [Options](#options)
-    * [Types and Categories](#types-and-categories)<sup><em>NEW</em></sup>
-    * [Standards Alignment](#standards-alignment)<sup><em>NEW</em></sup>
+    * [Types and Categories](#types-and-categories)
+    * [Standards Alignment](#standards-alignment)
  * [Criteria](#criteria)
- * [Milestone](#milestone)<sup><em>NEW</em></sup>
- * [Visual](#visual)<sup><em>NEW</em></sup>
+ * [Milestone](#milestone)
+ * [Visual](#visual)
 * [Applications](#applications)
  * [Pending](#pending)
- * [Review](#review)<sup><em>NEW</em></sup>
-* [Account Settings](#account-settings)<sup><em>NEW</em></sup>
-* [Account Context](#account-context)<sup><em>NEW</em></sup>
+ * [Review](#review)
+* [Account Settings](#account-settings)
+* [Account Context](#account-context)
 * [Additional Info](#additional-info)
 
 ## Login
@@ -142,7 +142,7 @@ Navigate to your _Archived_ badges.
 
 As time passes, you may wish to archive badges. When you archive a badge, this stops it being issued to future applicants and also removes it from default display by the API. However, previous earners of the badge can continue to display and share it. 
 
-![Archived Badges](https://f.cloud.github.com/assets/6666370/2486988/62ecef74-b12e-11e3-8825-c016fb540ce7.png)
+![Archived Badges](https://cloud.githubusercontent.com/assets/6666370/4409103/115e48b6-44da-11e4-8b2d-bba4f40e779d.png)
 
 When you archive a published badge, you can continue to access the data associated with it using BadgeKit. You can also copy the content of an archived badge into a new draft.
 
