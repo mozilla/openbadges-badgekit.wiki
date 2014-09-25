@@ -20,14 +20,16 @@ If you're an issuer looking to use BadgeKit in your organization, these pages wi
 
 ## BadgeKit Concepts
 
-To learn more about the concepts and terms in BadgeKit and Open Badges generally, try out the [Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Glossary).
+To learn more about the concepts and terms in BadgeKit, try out the [BadgeKit Glossary](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Glossary).
 
-You may also find the following MozillaWiki pages useful:
-* [Introduction to Badges](https://wiki.mozilla.org/Badges)
-* [Introduction to BadgeKit](https://wiki.mozilla.org/Badges/badgekit)
-* [Issuer Onboarding](https://wiki.mozilla.org/Badges/Onboarding-Issuer)
-* [Displayer Onboarding](https://wiki.mozilla.org/Badges/Onboarding-Displayer)
-* [Earner Onboarding](https://wiki.mozilla.org/Badges/Onboarding-Earner)
+You may also find the following Mozilla Open Badges Backpack wiki pages useful:
+* [Get Started with Open Badges](https://github.com/mozilla/openbadges/wiki/Get-Started-with-Open-Badges)
+* [Open Badges FAQs](https://github.com/mozilla/openbadges/wiki/Open-Badges-FAQs)
+* [Open Badges Glossary](https://github.com/mozilla/openbadges/wiki/Glossary)
+* [Issuer Onboarding](https://github.com/mozilla/openbadges/wiki/Open-Badges-Onboarding:-Issuers)
+* [Displayer Onboarding](https://github.com/mozilla/openbadges/wiki/Open-Badges-Onboarding:-Displayers)
+* [New Issuers: Give Yourself a Badge](https://github.com/mozilla/openbadges/wiki/New-Issuers:-Give-Yourself-a-Badge)
+* [Assertion Information for the Uninitiated](https://github.com/mozilla/openbadges/wiki/Assertion-Information-for-the-Uninitiated)
 
 ## How We Got Here
 
