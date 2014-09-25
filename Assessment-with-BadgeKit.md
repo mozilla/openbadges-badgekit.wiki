@@ -1,4 +1,8 @@
-As an issuer, if you use an assessment process to award badges, the BadgeKit Web app and API provide a range of tools you can benefit from. The Web app stores pending applications, with reviewers able to log into BadgeKit and view application details, make awarding decisions and include earner feedback. Together with the Web app, the API provides a series of endpoints and webhooks you can plug your site into in order to complete a full assessment system for your earners. BadgeKit has been developed to facilitate a typical assessment process, while still keeping you in control over the data for your community of earners.
+As an issuer, if you use an assessment process to award badges, the BadgeKit Web app and API provide a range of tools you can benefit from. 
+
+The Web app stores pending applications, with reviewers able to log into BadgeKit and view application details, make awarding decisions and include earner feedback. Together with the Web app, the API provides a series of endpoints and webhooks you can plug your site into in order to complete a full assessment system for your earners. 
+
+BadgeKit has been developed to facilitate a typical assessment process, while still keeping you in control over the data for your community of earners.
 
 __This guide explains assessment for issuers who are using BadgeKit API and the BadgeKit Web App for badge creation, publishing and assessment.__
 
@@ -7,25 +11,26 @@ __This guide explains assessment for issuers who are using BadgeKit API and the 
 First, an explanation of what assessment means for Open Badges. Badges are earned in different ways:
 
 * Issuer issues a badge directly to an earner email address.
-* Issuer gives the earner a claim code on completing a learning or other achievement; the earner enters the claim code into the issuer site and is awarded a badge.
+* Issuer gives the earner a claim code on completing a learning or other achievement; _the earner enters the claim code into the issuer site and is awarded a badge_.
 * Badge is issued automatically following completion of other badges (this is a milestone badge).
 * Earner applies for a badge, including supporting evidence; assessor reviews the application and decides whether to award the badge; issuer contacts earner, forwarding feedback from the assessor.*
 
-*The assessment process is therefore only relevant for certain badges.
+*__This is the assessment process.__
 
 The assessment of an Open Badge of course varies depending on the badge and issuer context. BadgeKit facilitates the following stages:
 
-* Including criteria, rubrics and notes during badge creation.
- * Issuer site can then list criteria information so that earners can decide whether to apply/ choose evidence to include.
-* Submitting applications for badges, including evidence (can be text, image or link).
-* Viewing applications alongside criteria, rubrics and notes; accessing earner-submitted evidence.
-* Submitting awarding decisions, including detailed feedback relevant to badge criteria and application as a whole.
-* Notification when an application review is submitted.
- * Issuer site can then contact the earner, offering the badge in successful cases.
-* Issuing badges.
- * Issuer site can create badge instances to award to specific earners (optionally when the earner accepts an offered badge following a successful application).
-* Notification when a badge is issued.
- * Issuer site can then follow up, e.g. offering to push the badge to a backpack.
+* Including criteria, rubrics and notes during badge creation
+ * Issuer site can then list criteria information _so that earners can decide whether to apply/ choose evidence to include_
+* Submitting applications for badges, _including evidence (can be text, image or link)_
+* Viewing applications alongside criteria, rubrics and notes
+ * Accessing earner-submitted evidence
+* Submitting awarding decisions, including detailed feedback relevant to badge criteria and application as a whole
+* Notification when an application review is submitted
+ * Issuer site can then contact the earner, offering the badge in successful cases
+* Issuing badges
+ * Issuer site can create badge instances to award to specific earners (_optionally when the earner accepts an offered badge following a successful application_)
+* Notification when a badge is issued
+ * Issuer site can then follow up, _e.g. offering to push the badge to a backpack_
 
 ## Creating Badges
 
@@ -59,7 +64,9 @@ Once an earner has applied for a badge, their application will become visible in
 
 What a particular BadgeKit user sees in the pending applications section depends on their account permissions and on their system context. 
 
-When you give access to a user with a particular login, you can configure the systems, issuers and programs that user can access badges for. You can also configure what the user can do while logged in, including drafting, publishing and __reviewing__. Logged in users can also toggle between the different systems, issuers and programs they have permissions for. This means that the pending applications you see at any time are for the system, issuer or program whose context you are in and have reviewing permissions for.
+When you give access to a user with a particular login, you can configure the systems, issuers and programs that user can access badges for. You can also configure what the user can do while logged in, including drafting, publishing and __reviewing__. 
+
+_Logged in users can also toggle between the different systems, issuers and programs they have permissions for. This means that the pending applications you see at any time are for the system, issuer or program whose context you are in and have reviewing permissions for._
 
 When an earner applies for a badge on the issuer site, the issuer can use the BadgeKit API endpoints to forward the application data. BadgeKit API then stores this information and the Web app in turn retrieves it from the API for display to reviewers.
 
@@ -89,17 +96,19 @@ BadgeKit will update the display with an indicator of whether or not the require
 
 ## Responding to Review
 
-When a reviewer submits an assessment for a badge application, the BadgeKit API sends a notification to the issuer webhook. Issuer sites can configure webhook URLs to which BadgeKit will send notifications of badging events - this is done in the BadgeKit API database. The issuer site can include code at the webhook location to process these notifications.
+When a reviewer submits an assessment for a badge application, the BadgeKit API sends a notification to the issuer webhook. ___Issuer sites can configure webhook URLs to which BadgeKit will send notifications of badging events - this is done in the BadgeKit API database.___ The issuer site can include code at the webhook location to process these notifications.
 
 When an application review is submitted, the API sends the webhook the following information:
 
 * application data
- * with badge info (includes criteria)
+ * _with badge info (includes criteria)_
 * review info 
- * includes feedback from reviewer (general and on specific criteria)
-* approved status (true or false)
+ * _includes feedback from reviewer (general and on specific criteria)_
+* approved status (_true or false_)
 
-The webhook code can therefore check whether or not the application has been approved, then communicate with the earner as appropriate, including a selection of the data items sent from the API. Even if an application is marked as approved, this does not mean that the badge is automatically issued - the issuer site must issue the badge using the API endpoints. Depending on your earners, you may wish to offer the badge to successful applicants, waiting for their acceptance before issuing the badge. Alternatively the badge can be issued whenever an approved review is received by the webhook.
+The webhook code can therefore check whether or not the application has been approved, then communicate with the earner as appropriate, including a selection of the data items sent from the API. 
+
+___Even if an application is marked as approved, this does not mean that the badge is automatically issued - the issuer site must issue the badge using the API endpoints.___ Depending on your earners, you may wish to offer the badge to successful applicants, waiting for their acceptance before issuing the badge. Alternatively the badge can be issued whenever an approved review is received by the webhook.
 
 Applications will continue to appear in the pending list in BadgeKit following review, until they are marked as processed via the API, which the issuer site must also do explicitly. You can either do this in the webhook for application reviews being submitted or can do it when the earner accepts their badge.
 
@@ -107,13 +116,15 @@ See [Application Review Webhooks](https://github.com/mozilla/badgekit-api/wiki/A
 
 ## Issuing Badges
 
-Whether you decide to issue a badge as soon as an approved review is received by the webhook or following earner interaction to accept an offered badge, the process is the same. The issuer site is required to carry out two actions when issuing a badge following assessment: creating a badge instance and marking the application as processed.
+Whether you decide to issue a badge as soon as an approved review is received by the webhook or following earner interaction to accept an offered badge, the process is the same. The issuer site is required to carry out two actions when issuing a badge following assessment: 
+* creating a badge instance
+* marking the application as processed
 
 __Note that BadgeKit will not carry out any communication with the earner when a badge is issued. Instead, the API sends notification to your webhook URL when a badge is issued - you can then contact the earner directly.__
 
 ### Creating Badge Instances
 
-BadgeKit API includes an endpoint for creating a badge instance (this is how you actually issue a badge following assessment using the API). Issuer sites can pass the earner email address to the endpoint for a particular badge to create an instance for it. The API returns information about the new badge instance as confirmation that the badge has been issued - by which we mean that a badge instance has been created for the earner email. _The API also sends notification to the webhook URL._
+BadgeKit API includes an endpoint for creating a badge instance (this is how you actually issue a badge following assessment using the API). Issuer sites can pass the earner email address to the endpoint for a particular badge to create an instance for it. The API returns information about the new __badge instance__ as confirmation that the badge has been issued - by which we mean that a badge instance has been created for the earner email. _The API also sends notification to the webhook URL._
 
 ### Processing Applications
 
@@ -123,7 +134,9 @@ See [Awarding Badges](https://github.com/mozilla/badgekit-api/wiki/Awarding-Badg
 
 ## Follow-Up Tasks
 
-When a badge is issued, BadgeKit API sends another notification to the issuer webhook including the assertion data for the new badge. The issuer can then contact the earner to carry out any follow-up tasks such as offering to push the new badge to a backpack. The badge issued notification occurs when a badge is issued using any route (i.e. it doesn't just fire for badge issuing following assessment, but for any badges issued via BadgeKit, for example using claim codes or the "Issue by Email" option).
+When a badge is issued, BadgeKit API sends another notification to the issuer webhook including the assertion data for the new badge. The issuer can then contact the earner to carry out any follow-up tasks such as offering to push the new badge to a backpack. 
+
+The badge issued notification occurs when a badge is issued using any route (i.e. it doesn't just fire for badge issuing following assessment, but for any badges issued via BadgeKit, for example using claim codes or the "Issue by Email" option).
 
 ## Overview
 
