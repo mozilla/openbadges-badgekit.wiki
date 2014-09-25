@@ -33,4 +33,4 @@ You may also find the following Mozilla Open Badges Backpack wiki pages useful:
 
 ## How We Got Here
 
-This repo also contains a lot of historical material exploring the journey that brought us to BadgeKit - browse the rest of the [wiki pages](https://github.com/mozilla/openbadges-badgekit/wiki/_pages) and the repo in general to see some of the questions and discussions we encountered (and continue to encounter) along the way.
+This repo also contains a lot of historical material exploring the journey that brought us to BadgeKit - browse the rest of the wiki pages and the repo in general to see some of the questions and discussions we encountered (and continue to encounter) along the way.
