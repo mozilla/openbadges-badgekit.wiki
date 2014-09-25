@@ -25,6 +25,9 @@ For information about BadgeKit: https://www.badgekit.org/
 Issuer Onboarding:
 https://github.com/mozilla/openbadges/wiki/Open-Badges-Onboarding:-Issuers
 
+New Issuers - Give Yourself a Badge
+https://github.com/mozilla/openbadges/wiki/New-Issuers:-Give-Yourself-a-Badge
+
 Issuer API (to let earners to add an issuer's badges to their Mozilla Backpack):
 https://github.com/mozilla/openbadges/wiki/Using-the-Issuer-API
 
@@ -33,6 +36,12 @@ https://github.com/mozilla/openbadges/wiki/Using-the-Backpack-Connect-API
 
 Revoking issued badges:
 https://github.com/mozilla/openbadges/wiki/Revoking-Issued-Badges
+
+Issuer Checklist:
+https://github.com/mozilla/openbadges/wiki/Issuer-Checklist
+
+Using SVG Badges:
+https://github.com/mozilla/openbadges/wiki/Using-SVG-Badges
 
 ### Building Badges
 
@@ -157,7 +166,7 @@ https://github.com/mozilla/openbadges-discovery
 Open Badges directory:
 http://directory.openbadges.org/
 
-...and source code:
+... source code:
 https://github.com/mozilla/openbadges-directory
 
 ## Open Badges Concepts
