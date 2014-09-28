@@ -57,5 +57,3 @@ If you're having trouble logging in with Persona, you may need to alter the synt
 ```
 
 This will depend on where you are running the app.
-
-_We will be adding more solutions to common problems as we find out about them!_
