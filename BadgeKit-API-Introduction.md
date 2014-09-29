@@ -193,4 +193,4 @@ As you can see, a badge consists of an image and a range of data items. For more
 
 ## Next Steps
 
-If you want to start building a self-hosted BadgeKit instance now, see the [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide) and video from the [Self-Hosting Tech Panel](https://www.youtube.com/watch?v=9Z14wttcSc8).
+If you want to start building a self-hosted BadgeKit instance now, see the [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide) and video from the [Self-Hosting Tech Panel](https://www.youtube.com/watch?v=9Z14wttcSc8). If you want to integrate BadgeKit with your own site, see the [API wiki](https://github.com/mozilla/badgekit-api/wiki).
