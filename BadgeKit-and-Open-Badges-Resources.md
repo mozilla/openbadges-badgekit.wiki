@@ -150,6 +150,9 @@ https://github.com/mozilla/openbadges/wiki/Open-Badges-Onboarding:-Displayers
 The Mozilla Backpack includes the Displayer API for retrieving earner badges:
 https://github.com/mozilla/openbadges/wiki/Using-the-Displayer-API
 
+The Open Badges Displayer script automates an interactive display of baked badges using only client-side code:
+https://github.com/cmcavoy/openbadges-displayer.js
+
 ### Verifying
 
 Tutorial on badge verification:
