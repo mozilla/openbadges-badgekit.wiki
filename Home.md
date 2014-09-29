@@ -6,11 +6,19 @@ Check out the links below to get started with BadgeKit.
 
 If you're a developer looking to work with BadgeKit, these pages will help you get started:
 * [API Introduction](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-API-Introduction)
+ * _overview of what the API does_
 * [Self-Hosting Guide](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-Self-Hosting-Guide)
+ * _detailed guide to setting up your own BadgeKit instance_
+* [BadgeKit API Home](https://github.com/mozilla/badgekit-api/wiki)
+ * _overview of the API and what you need to do to integrate with your own site once you have it setup_
 * [Using BadgeKit API](https://github.com/mozilla/badgekit-api/wiki/Using-BadgeKit-API)
+ * _overview of the API endpoints_
 * [BadgeKit User API](https://github.com/mozilla/openbadges-badgekit/wiki/Badgekit-User-API)
+ * _introduction to BadgeKit user management via the API_
 * [Troubleshooting BadgeKit](https://github.com/mozilla/openbadges-badgekit/wiki/Troubleshooting-BadgeKit)
+ * _troubleshooting your instance_
 * [Resource list](https://github.com/mozilla/openbadges-badgekit/wiki/BadgeKit-and-Open-Badges-Resources)
+ * _general resources_
 
 ## BadgeKit for Users
 
