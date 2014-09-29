@@ -4,13 +4,13 @@ Definitions link to each other, so you can explore the meanings of related terms
 
 <a name="actions"></a>**Actions**
 
-In BadgeKit, you can carry out various actions on badges and templates, you can:
-* [review](#review) [applications](#application) for the badge
-* [issue](#issue) the badge by email or [claim code](#claim-code)
-* view claim codes
+In BadgeKit, you can carry out various actions on drafts, published badges and templates, you can:
+* [issue](#issue) the badge by email
 * edit the badge
 * copy the content of the badge into a new [draft](#draft)
 * [archive](#archive) the badge
+* share the badge
+* publish the badge
 * delete the badge.
 The visible actions are determined by the [state](#state) of the badge or template you are viewing.
 
@@ -39,8 +39,16 @@ An assertion is a JSON-structured representation of the data for a specific [bad
 * who issued the badge
 
 The assertion for a badge includes various data items required by the Open Badges Specification. 
-* Required data items in an assertion include: a unique ID; the recipient; the badge URL; verification data; the issue date. 
-* Assertions can optionally also include: the badge image; an evidence URL; an expiry date.
+* Required data items in an assertion include: 
+ * a unique ID
+ * the recipient
+ * the badge URL
+ * verification data
+ * the issue date. 
+* Assertions can optionally also include: 
+ * the badge image
+ * an evidence URL
+ * an expiry date.
 * See the current [assertion specification](https://github.com/mozilla/openbadges-specification/blob/master/Assertion/latest.md) for full details.
 
 <a name="assessment"></a>**Assessment**, **Assess**
@@ -56,11 +64,12 @@ Assessment refers to a badging system in which earners can [apply](#application)
 
 An available badge is one people can potentially [earn](#earn).
 * Badge [issuers](#issuer) can use BadgeKit to create badges they want earners to be able to apply for. In BadgeKit, you can design a badge and define the data within it. When you are ready to make the badge available, you can then [publish](#publish) it from a [draft](#draft) in BadgeKit. In order to provide earners with access to available badges, an issuer can implement a badge listing within their own site using the [BadgeKit](#badgekit) API.
+* If an issuer decides a badge should no longer be awarded, they can [archive](#archive) it.
 
 <a name="award"></a>**Award**
 
 Non-technical term for [issuing](#issue)
-* Alternatives include Present, Confer, Grant.
+* Alternatives include present, confer, grant.
 
 <a name="badge"></a>**Badge**
 
@@ -152,13 +161,15 @@ When a badge is [archived](#archive) it becomes inactive, and can no longer be e
 
 <a name="issue"></a>**Issue**
 
-Connect a badge to a person - this is the technical part of awarding a badge to an earner. This may happen when an [earner](#earner) makes a successful badge [application](#application). Badges can also be issued by submitting claim codes, or directly by the issuer to the earner email address. Issuing a badge means creating a badge instance (which is represented by an [assertion](#assertion) for the earner email address.
+Connect a badge to a person - this is the technical part of awarding a badge to an earner. This may happen when an [earner](#earner) makes a successful badge [application](#application). Badges can also be issued by submitting claim codes, or directly by the issuer to the earner email address. 
+
+Issuing a badge means creating a badge instance (which is represented by an [assertion](#assertion)) for the earner email address.
 * Non-technical term: [award](#award)
-* Note that in BadgeKit, issuing a badge simply means creating a badge instance for a particular earner email in the data store. BadgeKit will not actually contact the earner at any stage - this is left to issuers to remain in control over interaction with their own communities. The data returned from the BadgeKit API to the issuer webhook when a badge is issued includes a link to the badge [assertion](#assertion).
+* Note that in BadgeKit, issuing a badge simply means creating a badge instance for a particular earner email in the data store. ___BadgeKit will not actually contact the earner at any stage - this is left to issuers so that they remain in control over interaction with their own communities.___ The BadgeKit API sends data to the issuer webhook when a badge is issued - including a link to the badge [assertion](#assertion).
 
 <a name="issuer"></a>**Issuer**
 
-Person or organization who creates/ offers badges and [issues](#issue) them to [earners](#earner). In BadgeKit:
+In Open Badges, an issuer is a person or organization who creates badges and [issues](#issue) them to [earners](#earner). In BadgeKit, "issuer" is also one of the three admin levels:
 * An issuer belongs to a single [system](#system).
 * An issuer can have multiple [programs](#program), with each program having multiple badges.
 
@@ -191,7 +202,7 @@ Each badge has a set of options regarding [issue limits](#limit), [claim codes](
 
 <a name="pending"></a>**Pending**
 
-When an [earner](#earner) applies for a badge, this creates a pending [application](#application) in BadgeKit. [Reviewers](#reviewer) can view and [assess](#assessment) pending applications, submitting assessment decisions.
+When an [earner](#earner) applies for a badge, this creates a pending [application](#application) in BadgeKit. [Reviewers](#reviewer) can view and [assess](#assessment) pending applications, submitting assessment decisions. An application will remain in the pending list until it is marked as processed via BadgeKit API.
 
 <a name="program"></a>**Program**
 
