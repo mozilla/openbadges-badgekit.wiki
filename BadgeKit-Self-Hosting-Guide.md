@@ -82,7 +82,7 @@ You should see the dependencies being installed - if you encounter any errors yo
 
 ### BadgeKit API Configuration
 
-We need to set up some environment variables for the API. Create a file in your `badgekit-api` directory, naming it something like "env_local" and entering the variables as follows:
+We need to set up some environment variables for the API. You can do this using an ".env" file if you're starting the application with foreman, or with another file you use with the `source` command. For example, using the `source` approach, you could create a file in your `badgekit-api` directory, naming it something like "env_local" and entering the variables as follows:
 
 ```sh
 export DB_HOST=localhost
@@ -95,13 +95,13 @@ export PORT=8080
 
 This would be a typical setup for a local instance - alter the database name if you like, set your own local MySQL database username/ password and choose a secret. You will need to use the same secret later when we set up the BadgeKit app - the API and BadgeKit each have their own database, so we use a shared secret for authentication, digitally signing requests between the two parts of the application. You will also need to specify the port number for the API when we set up BadgeKit.
 
-When you run the API, or the database migration script, use this command first:
+When you run the API, or the database migration script, you would use this command first:
 
 ```sh
 source env_local
 ```
 
-Altering the file name if necessary.
+If you're using foreman, your ".env" file does not need the `export` syntax, just the variable names and values.
 
 The configs are documented in the [BadgeKit API](https://github.com/mozilla/badgekit-api) GitHub repo.
 
@@ -179,12 +179,13 @@ exit;
 
 ### Running BadgeKit API
 
-You should now be ready to run your BadgeKit API as follows:
+You should now be ready to run your BadgeKit API, as follows for foreman:
 
 ```sh
 foreman start
 ```
-Note that if you are not using the Heroku Toolbelt, (node) foreman may be [addressed differently](https://www.npmjs.org/package/foreman):
+
+If you are not using the Heroku Toolbelt, (node) foreman may be [addressed differently](https://www.npmjs.org/package/foreman):
 
 ```sh
 nf start
@@ -226,7 +227,7 @@ Now that BadgeKit API is up and running you can get the BadgeKit app set up. Bac
 
 ### BadgeKit Config
 
-Let's start by setting the config details for when BadgeKit runs - we can do this either by creating a `config.json` file or by setting environment variables (you could alternatively pass them in on the command line when you start the app). You can see more details on the configuration in the [BadgeKit repo](https://github.com/mozilla/openbadges-badgekit). You should choose a config option that suits your needs and environment - the following demonstrates preparing the variables in a file, for example named "env_local", saved in the root `openbadges-badgekit` directory:
+Let's start by setting the config details for when BadgeKit runs - we can do this either by creating a `config.json` file or by setting environment variables (you could alternatively pass them in on the command line when you start the app). You can see more details on the configuration in the [BadgeKit repo](https://github.com/mozilla/openbadges-badgekit). You should choose a config option that suits your needs and environment - the following demonstrates preparing the variables in a file that you source before running, for example named "env_local", saved in the root `openbadges-badgekit` directory:
 
 ```sh
 export COOKIE_SECRET=agoodsecret
