@@ -190,6 +190,12 @@ If you are not using the Heroku Toolbelt, (node) foreman may be [addressed diffe
 ```sh
 nf start
 ```
+and
+
+```sh
+node app
+```
+also would do.
 
 You should see an indicator that looks something like this (for running locally):
 
