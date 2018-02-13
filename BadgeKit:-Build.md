@@ -36,7 +36,7 @@ Experience we need to support:
 
 This includes defining evidence required for earning the badge. 
 
-n.b. Keep in mind that badge issuing can be done on a number of existing platforms including Makebadges (http://www.makebadg.es/badge.html#), Achievery (http://www.achievery.com/), openbadges.me (https://www.openbadges.me/), and many more. 
+n.b. Keep in mind that badge issuing can be done on a number of existing platforms including Makebadges (http://www.makebadg.es/badge.html#), Achievery (http://www.achievery.com/), openbadges.me (https://www.openbadges.me/), Badge.design (https://badge.design/) and many more. 
 
 ## Cupcakes
 
